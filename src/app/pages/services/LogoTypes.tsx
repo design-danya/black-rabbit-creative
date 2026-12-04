@@ -1,6 +1,7 @@
 'use client'
 
-import { useState } from 'react'
+import { useRef, useState } from 'react'
+import type { KeyboardEvent as ReactKeyboardEvent } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
 
 /**
@@ -118,11 +119,32 @@ const SPECIMEN_HEIGHT = 80
 export function LogoTypes() {
   const [active, setActive] = useState(0)
   const current = TYPES[active]
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
+
+  /**
+   * Arrow-key movement inside the tablist. The selector is a single column on
+   * large screens and a grid on small ones, so both axes move by one and Home
+   * and End jump to the ends. Moving focus also selects, which is the
+   * automatic-activation form of the pattern and is right here because
+   * switching tabs costs nothing.
+   */
+  function onTabKeyDown(e: ReactKeyboardEvent<HTMLButtonElement>, i: number) {
+    const last = TYPES.length - 1
+    let next: number | null = null
+    if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = i === last ? 0 : i + 1
+    else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = i === 0 ? last : i - 1
+    else if (e.key === 'Home') next = 0
+    else if (e.key === 'End') next = last
+    if (next === null) return
+    e.preventDefault()
+    setActive(next)
+    tabRefs.current[next]?.focus()
+  }
 
   return (
     <section className="bg-[#060606] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
       <div className="max-w-7xl mx-auto">
-        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-6">
+        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
           Nine ways to build a mark
         </span>
         <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-4 max-w-3xl">
@@ -146,8 +168,18 @@ export function LogoTypes() {
               return (
                 <button
                   key={t.key}
+                  id={`logo-type-tab-${t.key}`}
                   role="tab"
+                  type="button"
                   aria-selected={selected}
+                  aria-controls="logo-type-panel"
+                  /* Roving tabindex: the tablist is one stop in the page's tab
+                     order and the arrow keys move between tabs inside it, which
+                     is what the ARIA tabs pattern expects. Before this, Tab
+                     walked all nine and the arrow keys did nothing. */
+                  tabIndex={selected ? 0 : -1}
+                  ref={(el) => { tabRefs.current[i] = el }}
+                  onKeyDown={(e) => onTabKeyDown(e, i)}
                   onClick={() => setActive(i)}
                   className={`group relative text-left px-5 py-4 transition-colors duration-300 ${
                     selected
@@ -167,7 +199,13 @@ export function LogoTypes() {
           </div>
 
           {/* Detail */}
-          <div className="lg:col-span-7 border border-white/10 rounded-sm bg-white/[0.02] p-8 md:p-12 min-h-[320px] flex flex-col">
+          <div
+            id="logo-type-panel"
+            role="tabpanel"
+            aria-labelledby={`logo-type-tab-${current.key}`}
+            tabIndex={0}
+            className="lg:col-span-7 border border-white/10 rounded-sm bg-white/[0.02] p-8 md:p-12 min-h-[320px] flex flex-col"
+          >
             <AnimatePresence mode="wait">
               <motion.div
                 key={current.key}
@@ -177,7 +215,7 @@ export function LogoTypes() {
                 transition={{ duration: 0.3, ease: 'easeOut' }}
                 className="flex flex-col h-full"
               >
-                <span className="text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-4">
+                <span className="text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-4">
                   {current.examples}
                 </span>
                 <h3 className="text-2xl md:text-4xl font-black uppercase tracking-[0.05em] mb-2">

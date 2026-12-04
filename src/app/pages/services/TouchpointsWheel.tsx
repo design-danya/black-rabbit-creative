@@ -35,7 +35,7 @@ export function TouchpointsWheel() {
       <div className="max-w-6xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-4 lg:sticky lg:top-28">
-            <span className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-6">
+            <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
               Where a brand lives
             </span>
             <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-5">

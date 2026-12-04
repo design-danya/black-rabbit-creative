@@ -248,7 +248,7 @@ export function IllustrationGallery() {
               <h3 className="text-sm font-black uppercase tracking-[0.18em] text-white">
                 {active.title}
               </h3>
-              <p className="mt-1.5 text-[10px] uppercase tracking-[0.24em] text-[#7c5fe6]">
+              <p className="mt-1.5 text-[10px] uppercase tracking-[0.24em] text-[#8869fd]">
                 {label(active.category)}
               </p>
             </div>

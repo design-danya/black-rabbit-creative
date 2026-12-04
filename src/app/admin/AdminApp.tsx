@@ -66,7 +66,7 @@ function Shell({ children }: { children: ReactNode }) {
       <div className="max-w-4xl mx-auto">
         <div className="flex items-center gap-3 mb-10">
           <span className="text-lg font-black uppercase tracking-[0.1em]">Black Rabbit</span>
-          <span className="text-[10px] uppercase tracking-[0.3em] text-[#7c5fe6] border border-[#7c5fe6]/40 px-2 py-1">
+          <span className="text-[10px] uppercase tracking-[0.3em] text-[#8869fd] border border-[#7c5fe6]/40 px-2 py-1">
             Admin
           </span>
         </div>
@@ -185,7 +185,7 @@ function Dashboard({ email }: { email: string }) {
         </div>
         <button onClick={() => setEditing('new')} className="btn">+ Add item</button>
       </div>
-      {msg && <p className="text-[#7c5fe6] text-sm mb-6">{msg}</p>}
+      {msg && <p className="text-[#8869fd] text-sm mb-6">{msg}</p>}
 
       <div className="border-t border-white/10">
         {items.length === 0 && <p className="text-white/30 py-10 text-sm">No items yet. Add your first one.</p>}

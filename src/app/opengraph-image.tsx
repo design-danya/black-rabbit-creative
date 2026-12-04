@@ -62,7 +62,7 @@ export default async function OpengraphImage() {
           >
             <div style={{ display: 'flex', gap: '30px' }}>
               <span>Distinct</span>
-              <span style={{ color: '#7c5fe6' }}>by</span>
+              <span style={{ color: '#8869fd' }}>by</span>
             </div>
             <div style={{ display: 'flex' }}>
               <span>Design</span>

@@ -82,7 +82,7 @@ export function SignsItsTime() {
   return (
     <section className="bg-[#060606] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
       <div className="max-w-4xl mx-auto">
-        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-6">
+        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
           Not sure if you need this?
         </span>
         <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-5">

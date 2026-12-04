@@ -42,14 +42,14 @@ export function Accordion({ items, idPrefix }: { items: AccordionEntry[]; idPref
             >
               <span
                 className={`text-[15px] md:text-base font-semibold leading-snug transition-colors duration-300 ${
-                  isOpen ? 'text-[#7c5fe6]' : 'text-white/80 group-hover:text-white'
+                  isOpen ? 'text-[#8869fd]' : 'text-white/80 group-hover:text-white'
                 }`}
               >
                 {item.q}
               </span>
               <span className="shrink-0 mt-0.5">
                 {isOpen ? (
-                  <Minus size={16} className="text-[#7c5fe6]" />
+                  <Minus size={16} className="text-[#8869fd]" />
                 ) : (
                   <Plus size={16} className="text-white/30 group-hover:text-white/60 transition-colors" />
                 )}
@@ -67,7 +67,7 @@ export function Accordion({ items, idPrefix }: { items: AccordionEntry[]; idPref
                   {item.link ? (
                     <a
                       href={item.link.href}
-                      className="inline-flex items-center gap-1.5 mt-4 text-sm font-semibold text-[#7c5fe6] hover:text-white transition-colors duration-300"
+                      className="inline-flex items-center gap-1.5 mt-4 text-sm font-semibold text-[#8869fd] hover:text-white transition-colors duration-300"
                     >
                       {item.link.label}
                       <ArrowRight size={14} />

@@ -20,7 +20,7 @@ export default function FAQ() {
       <section className="px-6 md:px-16 lg:px-24 pt-40 pb-16 md:pb-24 max-w-7xl mx-auto">
         <Link
           href="/about"
-          className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#7c5fe6] transition-colors mb-10"
+          className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors mb-10"
         >
           <ArrowLeft size={12} /> About
         </Link>
@@ -29,7 +29,7 @@ export default function FAQ() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6 }}
-          className="block text-[11px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-10"
+          className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-10"
         >
           Frequently Asked Questions
         </motion.span>
@@ -41,7 +41,7 @@ export default function FAQ() {
           className="font-black uppercase tracking-[0.07em] leading-[0.93] max-w-5xl"
           style={{ fontSize: "clamp(2.5rem, 6vw, 6rem)" }}
         >
-          Got <em className="not-italic text-[#7c5fe6]">questions?</em>
+          Got <em className="not-italic text-[#8869fd]">questions?</em>
         </motion.h1>
 
         <motion.p
@@ -91,7 +91,7 @@ export default function FAQ() {
             className="font-black uppercase tracking-[0.07em] leading-[0.95] mb-6"
             style={{ fontSize: "clamp(1.8rem, 3.5vw, 3rem)" }}
           >
-            Still have <em className="not-italic text-[#7c5fe6]">questions?</em>
+            Still have <em className="not-italic text-[#8869fd]">questions?</em>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 16 }}

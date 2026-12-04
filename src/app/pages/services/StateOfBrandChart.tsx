@@ -27,7 +27,7 @@ export function StateOfBrandChart() {
   return (
     <section className="bg-[#060606] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
       <div className="max-w-5xl mx-auto">
-        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-6">
+        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
           What the industry says
         </span>
         <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-5 max-w-3xl">
@@ -61,7 +61,7 @@ export function StateOfBrandChart() {
                   </span>
                   <span
                     className={`text-sm md:text-base font-black tabular-nums transition-colors ${
-                      isHot ? 'text-[#7c5fe6]' : active ? 'text-white' : 'text-white/40'
+                      isHot ? 'text-[#8869fd]' : active ? 'text-white' : 'text-white/40'
                     }`}
                   >
                     {d.value}%

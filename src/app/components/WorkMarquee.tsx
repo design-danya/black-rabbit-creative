@@ -72,7 +72,7 @@ export function WorkMarquee() {
                   sizes="460px"
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.05]"
                 />
-                <span className="absolute left-3 top-3 border border-white/10 bg-[#060606]/80 px-2.5 py-1 text-[8px] uppercase tracking-[0.25em] text-[#7c5fe6] backdrop-blur-sm">
+                <span className="absolute left-3 top-3 border border-white/10 bg-[#060606]/80 px-2.5 py-1 text-[8px] uppercase tracking-[0.25em] text-[#8869fd] backdrop-blur-sm">
                   {shot.tag}
                 </span>
                 <figcaption className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-[#060606] via-[#060606]/85 to-transparent px-3 pb-2.5 pt-8">

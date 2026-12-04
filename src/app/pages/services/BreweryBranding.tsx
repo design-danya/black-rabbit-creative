@@ -124,7 +124,7 @@ export default function BreweryBranding() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
-            className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-6"
+            className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6"
           >
             Industry Specialty
           </motion.span>
@@ -136,7 +136,7 @@ export default function BreweryBranding() {
           >
             Brewery Branding
             <br />
-            <span className="text-[#7c5fe6]">&amp; Craft Beer</span>
+            <span className="text-[#8869fd]">&amp; Craft Beer</span>
             <br />
             Label Design
           </motion.h1>
@@ -185,7 +185,7 @@ export default function BreweryBranding() {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-4"
+            className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-4"
           >
             The Craft
           </motion.span>
@@ -197,7 +197,7 @@ export default function BreweryBranding() {
           >
             Shelf presence is a design problem,
             <br />
-            <span className="text-[#7c5fe6]">not a decoration problem.</span>
+            <span className="text-[#8869fd]">not a decoration problem.</span>
           </motion.h2>
 
           <div className="max-w-3xl flex flex-col gap-5 mb-14">
@@ -222,7 +222,7 @@ export default function BreweryBranding() {
                 transition={{ delay: i * 0.08, duration: 0.5 }}
                 className="bg-[#060606] p-8 md:p-10"
               >
-                <span className="block text-[10px] uppercase tracking-[0.3em] text-[#7c5fe6] mb-4">
+                <span className="block text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-4">
                   0{i + 1}
                 </span>
                 <h3 className="text-sm font-bold uppercase tracking-[0.1em] text-white mb-3">
@@ -256,7 +256,7 @@ export default function BreweryBranding() {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-4"
+            className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-4"
           >
             Featured Brewery Work
           </motion.span>
@@ -307,7 +307,7 @@ export default function BreweryBranding() {
                     {project.tag}
                   </div>
                   <div className="absolute bottom-0 left-0 right-0 px-6 py-6">
-                    <span className="block text-[10px] uppercase tracking-[0.3em] text-[#7c5fe6] mb-1">
+                    <span className="block text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-1">
                       {project.subtitle}
                     </span>
                     <h3 className="text-xl md:text-2xl font-black uppercase tracking-[0.07em] text-white">
@@ -332,7 +332,7 @@ export default function BreweryBranding() {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-4"
+              className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-4"
             >
               What We Deliver
             </motion.span>
@@ -344,7 +344,7 @@ export default function BreweryBranding() {
             >
               More than a logo.
               <br />
-              <span className="text-[#7c5fe6]">A system your staff can run.</span>
+              <span className="text-[#8869fd]">A system your staff can run.</span>
             </motion.h2>
             <p className="text-gray-400 text-sm leading-relaxed max-w-md">
               Every brewery has a story. We translate it into a system that
@@ -364,7 +364,7 @@ export default function BreweryBranding() {
                 transition={{ delay: i * 0.05, duration: 0.5 }}
                 className="flex items-start gap-4 border-b border-white/5 pb-6"
               >
-                <Check size={14} className="text-[#7c5fe6] flex-shrink-0 mt-1" />
+                <Check size={14} className="text-[#8869fd] flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-sm font-bold uppercase tracking-[0.1em] text-white mb-2">
                     {item.name}
@@ -384,7 +384,7 @@ export default function BreweryBranding() {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-4"
+            className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-4"
           >
             Why Black Rabbit
           </motion.span>
@@ -394,7 +394,7 @@ export default function BreweryBranding() {
             viewport={{ once: true }}
             className="text-3xl md:text-4xl font-black uppercase tracking-[0.07em] mb-14"
           >
-            Built for <span className="text-[#7c5fe6]">Breweries</span>
+            Built for <span className="text-[#8869fd]">Breweries</span>
           </motion.h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/5">
@@ -426,7 +426,7 @@ export default function BreweryBranding() {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-4"
+            className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-4"
           >
             Straight Answers
           </motion.span>
@@ -438,7 +438,7 @@ export default function BreweryBranding() {
           >
             Brewery branding
             <br />
-            <span className="text-[#7c5fe6]">questions.</span>
+            <span className="text-[#8869fd]">questions.</span>
           </motion.h2>
           <Accordion items={breweryFaq} idPrefix="brewery-faq" />
         </div>
@@ -454,7 +454,7 @@ export default function BreweryBranding() {
             className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] mb-6"
           >
             Ready to brew a{" "}
-            <span className="text-[#7c5fe6]">bold brand?</span>
+            <span className="text-[#8869fd]">bold brand?</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}

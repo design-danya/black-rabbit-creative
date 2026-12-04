@@ -44,7 +44,7 @@ export function WorkDetail({
         </Link>
 
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 mb-6">
-          <span className="text-[11px] uppercase tracking-[0.35em] text-[#7c5fe6]">{item.category}</span>
+          <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">{item.category}</span>
           {item.year && (
             <span className="text-[11px] uppercase tracking-[0.25em] text-white/40">{item.year}</span>
           )}

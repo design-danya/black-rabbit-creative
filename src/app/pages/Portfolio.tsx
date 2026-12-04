@@ -217,7 +217,7 @@ export default function Portfolio({ dbItems = [] }: { dbItems?: DbProject[] }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
         >
-          <span className="block text-[11px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-6">
+          <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
             Selected Work
           </span>
           <h1
@@ -251,10 +251,19 @@ export default function Portfolio({ dbItems = [] }: { dbItems?: DbProject[] }) {
           {CATEGORIES.map((cat) => (
             <button
               key={cat}
+              type="button"
               onClick={() => setActive(cat)}
-              className="relative px-4 sm:px-6 py-2 text-[11px] uppercase tracking-[0.2em] border transition-all duration-300 overflow-hidden group"
+              /* aria-pressed is what tells a screen reader which filter is on.
+                 The bold weight and thicker border matter too: the selected
+                 state used to be carried by colour alone, which WCAG 1.4.1
+                 does not allow and which disappears in greyscale. */
+              aria-pressed={active === cat}
+              className={`relative px-4 sm:px-6 py-2 text-[11px] uppercase tracking-[0.2em] border transition-all duration-300 overflow-hidden group ${
+                active === cat ? "font-bold" : "font-medium"
+              }`}
               style={{
                 borderColor: active === cat ? "#5b3fd6" : "rgba(255,255,255,0.15)",
+                borderWidth: active === cat ? 2 : 1,
                 backgroundColor: active === cat ? "#5b3fd6" : "transparent",
                 color: active === cat ? "#fff" : "rgba(255,255,255,0.45)",
               }}

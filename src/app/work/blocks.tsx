@@ -81,7 +81,7 @@ export function BlockRenderer({ blocks, images, title }: { blocks: Block[]; imag
             return (
               <figure key={k} className="max-w-3xl mx-auto text-center">
                 <blockquote className="text-2xl md:text-4xl font-light italic text-white leading-snug">“{b.text}”</blockquote>
-                {b.attribution && <figcaption className="mt-4 text-[11px] uppercase tracking-[0.3em] text-[#7c5fe6]">{b.attribution}</figcaption>}
+                {b.attribution && <figcaption className="mt-4 text-[11px] uppercase tracking-[0.3em] text-[#8869fd]">{b.attribution}</figcaption>}
               </figure>
             )
           case 'image':
@@ -108,7 +108,7 @@ export function BlockRenderer({ blocks, images, title }: { blocks: Block[]; imag
           case 'stat':
             return (
               <div key={k} className="max-w-3xl mx-auto text-center">
-                <div className="text-5xl md:text-7xl font-black text-[#7c5fe6] leading-none">{b.value}</div>
+                <div className="text-5xl md:text-7xl font-black text-[#8869fd] leading-none">{b.value}</div>
                 <div className="mt-3 text-[11px] uppercase tracking-[0.3em] text-white/50">{b.label}</div>
               </div>
             )

@@ -73,11 +73,11 @@ export function OnlynessPopup() {
           </button>
 
           <div className="p-6 md:p-7">
-            <span className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-4">
+            <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-4">
               Free positioning exercise
             </span>
             <h2 className="text-xl md:text-2xl font-black uppercase tracking-[0.04em] leading-[1.05] mb-3">
-              What can only <span className="text-[#7c5fe6]">you</span> say?
+              What can only <span className="text-[#8869fd]">you</span> say?
             </h2>
             <p className="text-sm text-white/60 leading-relaxed mb-6">
               Six quick questions surface your brand gap — the one thing a

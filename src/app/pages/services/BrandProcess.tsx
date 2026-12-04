@@ -47,7 +47,7 @@ export function BrandProcess() {
   return (
     <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-[#060606]/10">
       <div className="max-w-6xl mx-auto">
-        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#7c5fe6] mb-6">
+        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
           How we work
         </span>
         <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-12 max-w-3xl">
@@ -69,7 +69,7 @@ export function BrandProcess() {
               >
                 <span
                   className={`text-[10px] font-mono tracking-[0.3em] ${
-                    on ? 'text-[#a894f0]' : 'text-[#7c5fe6]'
+                    on ? 'text-[#a894f0]' : 'text-[#8869fd]'
                   }`}
                 >
                   {s.n}
