@@ -158,9 +158,23 @@ export default function FortifiedMotherhood() {
             <p className="mt-6 text-white/40 text-sm leading-relaxed max-w-2xl">
               Brand strategy · Visual identity · Logo suite · Hand-drawn illustration · Pattern design
             </p>
-            <p className="mt-6 inline-flex items-center gap-2 border px-4 py-2 text-[11px] uppercase tracking-[0.2em]" style={{ borderColor: "rgba(141,182,200,0.35)", color: steelBlue }}>
-              ★ Winner — 2026 GDUSA Health+Wellness Design Award
-            </p>
+            <div className="mt-6 flex flex-wrap items-center gap-5">
+              {/* The official GDUSA winners symbol, supplied by the awards office.
+                  It is black-on-white artwork and must not be recoloured, so it
+                  keeps its own white plate against the near-black hero. */}
+              <img
+                src="/assets/awards/gdusa-health-wellness-2026.webp"
+                alt="Graphic Design USA Health + Wellness Design Award, 2026 Winner"
+                width={600}
+                height={747}
+                className="w-[88px] md:w-[104px] h-auto bg-white p-2"
+                loading="eager"
+                decoding="async"
+              />
+              <p className="inline-flex items-center gap-2 border px-4 py-2 text-[11px] uppercase tracking-[0.2em]" style={{ borderColor: "rgba(141,182,200,0.35)", color: steelBlue }}>
+                Winner — 2026 GDUSA Health+Wellness Design Award
+              </p>
+            </div>
           </motion.div>
         </section>
 

@@ -12,6 +12,10 @@ import { useSEO } from "../../components/useSEO";
 const awardImage = "/assets/50e23837cf920f2e5faee0e0a19273c2909f747d.png";
 /** Latest recognition: the Fortified Motherhood collateral that won in 2026. */
 const latestAwardImage = "/assets/fortified-motherhood/hero-flatlay.webp";
+// The official GDUSA winners symbol, as supplied by the awards office. It is
+// black-on-white artwork and must not be recoloured, so it sits on its own
+// white plate rather than being knocked out to suit the dark page.
+const gdusaBadge = "/assets/awards/gdusa-health-wellness-2026.webp";
 
 interface AwardRow {
   year: string;
@@ -118,7 +122,18 @@ export default function PressAwards() {
             className="relative border border-[#5b3fd6]/30 bg-[#5b3fd6]/5 p-8 md:p-12"
           >
             <div className="flex flex-col md:flex-row items-center gap-6 md:gap-10">
-              <div className="shrink-0 w-32 sm:w-40 md:w-44 lg:w-52 overflow-hidden">
+              <div className="shrink-0 w-32 sm:w-40 md:w-44 lg:w-52 flex flex-col gap-4">
+                <div className="bg-white p-3">
+                  <img
+                    src={gdusaBadge}
+                    alt="Graphic Design USA Health + Wellness Design Award, 2026 Winner"
+                    width={600}
+                    height={747}
+                    className="w-full h-auto"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
                 <img
                   src={latestAwardImage}
                   alt="2026 GDUSA Health+Wellness Design Award — Fortified Motherhood brand collateral designed by Black Rabbit Creative"

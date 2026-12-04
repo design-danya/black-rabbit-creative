@@ -14,7 +14,20 @@ type LogoType = {
   tagline: string
   what: string
   bestFor: string
+  /** Well-known marks, named as factual reference. Never reproduced here. */
   examples: string
+  /**
+   * A mark from Black Rabbit's own work that belongs to this family, shown as
+   * a specimen. These are the clients' marks, drawn for light backgrounds, so
+   * each sits on a white plate rather than being recoloured to suit the dark
+   * section. Files and dimensions are the ones already serving the homepage
+   * client row, so nothing new is downloaded.
+   *
+   * Two families have no entry on purpose: Dynamic and Letterform. Nothing in
+   * the portfolio honestly belongs to either yet, and a near-miss specimen
+   * would teach the reader the wrong thing.
+   */
+  work?: { slug: string; client: string; w: number; h: number }
 }
 
 const TYPES: LogoType[] = [
@@ -25,6 +38,7 @@ const TYPES: LogoType[] = [
     what: 'The whole logo is the name itself, set in type shaped to carry the brand. No symbol to lean on — every ounce of character lives in the letterforms.',
     bestFor: 'Short, distinctive names that deserve to be said out loud.',
     examples: 'Google · Coca-Cola',
+    work: { slug: 'kapiloff-insurance', client: "Kapiloff Insurance", w: 1084, h: 348 },
   },
   {
     key: 'lettermark',
@@ -33,6 +47,7 @@ const TYPES: LogoType[] = [
     what: 'A monogram built from a few letters — usually the initials of a longer name. Compact, confident, and easy to stamp anywhere.',
     bestFor: 'Long or unwieldy names, and brands after a quiet, high-end feel.',
     examples: 'IBM · HBO · LV',
+    work: { slug: 'nova-dermatology', client: "Nova Dermatology Specialists", w: 932, h: 348 },
   },
   {
     key: 'pictorial',
@@ -41,6 +56,7 @@ const TYPES: LogoType[] = [
     what: 'A recognizable picture of a real thing, distilled to its cleanest form. It only works once people have learned to connect the image to you — so it rewards consistency.',
     bestFor: 'Established brands with one clear idea to own.',
     examples: 'Apple · the Twitter bird',
+    work: { slug: 'hendricks-lutherie', client: "Hendrick's Lutherie", w: 1084, h: 348 },
   },
   {
     key: 'abstract',
@@ -49,6 +65,7 @@ const TYPES: LogoType[] = [
     what: 'A symbol that points to nothing literal, so it can hold a whole idea — motion, connection, growth. Freeing to design, harder to make stick.',
     bestFor: 'Brands doing many things at once, or building meaning from scratch.',
     examples: 'Nike swoosh · Mastercard',
+    work: { slug: 'basic-balance-acupuncture', client: "Basic Balance Acupuncture", w: 938, h: 348 },
   },
   {
     key: 'combination',
@@ -57,6 +74,7 @@ const TYPES: LogoType[] = [
     what: 'A symbol paired with the name so each teaches the other. Over time the mark can stand alone — but early on, nothing is left to guess.',
     bestFor: 'Newer brands building recognition from zero. Easy to trademark.',
     examples: 'Adidas · Amazon',
+    work: { slug: 'bensonwood', client: "Bensonwood", w: 1084, h: 348 },
   },
   {
     key: 'emblem',
@@ -65,6 +83,7 @@ const TYPES: LogoType[] = [
     what: 'The name lives inside the mark and can’t be pulled out. It reads as a crest or a seal — weighty, traditional, built to last.',
     bestFor: 'Heritage, craft, and institutions with a reputation to hold.',
     examples: 'Harley-Davidson · Harvard',
+    work: { slug: 'madame-sherris', client: "Madame Sherri's", w: 483, h: 348 },
   },
   {
     key: 'mascot',
@@ -73,6 +92,7 @@ const TYPES: LogoType[] = [
     what: 'A character that gives the brand a personality to talk to. Warm and human — it can carry a whole campaign, not just a business card.',
     bestFor: 'Family, food, and anyone warming up a dry or complex offering.',
     examples: 'Michelin Man · Pringles',
+    work: { slug: 'badger', client: "Badger Balm", w: 377, h: 348 },
   },
   {
     key: 'dynamic',
@@ -166,6 +186,25 @@ export function LogoTypes() {
                 <p className="text-gray-300 text-base leading-relaxed mb-8 max-w-xl">
                   {current.what}
                 </p>
+
+                {current.work && (
+                  <figure className="mb-8 max-w-xl">
+                    <div className="bg-white flex items-center justify-center px-6 py-6">
+                      <img
+                        src={`/assets/clients/${current.work.slug}.webp`}
+                        alt={`${current.work.client} logo, an example of a ${current.name.toLowerCase()}`}
+                        width={current.work.w}
+                        height={current.work.h}
+                        style={{ height: 44, width: (current.work.w / current.work.h) * 44 }}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <figcaption className="mt-3 text-[10px] uppercase tracking-[0.3em] text-white/35">
+                      From our work — {current.work.client}
+                    </figcaption>
+                  </figure>
+                )}
                 <div className="mt-auto pt-6 border-t border-white/8">
                   <span className="block text-[10px] uppercase tracking-[0.3em] text-white/40 mb-2">
                     Best for
