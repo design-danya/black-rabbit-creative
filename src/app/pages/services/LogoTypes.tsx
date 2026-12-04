@@ -17,15 +17,18 @@ type LogoType = {
   /** Well-known marks, named as factual reference. Never reproduced here. */
   examples: string
   /**
-   * A mark from Black Rabbit's own work that belongs to this family, shown as
-   * a specimen. These are the clients' marks, drawn for light backgrounds, so
-   * each sits on a white plate rather than being recoloured to suit the dark
-   * section. Files and dimensions are the ones already serving the homepage
-   * client row, so nothing new is downloaded.
+   * A mark BLACK RABBIT DESIGNED that belongs to this family, shown as a
+   * specimen. The caption credits the studio with the mark, so only logos
+   * Danya actually drew may appear here — the homepage client row is a
+   * "worked with" list and is NOT a valid source for this field. Every entry
+   * has been confirmed by her by name.
    *
-   * Two families have no entry on purpose: Dynamic and Letterform. Nothing in
-   * the portfolio honestly belongs to either yet, and a near-miss specimen
-   * would teach the reader the wrong thing.
+   * The artwork is drawn for light backgrounds, so each specimen sits on a
+   * white plate rather than being recoloured to suit the dark section.
+   *
+   * A family with no entry renders without a specimen, on purpose. A
+   * near-miss example teaches the reader the wrong thing, and a mark the
+   * studio did not draw would be a false credit.
    */
   work?: { slug: string; client: string; w: number; h: number }
 }
@@ -74,7 +77,6 @@ const TYPES: LogoType[] = [
     what: 'A symbol paired with the name so each teaches the other. Over time the mark can stand alone — but early on, nothing is left to guess.',
     bestFor: 'Newer brands building recognition from zero. Easy to trademark.',
     examples: 'Adidas · Amazon',
-    work: { slug: 'bensonwood', client: "Bensonwood", w: 1084, h: 348 },
   },
   {
     key: 'emblem',
@@ -83,7 +85,6 @@ const TYPES: LogoType[] = [
     what: 'The name lives inside the mark and can’t be pulled out. It reads as a crest or a seal — weighty, traditional, built to last.',
     bestFor: 'Heritage, craft, and institutions with a reputation to hold.',
     examples: 'Harley-Davidson · Harvard',
-    work: { slug: 'madame-sherris', client: "Madame Sherri's", w: 483, h: 348 },
   },
   {
     key: 'mascot',
@@ -92,7 +93,6 @@ const TYPES: LogoType[] = [
     what: 'A character that gives the brand a personality to talk to. Warm and human — it can carry a whole campaign, not just a business card.',
     bestFor: 'Family, food, and anyone warming up a dry or complex offering.',
     examples: 'Michelin Man · Pringles',
-    work: { slug: 'badger', client: "Badger Balm", w: 377, h: 348 },
   },
   {
     key: 'dynamic',
@@ -111,6 +111,9 @@ const TYPES: LogoType[] = [
     examples: 'Pinterest · WordPress',
   },
 ]
+
+/** Rendered height of a specimen, in px. Width follows the file's aspect ratio. */
+const SPECIMEN_HEIGHT = 80
 
 export function LogoTypes() {
   const [active, setActive] = useState(0)
@@ -189,13 +192,13 @@ export function LogoTypes() {
 
                 {current.work && (
                   <figure className="mb-8 max-w-xl">
-                    <div className="bg-white flex items-center justify-center px-6 py-6">
+                    <div className="bg-white flex items-center justify-center px-8 py-9 md:px-10 md:py-11">
                       <img
                         src={`/assets/clients/${current.work.slug}.webp`}
                         alt={`${current.work.client} logo, an example of a ${current.name.toLowerCase()}`}
                         width={current.work.w}
                         height={current.work.h}
-                        style={{ height: 44, width: (current.work.w / current.work.h) * 44 }}
+                        style={{ height: SPECIMEN_HEIGHT, width: (current.work.w / current.work.h) * SPECIMEN_HEIGHT }}
                         loading="lazy"
                         decoding="async"
                       />
