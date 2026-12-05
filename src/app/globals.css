@@ -16,23 +16,27 @@ body {
   height: 100%;
 }
 
+/* --- accent contrast, light and dark grounds ------------------------------
+   The brand violet is set in type on two very different grounds and no one
+   value clears WCAG AA on both. Measured on the live site: clearing 4.5:1 on
+   white needs relative luminance at or below 0.1833; clearing it on the
+   #060606 ground needs 0.1845 or above. Those windows do not overlap, so the
+   accent needs two values.
 
-/* --- accent contrast on light grounds -------------------------------------
-   The brand violet is used as text on two very different grounds, and no one
-   value clears WCAG AA on both. Measured on the live site: to reach 4.5:1 on
-   white a colour needs relative luminance at or below 0.1833, and to reach
-   4.5:1 on the #060606 ground it needs 0.1845 or above. Those two windows do
-   not overlap, so the accent needs two values, not one.
+     dark ground  -> #8869fd   5.29:1 on #060606
+     light ground -> #5b3fd6   6.96:1 on white
 
-   #8869fd is the dark-ground value (5.29:1 on #060606). #5b3fd6 is the
-   light-ground value (6.96:1 on white). Rather than audit ~280 call sites,
-   this re-points the accent inside any light section. Large display type
-   already passes at 3:1 either way, so this only matters for small text —
-   but applying it everywhere keeps the rule simple and the colour consistent
-   within a section.
+   Order matters here. The whole app is wrapped in a .bg-white element, so a
+   light-ground rule alone would match every accent on the site, including the
+   near-black sections and the footer - which is exactly the bug this replaces.
+   The light rule is therefore stated first as the default, and the dark-section
+   rule follows to win on source order at equal specificity.
 
-   If the accent ever becomes a real token, this rule should go away with it.
+   This is a stopgap. The accent should become a real token with a light and a
+   dark value, set per section; when it does, delete this whole block.
    -------------------------------------------------------------------------- */
+
+/* default: the accent sits on a light ground */
 .bg-white .text-\[\#8869fd\],
 .bg-\[\#fbfbf9\] .text-\[\#8869fd\],
 .bg-\[\#f5f3f0\] .text-\[\#8869fd\],
@@ -43,4 +47,17 @@ body {
 .bg-\[\#f0f3fa\] .text-\[\#8869fd\],
 .bg-\[\#f0f2f5\] .text-\[\#8869fd\] {
   color: #5b3fd6;
+}
+
+/* a dark section overrides it again */
+.bg-black .text-\[\#8869fd\],
+.bg-\[\#060606\] .text-\[\#8869fd\],
+.bg-\[\#0a0a0a\] .text-\[\#8869fd\],
+.bg-\[\#0c0c0c\] .text-\[\#8869fd\],
+.bg-\[\#0d0d0d\] .text-\[\#8869fd\],
+.bg-\[\#111\] .text-\[\#8869fd\],
+.bg-\[\#0d2e1a\] .text-\[\#8869fd\],
+.bg-\[\#0a0f1a\] .text-\[\#8869fd\],
+.bg-\[\#0a0a14\] .text-\[\#8869fd\] {
+  color: #8869fd;
 }
