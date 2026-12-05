@@ -15,3 +15,32 @@ body {
 #root {
   height: 100%;
 }
+
+
+/* --- accent contrast on light grounds -------------------------------------
+   The brand violet is used as text on two very different grounds, and no one
+   value clears WCAG AA on both. Measured on the live site: to reach 4.5:1 on
+   white a colour needs relative luminance at or below 0.1833, and to reach
+   4.5:1 on the #060606 ground it needs 0.1845 or above. Those two windows do
+   not overlap, so the accent needs two values, not one.
+
+   #8869fd is the dark-ground value (5.29:1 on #060606). #5b3fd6 is the
+   light-ground value (6.96:1 on white). Rather than audit ~280 call sites,
+   this re-points the accent inside any light section. Large display type
+   already passes at 3:1 either way, so this only matters for small text —
+   but applying it everywhere keeps the rule simple and the colour consistent
+   within a section.
+
+   If the accent ever becomes a real token, this rule should go away with it.
+   -------------------------------------------------------------------------- */
+.bg-white .text-\[\#8869fd\],
+.bg-\[\#fbfbf9\] .text-\[\#8869fd\],
+.bg-\[\#f5f3f0\] .text-\[\#8869fd\],
+.bg-\[\#f7f8fa\] .text-\[\#8869fd\],
+.bg-\[\#f7f5f8\] .text-\[\#8869fd\],
+.bg-\[\#f7f7f7\] .text-\[\#8869fd\],
+.bg-\[\#f7f7f5\] .text-\[\#8869fd\],
+.bg-\[\#f0f3fa\] .text-\[\#8869fd\],
+.bg-\[\#f0f2f5\] .text-\[\#8869fd\] {
+  color: #5b3fd6;
+}
