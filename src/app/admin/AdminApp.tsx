@@ -73,13 +73,13 @@ function Shell({ children }: { children: ReactNode }) {
         {children}
       </div>
       <style>{`
-        .btn{background:#5b3fd6;color:#fff;padding:.65rem 1.25rem;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;transition:background .2s}
+        .btn{background:#0B0B0B;color:#fff;padding:.65rem 1.25rem;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;transition:background .2s}
         .btn:hover{background:#4a32b8}
         .btn:disabled{opacity:.5;cursor:not-allowed}
         .btn-ghost{background:rgba(255,255,255,.06);color:#fff;padding:.6rem 1.1rem;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;border:1px solid rgba(255,255,255,.15)}
         .btn-ghost:hover{background:rgba(255,255,255,.12)}
         .field{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.15);padding:.6rem .8rem;font-size:14px;color:#fff;outline:none}
-        .field:focus{border-color:#7c5fe6}
+        .field:focus{border-color:#4A4844}
         .label{display:block;font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:.4rem}
       `}</style>
     </div>

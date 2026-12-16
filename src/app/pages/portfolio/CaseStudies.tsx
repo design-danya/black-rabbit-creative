@@ -960,7 +960,7 @@ export default function CaseStudies() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mb-8"
           >
-            <span className="block text-[11px] uppercase tracking-[0.35em] mb-4" style={{ color: "#8869fd" }}>
+            <span className="block text-[11px] uppercase tracking-[0.35em] mb-4 text-[#8869fd]">
               Why Practice Briefs?
             </span>
             <h2

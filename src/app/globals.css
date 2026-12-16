@@ -150,27 +150,68 @@ body {
   background-image: none;
 }
 
-/* --- Pattern D · Graffiti Ears -------------------------------------------
+/* --- Pattern D - Graffiti Ears -------------------------------------------
    "Pattern D at 10-20% behind a page reads as surface... Never under a logo
-   or copy." It sits on the section ground, under everything, at 14%, and only
-   on studio pages - [data-brand="work"] is excluded so the client work keeps
-   the type and colour system with nothing laid over it.
+   or copy."
+
+   Two things make that rule hold here without hand-tagging 31 sections:
+
+   - `section` (not any .bg-black element) keeps it off cards, popups and
+     small Ink panels, which are objects, not pages.
+   - `:not(:has(h1))` takes out every page hero automatically, because the
+     hero is where the logo and the headline live. That is the brand rule
+     expressed as a selector rather than as a list I would have to maintain.
+
+   8% rather than the guide's 10-20%: that range is written for print, where
+   the tile is placed at a known size on paper. On a backlit screen the same
+   Paper-on-Ink tile at 14% read as wallpaper competing with the copy, which
+   is the opposite of "reads as surface". 8% is the on-screen equivalent.
+   /work is excluded entirely: those pages are the client's.
    -------------------------------------------------------------------------- */
-[data-brand="studio"] .bg-black::before,
-[data-brand="studio"] .bg-\[\#0B0B0B\]::before {
+[data-brand="studio"] section.bg-black:not(:has(h1))::before,
+[data-brand="studio"] section.bg-\[\#0B0B0B\]:not(:has(h1))::before {
   content: "";
   position: absolute;
   inset: 0;
   background-image: url("/assets/brand/pattern-d-paper.webp");
-  background-size: 760px;
+  background-size: 900px;
   background-repeat: repeat;
-  opacity: 0.14;
+  opacity: 0.08;
   pointer-events: none;
   z-index: 0;
 }
-[data-brand="studio"] .bg-black,
-[data-brand="studio"] .bg-\[\#0B0B0B\] { position: relative; }
+[data-brand="studio"] section.bg-black:not(:has(h1)),
+[data-brand="studio"] section.bg-\[\#0B0B0B\]:not(:has(h1)) { position: relative; }
 
-/* Never under a logo or copy: anything that carries content sits above it. */
-[data-brand="studio"] .bg-black > *,
-[data-brand="studio"] .bg-\[\#0B0B0B\] > * { position: relative; z-index: 1; }
+[data-brand="studio"] section.bg-black:not(:has(h1)) > *,
+[data-brand="studio"] section.bg-\[\#0B0B0B\]:not(:has(h1)) > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* --- The last of the violet ----------------------------------------------
+   Violet is retired ("reads as AI design"). The 335 `text-[#8869fd]` uses are
+   already remapped above. These are the stragglers in other Tailwind
+   positions, handled here rather than in 20 separate files. Same two-ground
+   logic: Graphite is the default because Paper is the default ground, and the
+   dark-section rule follows it so it wins on source order.
+   -------------------------------------------------------------------------- */
+.text-\[\#a894f0\] { color: #4A4844; }
+.bg-black .text-\[\#a894f0\],
+.bg-\[\#0B0B0B\] .text-\[\#a894f0\],
+.bg-\[\#111\] .text-\[\#a894f0\] { color: #D8D3C8; }
+
+.border-\[\#7c5fe6\]\/40 { border-color: rgba(216, 211, 200, 0.4); }
+.border-\[\#7c5fe6\]\/30 { border-color: rgba(216, 211, 200, 0.3); }
+.focus\:border-\[\#7c5fe6\]:focus { border-color: #D8D3C8; }
+.decoration-\[\#5b3fd6\]\/40 { text-decoration-color: rgba(216, 211, 200, 0.4); }
+
+/* Ink button hovering to violet becomes Ink hovering to Graphite: still two
+   brand values, and the white label keeps its contrast. */
+.hover\:bg-\[\#4a32b0\]:hover { background-color: #4A4844; }
+
+/* Plates behind the Sequoia packaging shots on the services page. These are
+   our backdrop, not the client's palette, so they come to Ink. (Sequoia's and
+   Basic Balance's own documented colours inside the case studies are left
+   exactly as they are - those belong to the client.) */
+.bg-\[\#5a2d82\], .bg-\[\#3a2a52\], .bg-\[\#4a2060\] { background-color: #0B0B0B; }

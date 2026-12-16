@@ -1,0 +1,6 @@
+public/assets/footer-logo.png
+public/assets/navbar-logo.png
+public/assets/placeholder-hero.png
+public/assets/placeholder-large.png
+public/assets/placeholder-portfolio.png
+public/assets/placeholder-small.png
