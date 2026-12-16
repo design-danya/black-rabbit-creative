@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 import { Accordion } from "../../components/Accordion";
+import { Numeral, PageFoot, RunningHead } from "../../components/GuidePage";
 import { faqData } from "../../data/faq";
 
 export default function FAQ() {
@@ -17,7 +18,7 @@ export default function FAQ() {
   return (
     <div className="bg-[#0B0B0B] text-white min-h-screen">
       {/* ─── HERO ─── */}
-      <section className="px-6 md:px-16 lg:px-24 pt-40 pb-16 md:pb-24 max-w-7xl mx-auto">
+      <section className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-28 lg:pt-32 pb-14 lg:pb-20">
         <Link
           href="/about"
           className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors mb-10"
@@ -38,8 +39,8 @@ export default function FAQ() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-          className="font-black uppercase tracking-[0.07em] leading-[0.93] max-w-5xl"
-          style={{ fontSize: "clamp(2.5rem, 6vw, 6rem)" }}
+          className="brc-display font-black uppercase"
+          style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}
         >
           Got <em className="not-italic text-[#8869fd]">questions?</em>
         </motion.h1>
@@ -48,7 +49,7 @@ export default function FAQ() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.25 }}
-          className="text-gray-400 leading-[1.9] max-w-2xl mt-8"
+          className="text-lg leading-[1.5] max-w-[38em] mt-8"
         >
           Everything you need to know about working with Black Rabbit Creative — from our process and pricing to getting started on your next project.
         </motion.p>
@@ -58,38 +59,37 @@ export default function FAQ() {
       {faqData.map((category, catIdx) => (
         <section
           key={category.title}
-          className={`px-6 md:px-16 lg:px-24 py-16 md:py-20 ${
-            catIdx % 2 === 0 ? "bg-[#0B0B0B]" : "bg-[#0B0B0B]"
-          } border-t border-white/5`}
+          className={`py-7 ${catIdx % 2 === 0 ? "bg-white text-[#0B0B0B]" : ""}`}
         >
-          <div className="max-w-4xl mx-auto">
-            <motion.h2
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-40px" }}
-              transition={{ duration: 0.6 }}
-              className="font-black uppercase tracking-[0.07em] text-lg md:text-xl mb-2"
-            >
-              {category.title}
-            </motion.h2>
-
-            <div>
-              <Accordion items={category.items} idPrefix={`faq-${catIdx}`} />
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+            <RunningHead n={String(catIdx + 1).padStart(2, "0")} title="Frequently Asked Questions" />
+            <div className="grid lg:grid-cols-12 gap-x-6 gap-y-8 mt-5 mb-12 lg:mb-14">
+              <div className="lg:col-span-5 flex lg:flex-col items-start justify-between gap-8">
+                <h2 className="font-black uppercase" style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}>
+                  {category.title}
+                </h2>
+                <span className="hidden sm:block"><Numeral n={String(catIdx + 1).padStart(2, "0")} /></span>
+              </div>
+              <div className="lg:col-span-7">
+                <Accordion items={category.items} idPrefix={`faq-${catIdx}`} />
+              </div>
             </div>
+            <PageFoot n={String(catIdx + 1).padStart(2, "0")} />
           </div>
         </section>
       ))}
 
       {/* ─── CTA ─── */}
-      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
-        <div className="max-w-4xl mx-auto text-center">
+      <section className="py-7">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+          <RunningHead n={String(faqData.length + 1).padStart(2, "0")} title="Get in touch" />
           <motion.h2
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="font-black uppercase tracking-[0.07em] leading-[0.95] mb-6"
-            style={{ fontSize: "clamp(1.8rem, 3.5vw, 3rem)" }}
+            className="font-black uppercase max-w-[9em] mt-8 mb-8"
+            style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}
           >
             Still have <em className="not-italic text-[#8869fd]">questions?</em>
           </motion.h2>
@@ -98,7 +98,7 @@ export default function FAQ() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-gray-400 leading-[1.9] mb-10 max-w-lg mx-auto"
+            className="text-lg leading-[1.5] mb-8 max-w-[34em]"
           >
             Reach out directly — we're happy to answer anything about our services, process, or how we can help your brand.
           </motion.p>
@@ -117,6 +117,7 @@ export default function FAQ() {
               </span>
             </Link>
           </motion.div>
+          <div className="mt-12 lg:mt-16"><PageFoot n={String(faqData.length + 1).padStart(2, "0")} /></div>
         </div>
       </section>
     </div>

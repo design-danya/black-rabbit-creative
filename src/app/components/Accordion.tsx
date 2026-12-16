@@ -32,7 +32,7 @@ export function Accordion({ items, idPrefix }: { items: AccordionEntry[]; idPref
       {items.map((item, i) => {
         const isOpen = !!open[i]
         return (
-          <div key={item.q} className="border-t border-white/8">
+          <div key={item.q} className="border-t border-[color:var(--brc-figure)]">
             <button
               type="button"
               onClick={() => setOpen((p) => ({ ...p, [i]: !p[i] }))}
@@ -41,8 +41,8 @@ export function Accordion({ items, idPrefix }: { items: AccordionEntry[]; idPref
               className="w-full flex items-start justify-between gap-6 py-6 md:py-7 text-left group"
             >
               <span
-                className={`text-[15px] md:text-base font-semibold leading-snug transition-colors duration-300 ${
-                  isOpen ? 'text-[#8869fd]' : 'text-white/80 group-hover:text-white'
+                className={`text-lg font-bold leading-snug transition-colors duration-300 ${
+                  isOpen ? 'text-[#8869fd]' : 'text-[color:var(--brc-figure)]'
                 }`}
               >
                 {item.q}
@@ -51,7 +51,7 @@ export function Accordion({ items, idPrefix }: { items: AccordionEntry[]; idPref
                 {isOpen ? (
                   <Minus size={16} className="text-[#8869fd]" />
                 ) : (
-                  <Plus size={16} className="text-white/30 group-hover:text-white/60 transition-colors" />
+                  <Plus size={16} className="text-[color:var(--brc-figure)]" />
                 )}
               </span>
             </button>
@@ -63,11 +63,11 @@ export function Accordion({ items, idPrefix }: { items: AccordionEntry[]; idPref
             >
               <div className="overflow-hidden">
                 <div className="pb-7 pr-4 md:pr-12">
-                  <p className="text-gray-400 text-sm leading-[1.9]">{item.a}</p>
+                  <p className="text-base leading-[1.5]">{item.a}</p>
                   {item.link ? (
                     <a
                       href={item.link.href}
-                      className="inline-flex items-center gap-1.5 mt-4 text-sm font-semibold text-[#8869fd] hover:text-white transition-colors duration-300"
+                      className="inline-flex items-center gap-1.5 mt-4 text-sm font-semibold text-[color:var(--brc-figure)] underline underline-offset-4"
                     >
                       {item.link.label}
                       <ArrowRight size={14} />
@@ -79,7 +79,7 @@ export function Accordion({ items, idPrefix }: { items: AccordionEntry[]; idPref
           </div>
         )
       })}
-      <div className="border-t border-white/8" />
+      <div className="border-t border-[color:var(--brc-figure)]" />
     </div>
   )
 }

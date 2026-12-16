@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { motion } from "motion/react";
+import { PageFoot, RunningHead } from "../components/GuidePage";
 import { useSEO } from "../components/useSEO";
 
 function JotForm() {
@@ -100,8 +101,8 @@ export default function Contact() {
     canonical: "/contact",
   });
   return (
-    <div className="bg-[#0B0B0B] text-[#F4F1EA] min-h-screen pt-28 pb-16 px-6">
-      <div className="max-w-3xl w-full mx-auto">
+    <div className="bg-[#0B0B0B] text-[#F4F1EA] min-h-screen pt-28 lg:pt-32 pb-7">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
 
         {/* Heading */}
         <motion.div
@@ -109,8 +110,8 @@ export default function Contact() {
           animate={{ opacity: 1, y: 0 }}
           className="mb-10"
         >
-          <h1 className="text-4xl md:text-5xl font-bold uppercase tracking-[0.07em] mb-4">Let's Talk</h1>
-          <p className="text-gray-500 max-w-xl">
+          <h1 className="brc-display font-black uppercase mb-6" style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}>Let's Talk</h1>
+          <p className="text-lg leading-[1.5] max-w-[34em]">
             Ready to start your next project? Fill out the form below or reach us directly.
           </p>
         </motion.div>
@@ -120,17 +121,17 @@ export default function Contact() {
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.15 }}
-          className="flex flex-wrap gap-x-12 gap-y-4 mb-10 pb-10 border-b border-white/15"
+          className="grid sm:grid-cols-2 gap-x-3 gap-y-6 mb-14"
         >
-          <div>
+          <div className="border-t-[3px] border-[#F4F1EA] pt-3">
             <span className="block text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-1">Email</span>
-            <a href="mailto:hello@blackrabbit-creative.com" className="brc-hit inline-block text-base hover:underline">
+            <a href="mailto:hello@blackrabbit-creative.com" className="brc-hit inline-block text-xl font-bold hover:underline">
               hello@blackrabbit-creative.com
             </a>
           </div>
-          <div>
+          <div className="border-t-[3px] border-[#F4F1EA] pt-3">
             <span className="block text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-1">Phone</span>
-            <a href="tel:8024160905" className="brc-hit inline-block text-base hover:underline">802-416-0905</a>
+            <a href="tel:8024160905" className="brc-hit inline-block text-xl font-bold hover:underline">802-416-0905</a>
           </div>
         </motion.div>
 
@@ -139,13 +140,11 @@ export default function Contact() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.25 }}
-          className="mb-10"
+          className="mb-14"
         >
-          <JotForm />
+          <RunningHead n="01" title="Project form" />
+          <div className="mt-8"><JotForm /></div>
         </motion.div>
-
-        {/* Divider */}
-        <div className="border-t border-white/15 mb-10" />
 
         {/* Moxie booking — full width */}
         <motion.div
@@ -153,14 +152,12 @@ export default function Contact() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.35 }}
         >
-          <h3 className="text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-6">
-            Book a Discovery Call
-          </h3>
+          <h2 className="sr-only">Book a Discovery Call</h2>
+          <RunningHead n="02" title="Book a Discovery Call" />
+          <div className="h-8" />
           <MoxieBooking />
+          <div className="h-14" />
         </motion.div>
-
-        {/* Divider */}
-        <div className="border-t border-white/15 my-10" />
 
         {/* Reviews Widget */}
         <motion.div
@@ -168,10 +165,10 @@ export default function Contact() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.45 }}
         >
-          <h3 className="text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-6">
-            Reviews
-          </h3>
-          <div className="border border-black/10 bg-[#F4F1EA] p-6 md:p-8">
+          <h2 className="sr-only">Reviews</h2>
+          <RunningHead n="03" title="Reviews" />
+          <div className="h-8" />
+          <div className="bg-[#F4F1EA] text-[#0B0B0B] p-6 md:p-10 mb-12">
             <div className="flex items-center gap-1 text-[#0B0B0B] text-xl mb-4" aria-label="5 star reviews">
               ★★★★★
             </div>
@@ -194,6 +191,7 @@ export default function Contact() {
             </a>
           </div>
         </motion.div>
+        <PageFoot n="03" />
 
       </div>
     </div>

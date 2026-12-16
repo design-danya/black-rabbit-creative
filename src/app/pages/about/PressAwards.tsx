@@ -1,7 +1,8 @@
 'use client'
 import Link from 'next/link';
 import { motion } from "motion/react";
-import { ArrowLeft, ArrowRight, Award, Newspaper } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Numeral, PageFoot, RunningHead } from "../../components/GuidePage";
 import { useSEO } from "../../components/useSEO";
 
 /**
@@ -73,7 +74,7 @@ export default function PressAwards() {
   return (
     <div className="bg-[#0B0B0B] text-white min-h-screen">
       {/* ─── HERO ─── */}
-      <section className="px-6 md:px-16 lg:px-24 pt-40 pb-16 md:pb-24 max-w-7xl mx-auto">
+      <section className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-28 lg:pt-32 pb-14 lg:pb-20">
         <Link
           href="/about"
           className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors mb-10"
@@ -94,8 +95,8 @@ export default function PressAwards() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-          className="font-black uppercase tracking-[0.07em] leading-[0.93] max-w-5xl"
-          style={{ fontSize: "clamp(2.5rem, 6vw, 6rem)" }}
+          className="brc-display font-black uppercase"
+          style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}
         >
           Press &{" "}
           <em className="not-italic text-[#8869fd]">Awards</em>
@@ -105,24 +106,25 @@ export default function PressAwards() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.25 }}
-          className="text-gray-400 leading-[1.9] max-w-2xl mt-8"
+          className="text-lg leading-[1.5] max-w-[38em] mt-8"
         >
           Black Rabbit Creative has consistently been recognized for excellence in design, business leadership, and community involvement across New Hampshire and beyond.
         </motion.p>
       </section>
 
       {/* ─── LATEST RECOGNITION HIGHLIGHT ─── */}
-      <section className="px-6 md:px-16 lg:px-24 pb-16 md:pb-24 border-t border-white/5">
-        <div className="max-w-7xl mx-auto pt-16 md:pt-24">
+      <section className="bg-white text-[#0B0B0B] py-7">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+          <RunningHead n="01" title="Latest Recognition — 2026" />
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="relative border border-[#0B0B0B]/30 bg-[#0B0B0B]/5 p-8 md:p-12"
+            className="mt-5 mb-12 lg:mb-14"
           >
-            <div className="flex flex-col md:flex-row items-center gap-6 md:gap-10">
-              <div className="shrink-0 w-32 sm:w-40 md:w-44 lg:w-52 flex flex-col gap-4">
+            <div className="grid md:grid-cols-12 gap-8 md:gap-6 items-start">
+              <div className="md:col-span-5 order-2 md:order-1 grid grid-cols-2 gap-3 items-start">
                 <div className="bg-white p-3">
                   <img
                     src={gdusaBadge}
@@ -137,54 +139,43 @@ export default function PressAwards() {
                 <img
                   src={latestAwardImage}
                   alt="2026 GDUSA Health+Wellness Design Award — Fortified Motherhood brand collateral designed by Black Rabbit Creative"
-                  className="w-full h-auto object-contain rounded-sm"
+                  className="w-full h-auto object-contain"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
-              <div className="flex-1">
-                <div className="flex items-start gap-5 mb-4">
-                  <div className="shrink-0 w-12 h-12 flex items-center justify-center bg-[#0B0B0B]/20 text-[#8869fd]">
-                    <Award size={24} />
-                  </div>
+              <div className="md:col-span-7 order-1 md:order-2 md:pl-6">
+                <div className="flex items-start justify-between gap-6 mb-6">
                   <div>
-                    <span className="block text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-3">
-                      Latest Recognition — 2026
-                    </span>
                     <h2
-                      className="font-black uppercase tracking-[0.07em] leading-tight mb-4"
-                      style={{ fontSize: "clamp(1.3rem, 2.5vw, 2rem)" }}
+                      className="font-black uppercase"
+                      style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}
                     >
                       Health+Wellness Design Award
                     </h2>
                   </div>
+                  <span className="hidden lg:block"><Numeral n="01" /></span>
                 </div>
-                <p className="text-gray-400 leading-[1.9]">
+                <p className="text-lg leading-[1.5]">
                   Fortified Motherhood won a 2026 Health+Wellness Design Award from Graphic Design USA, in the 25th annual edition of the program. The category spans traditional medicine, healthcare services, healthy lifestyles, self-care and public health, judged across design firms, agencies, corporations and institutions.
                 </p>
-                <p className="text-gray-400 leading-[1.9] mt-4">
-                  It is the studio&rsquo;s second GDUSA award, after the 2025 American Package Design Award for the Granite Roots <em className="not-italic text-white">Cheshire Czech</em> beer label &mdash; two wins in two different disciplines.
+                <p className="text-lg leading-[1.5] mt-4">
+                  It is the studio&rsquo;s second GDUSA award, after the 2025 American Package Design Award for the Granite Roots <em className="not-italic font-bold">Cheshire Czech</em> beer label &mdash; two wins in two different disciplines.
                 </p>
               </div>
             </div>
           </motion.div>
+          <PageFoot n="01" />
         </div>
       </section>
 
       {/* ─── MAJOR AWARDS ─── */}
-      <section className="px-6 md:px-16 lg:px-24 py-16 md:py-24 bg-[#0B0B0B] border-t border-white/5">
-        <div className="max-w-7xl mx-auto">
-          <motion.span
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className={sectionLabel}
-          >
-            Major Awards
-          </motion.span>
+      <section className="py-7">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+          <RunningHead n="02" title="Major Awards" />
+          <div aria-hidden className="flex justify-end mt-5 mb-8"><Numeral n="02" /></div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-white/5">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-3 gap-y-10 mb-12 lg:mb-14">
             {majorAwards.map((a, i) => (
               <motion.div
                 key={a.award}
@@ -192,34 +183,28 @@ export default function PressAwards() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.6 }}
-                className="bg-[#0B0B0B] p-8 md:p-10 flex flex-col"
+                className="border-t-[3px] border-[#F4F1EA] pt-4 pr-4 flex flex-col"
               >
                 <span className="text-[#8869fd] text-sm font-mono mb-4">{a.year}</span>
-                <h3 className="font-black uppercase tracking-[0.07em] text-base leading-tight mb-3">
+                <h3 className="font-black uppercase text-[2rem] mb-3">
                   {a.award}
                 </h3>
                 <p className="text-[11px] uppercase tracking-[0.2em] text-white/40 mb-4">{a.org}</p>
                 {a.desc && (
-                  <p className="text-gray-500 text-sm leading-[1.8] mt-auto">{a.desc}</p>
+                  <p className="text-base leading-[1.5]">{a.desc}</p>
                 )}
               </motion.div>
             ))}
           </div>
+          <PageFoot n="02" />
         </div>
       </section>
 
       {/* ─── PROFESSIONAL RECOGNITION TIMELINE ─── */}
-      <section className="px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
-        <div className="max-w-5xl mx-auto">
-          <motion.span
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className={sectionLabel}
-          >
-            Professional Recognition
-          </motion.span>
+      <section className="bg-white text-[#0B0B0B] py-7">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+          <RunningHead n="03" title="Professional Recognition" />
+          <div aria-hidden className="flex justify-end mt-5 mb-8"><Numeral n="03" /></div>
 
           <div>
             {professionalRecognition.map((item, i) => (
@@ -229,39 +214,29 @@ export default function PressAwards() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-20px" }}
                 transition={{ delay: i * 0.04, duration: 0.5 }}
-                className="border-t border-white/8 py-6 md:py-7 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-start"
+                className="border-t border-[#0B0B0B] py-5 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-start"
               >
                 <span className="md:col-span-2 text-[#8869fd] text-sm font-mono shrink-0">
                   {item.year}
                 </span>
-                <h3 className="md:col-span-5 font-semibold text-[15px] leading-snug text-white/90">
+                <h3 className="md:col-span-5 font-bold text-lg leading-snug">
                   {item.award}
                 </h3>
-                <p className="md:col-span-5 text-sm text-gray-500 leading-[1.7]">
+                <p className="md:col-span-5 text-base leading-[1.5]">
                   {item.org}
                 </p>
               </motion.div>
             ))}
-            <div className="border-t border-white/8" />
           </div>
+          <div className="mt-8"><PageFoot n="03" /></div>
         </div>
       </section>
 
       {/* ─── PRESS COVERAGE ─── */}
-      <section className="px-6 md:px-16 lg:px-24 py-16 md:py-24 bg-[#0B0B0B] border-t border-white/5">
-        <div className="max-w-5xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="flex items-center gap-3 mb-12"
-          >
-            <Newspaper size={16} className="text-[#8869fd]" />
-            <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">
-              Recent Press Coverage
-            </span>
-          </motion.div>
+      <section className="py-7">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+          <RunningHead n="04" title="Recent Press Coverage" />
+          <div aria-hidden className="flex justify-end mt-5 mb-8"><Numeral n="04" /></div>
 
           <div className="space-y-0">
             {pressItems.map((item, i) => (
@@ -271,7 +246,7 @@ export default function PressAwards() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-20px" }}
                 transition={{ delay: i * 0.05, duration: 0.5 }}
-                className="border-t border-white/8 py-8 md:py-10"
+                className="border-t border-[#F4F1EA] py-6"
               >
                 <div className="flex flex-col md:flex-row md:items-start gap-4 md:gap-8">
                   <div className="shrink-0 md:w-20">
@@ -281,29 +256,30 @@ export default function PressAwards() {
                     <p className="text-[10px] uppercase tracking-[0.25em] text-white/35 mb-2">
                       {item.publication}
                     </p>
-                    <h3 className="font-bold text-base md:text-lg leading-snug text-white mb-2">
+                    <h3 className="font-bold text-xl leading-snug mb-2">
                       "{item.title}"
                     </h3>
-                    <p className="text-sm text-gray-500 leading-[1.8]">{item.desc}</p>
+                    <p className="text-base leading-[1.5] max-w-[40em]">{item.desc}</p>
                   </div>
                 </div>
               </motion.div>
             ))}
-            <div className="border-t border-white/8" />
           </div>
+          <div className="mt-8"><PageFoot n="04" /></div>
         </div>
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
-        <div className="max-w-4xl mx-auto text-center">
+      <section className="py-7">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+          <RunningHead n="05" title="Start a project" />
           <motion.h2
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="font-black uppercase tracking-[0.07em] leading-[0.95] mb-6"
-            style={{ fontSize: "clamp(1.8rem, 3.5vw, 3rem)" }}
+            className="font-black uppercase max-w-[9em] mt-8 mb-8"
+            style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}
           >
             Ready to build something{" "}
             <em className="not-italic text-[#8869fd]">award-winning?</em>
@@ -313,7 +289,7 @@ export default function PressAwards() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-gray-400 leading-[1.9] mb-10 max-w-lg mx-auto"
+            className="text-lg leading-[1.5] mb-8 max-w-[34em]"
           >
             Let's create work that gets noticed — and gets results.
           </motion.p>
@@ -332,6 +308,7 @@ export default function PressAwards() {
               </span>
             </Link>
           </motion.div>
+          <div className="mt-12 lg:mt-16"><PageFoot n="05" /></div>
         </div>
       </section>
     </div>

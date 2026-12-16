@@ -2,6 +2,7 @@
 import { motion } from "motion/react";
 import Link from 'next/link';
 import { ArrowUpRight } from "lucide-react";
+import { PageFoot, Photo, RunningHead, Scratch } from "../components/GuidePage";
 import { useSEO } from "../components/useSEO";
 
 const services = [
@@ -101,8 +102,8 @@ export default function Services() {
     canonical: "/services",
   });
   return (
-    <div className="bg-white min-h-screen pt-28 pb-12 px-6 md:px-16 lg:px-24">
-      <div className="max-w-7xl mx-auto">
+    <div className="bg-white text-[#0B0B0B] min-h-screen pt-28 lg:pt-32 pb-7 overflow-hidden">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
 
         {/* Hero statement */}
         <motion.div
@@ -111,7 +112,7 @@ export default function Services() {
           transition={{ duration: 0.8 }}
           className="mb-10 md:mb-14"
         >
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black uppercase tracking-[0.07em] leading-[0.95] max-w-4xl">
+          <h1 className="brc-display font-black uppercase" style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}>
             What we{" "}
             <em className="not-italic text-[#8869fd]">do.</em>
           </h1>
@@ -119,12 +120,24 @@ export default function Services() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
-            className="text-gray-500 mt-6 max-w-lg"
+            className="text-lg leading-[1.5] mt-6 max-w-[30em]"
           >
             We don't do everything. We do the right things — with precision,
             taste, and zero filler.
           </motion.p>
         </motion.div>
+
+        {/* p38: a real place from the studio's own library, hard edges */}
+        <div className="relative -mx-6 md:-mx-12 lg:-mx-16 mb-7">
+          <Photo
+            name="studio"
+            alt="The Black Rabbit studio wall: framed art around a neon sign reading Distinct By Design"
+            position="center 40%"
+            className="h-[clamp(220px,34vw,480px)]"
+          />
+          <Scratch mark="04" className="w-[80px] lg:w-[130px] right-[5%] bottom-[10%]" />
+        </div>
+        <RunningHead n="01" title="Services" />
 
         {/* Services list */}
         <div className="space-y-0">
@@ -135,20 +148,20 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.6, delay: index * 0.05 }}
-              className="group border-t border-gray-200 py-12 md:py-16"
+              className="group border-t-[3px] border-[#0B0B0B] mt-5 pt-5 pb-12 md:pb-16"
             >
-              <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-start">
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
 
                 {/* Number */}
-                <div className="md:col-span-1">
-                  <span className="text-xs tracking-[0.2em] text-[#8869fd] font-mono">
+                <div className="md:col-span-2">
+                  <span className="brc-numeral">
                     {service.num}
                   </span>
                 </div>
 
                 {/* Title + tagline */}
                 <div className="md:col-span-3">
-                  <h2 className="text-2xl md:text-3xl font-black uppercase tracking-[0.04em] group-hover:text-[#8869fd] transition-colors duration-300 mb-2">
+                  <h2 className="text-[2.5rem] lg:text-5xl font-black uppercase mb-3">
                     {service.title}
                   </h2>
                   <p className="text-[11px] uppercase tracking-[0.2em] text-gray-400">
@@ -158,7 +171,7 @@ export default function Services() {
 
                 {/* Description + best for */}
                 <div className="md:col-span-4">
-                  <p className="text-gray-500 leading-relaxed mb-4">
+                  <p className="text-base leading-[1.5] mb-4 whitespace-pre-line">
                     {service.description}
                   </p>
                   <p className="text-[11px] uppercase tracking-[0.2em] text-gray-400">
@@ -168,7 +181,7 @@ export default function Services() {
                 </div>
 
                 {/* List items + CTA */}
-                <div className="md:col-span-4">
+                <div className="md:col-span-3">
                   <p className="text-[10px] uppercase tracking-[0.3em] text-gray-400 mb-3">
                     {service.listLabel}
                   </p>
@@ -176,9 +189,9 @@ export default function Services() {
                     {service.items.map((item) => (
                       <li
                         key={item}
-                        className="flex items-center gap-2 text-[12px] text-gray-600"
+                        className="flex items-center gap-2 text-base"
                       >
-                        <span className="w-1 h-1 rounded-full bg-[#0B0B0B] shrink-0" />
+                        <span className="w-1.5 h-1.5 bg-[#0B0B0B] shrink-0" />
                         {item}
                       </li>
                     ))}
@@ -197,8 +210,6 @@ export default function Services() {
               </div>
             </motion.div>
           ))}
-          {/* Bottom border */}
-          <div className="border-t border-gray-200" />
         </div>
 
         {/* Bottom CTA */}
@@ -206,18 +217,20 @@ export default function Services() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="mt-24 md:mt-32 text-center"
+          className="mt-6 mb-14 lg:mb-20 pt-5 border-t-[3px] border-[#0B0B0B]"
         >
           <p className="text-sm uppercase tracking-[0.2em] text-gray-400 mb-4">
             Have something in mind?
           </p>
           <Link
             href="/contact"
-            className="brc-hit inline-block text-2xl md:text-3xl font-black uppercase tracking-[0.07em] hover:text-[#8869fd] transition-colors border-b-2 border-black hover:border-[#0B0B0B] pb-1"
+            className="inline-block font-black uppercase underline-offset-[0.12em] decoration-[0.05em] hover:underline"
+            style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}
           >
             Let's talk about it
           </Link>
         </motion.div>
+        <PageFoot n="01" />
       </div>
     </div>
   );
