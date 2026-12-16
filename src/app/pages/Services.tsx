@@ -9,9 +9,9 @@ import { useSEO } from "../components/useSEO";
 const services = [
   {
     title: "Brand Identity Design",
-    tagline: "Build a brand with clarity, cohesion, and presence.",
+    tagline: "A whole brand, drawn to work together.",
     description:
-      "Brand identity design is more than a logo — it's the complete visual foundation of your business. At Black Rabbit Creative, we develop thoughtful identity systems that ensure your brand looks consistent, confident, and recognizable across every touchpoint.",
+      "Brand identity design covers the logo and everything around it: type, color, illustration and the rules for using them. Your sign, your label and your website look like they came from the same place, and people know it's you.",
     listLabel: "Includes",
     items: [
       "Brand strategy foundations",
@@ -21,14 +21,14 @@ const services = [
       "Core brand assets",
       "Brand guidelines",
     ],
-    bestFor: "Businesses ready to build or fully refresh their brand.",
+    bestFor: "A new business, or one that has outgrown its first logo.",
     to: "/services/brand-identity",
   },
   {
     title: "Logo Design",
-    tagline: "Distinctive marks built with purpose.",
+    tagline: "One mark nobody else could use.",
     description:
-      "A strong logo should be simple, memorable, and built to last. Whether you need a focused standalone mark or a logo within a broader system, each design is crafted to work clearly across digital and print applications.",
+      "A good logo is simple enough to remember and specific enough that it could only be yours. I draw it by hand, then test it small, large and in one color, so it holds up on a business card and on a truck.",
     listLabel: "Focus areas",
     items: [
       "Custom logo design",
@@ -36,14 +36,14 @@ const services = [
       "Responsive logo variations",
       "File packages for real-world use",
     ],
-    bestFor: "Businesses that need a professional, versatile logo solution.",
+    bestFor: "A business that needs the mark now and the rest later.",
     to: "/services/logo-design",
   },
   {
     title: "Packaging Design",
-    tagline: "Designed to stand out on the shelf.",
+    tagline: "Made to be picked up.",
     description:
-      "In competitive retail environments, packaging has seconds to make an impression. Black Rabbit Creative creates packaging that captures attention, communicates clearly, and reflects the quality of what's inside.",
+      "A shopper gives your package a few seconds, next to ten others. Packaging design has to stop them, say what it is and make them want it. I design the label or box, then set up the files for your printer.",
     listLabel: "Capabilities",
     items: [
       "Product packaging design",
@@ -52,14 +52,14 @@ const services = [
       "Print production setup",
       "Packaging line extensions",
     ],
-    bestFor: "Product-based businesses ready to elevate their shelf presence.",
+    bestFor: "A product that's better than its package.",
     to: "/services/packaging-design",
   },
   {
     title: "Graphic Design & Illustration",
-    tagline: "Strategic visuals with personality and purpose.",
+    tagline: "Everything else your brand has to show up on.",
     description:
-      "Beyond core branding, consistent visual design keeps your brand cohesive across every touchpoint. Black Rabbit Creative provides thoughtful graphic design and custom illustration that support your brand while adding distinctive character where it matters.\n\nWhether you need polished marketing materials or bespoke illustrated assets, every piece is created to align with your brand system and communicate with clarity and confidence.",
+      "Menus, posters, postcards, social graphics, event signs. Once you have a brand, every piece should look like it belongs to it.\n\nI also draw custom illustrations and icons: a plant, an animal, a building, whatever tells people it's you.",
     listLabel: "Common projects",
     items: [
       "Marketing and promotional materials",
@@ -69,14 +69,14 @@ const services = [
       "Event and campaign design",
       "Ongoing design support",
     ],
-    bestFor: "Brands that want cohesive visuals with a distinctive edge.",
+    bestFor: "A business with a brand already, and a list of things that need designing.",
     to: "/services/graphic-design",
   },
   {
     title: "Brewery Branding",
     tagline: "From taproom to tap handle.",
     description:
-      "Craft breweries need brands that are as bold as their beers. We build complete brewery identity systems — from logo and label design to taproom signage, merchandise, and brand guidelines — creating cohesive visual ecosystems that build recognition on the shelf and loyalty at the bar.",
+      "Brewery branding has to work on a can in a cold case and on a sign across a dark room. I design the logo, the beer labels, the taproom signs, the merchandise and the brand guidelines, so a new release still looks like your brewery.",
     listLabel: "Capabilities",
     items: [
       "Brewery brand identity systems",
@@ -86,7 +86,7 @@ const services = [
       "Merchandise design",
       "Seasonal & limited-release labels",
     ],
-    bestFor: "Craft breweries and beverage brands launching or refreshing their identity.",
+    bestFor: "A craft brewery or drinks brand that's opening, or due for a new look.",
     to: "/services/brewery-branding",
   },
 ];
@@ -109,7 +109,7 @@ export default function Services() {
           className="mb-12 lg:mb-16"
         >
           <h1 className="brc-display font-black uppercase" style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}>
-            What we{" "}
+            What I{" "}
             <em className="not-italic brc-mark">do.</em>
           </h1>
           <motion.p
@@ -118,8 +118,8 @@ export default function Services() {
             transition={{ delay: 0.3 }}
             className="text-lg leading-[1.5] mt-6 max-w-[30em]"
           >
-            We don't do everything. We do the right things — with precision,
-            taste, and zero filler.
+            I draw brands by hand, for businesses that don't want to look like
+            everyone else in their category. Start with the one you need.
           </motion.p>
         </motion.div>
 
