@@ -64,7 +64,7 @@ export default function About() {
       {/* ─── HERO ─── */}
       <section className="relative pt-20 overflow-hidden">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-10 lg:pt-16 pb-12 lg:pb-16">
-          <span className="block text-[13px] uppercase text-[#8869fd] mb-14 lg:mb-24">
+          <span className="block text-base text-[#8869fd] mb-14 lg:mb-24">
             About Black Rabbit Creative
           </span>
           <motion.h1
@@ -162,7 +162,7 @@ export default function About() {
               </div>
               <div className="mt-4">
                 <p className="text-white font-black uppercase text-2xl">Danya Pugliese</p>
-                <p className="text-[#8869fd] text-[11px] uppercase tracking-[0.25em] mt-1">Founder & Creative Director</p>
+                <p className="text-[#8869fd] text-base mt-1">Founder & Creative Director</p>
               </div>
             </motion.div>
 
@@ -194,7 +194,7 @@ export default function About() {
               "GDUSA Awards 2025 & 2026",
               "Entrepreneur",
             ].map((tag) => (
-              <span key={tag} className="border-t-[3px] border-[#F4F1EA] pt-3 text-[13px] uppercase">
+              <span key={tag} className="border-t-[3px] border-[#F4F1EA] pt-3 text-base">
                 {tag}
               </span>
             ))}
@@ -259,7 +259,7 @@ export default function About() {
                 >
                   {stat.value}
                 </p>
-                <p className="text-[11px] uppercase tracking-[0.25em] text-[#8869fd] mb-3">
+                <p className="text-base text-[#8869fd] mb-3">
                   {stat.label}
                 </p>
                 <p className="text-base leading-[1.5]">{stat.sub}</p>
@@ -284,7 +284,7 @@ export default function About() {
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             <div>
-              <p className="text-[11px] uppercase tracking-[0.25em] text-white/40 mb-2">Email</p>
+              <p className="text-base mb-2">Email</p>
               <a
                 href="mailto:hello@blackrabbit-creative.com"
                 className="brc-hit inline-block text-white hover:text-[#8869fd] transition-colors"
@@ -293,7 +293,7 @@ export default function About() {
               </a>
             </div>
             <div>
-              <p className="text-[11px] uppercase tracking-[0.25em] text-white/40 mb-2">Phone</p>
+              <p className="text-base mb-2">Phone</p>
               <a
                 href="tel:8024160905"
                 className="brc-hit inline-block text-white hover:text-[#8869fd] transition-colors"

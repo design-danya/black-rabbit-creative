@@ -20,7 +20,7 @@ export default function FAQ() {
       <section className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-28 lg:pt-32 pb-14 lg:pb-20">
         <Link
           href="/about"
-          className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors mb-10"
+          className="brc-hit inline-flex items-center gap-2 text-base hover:text-[#8869fd] transition-colors mb-10"
         >
           <ArrowLeft size={12} /> About
         </Link>
@@ -29,7 +29,7 @@ export default function FAQ() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6 }}
-          className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-10"
+          className="block text-base text-[#8869fd] mb-10"
         >
           Frequently Asked Questions
         </motion.span>

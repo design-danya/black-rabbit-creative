@@ -60,7 +60,7 @@ const pressItems: PressRow[] = [
   { year: "2020", publication: "Restaurant Business Magazine", title: "Art Meets Hospitality: A Unique Concept", desc: "National feature on an innovative restaurant concept." },
 ];
 
-const sectionLabel = "block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-12";
+const sectionLabel = "block text-base text-[#8869fd] mb-12";
 
 export default function PressAwards() {
   useSEO({
@@ -76,7 +76,7 @@ export default function PressAwards() {
       <section className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-28 lg:pt-32 pb-14 lg:pb-20">
         <Link
           href="/about"
-          className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors mb-10"
+          className="brc-hit inline-flex items-center gap-2 text-base hover:text-[#8869fd] transition-colors mb-10"
         >
           <ArrowLeft size={12} /> About
         </Link>
@@ -187,7 +187,7 @@ export default function PressAwards() {
                 <h3 className="font-black uppercase text-[2rem] mb-3">
                   {a.award}
                 </h3>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-white/40 mb-4">{a.org}</p>
+                <p className="text-base mb-4">{a.org}</p>
                 {a.desc && (
                   <p className="text-base leading-[1.5]">{a.desc}</p>
                 )}
@@ -251,7 +251,7 @@ export default function PressAwards() {
                     <span className="text-[#8869fd] text-sm font-mono">{item.year}</span>
                   </div>
                   <div className="flex-1">
-                    <p className="text-[10px] uppercase tracking-[0.25em] text-white/35 mb-2">
+                    <p className="text-base mb-2">
                       {item.publication}
                     </p>
                     <h3 className="font-bold text-xl leading-snug mb-2">

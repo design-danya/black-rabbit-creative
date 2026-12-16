@@ -123,13 +123,13 @@ export default function Contact() {
           className="grid sm:grid-cols-2 gap-x-3 gap-y-6 mb-14"
         >
           <div className="border-t-[3px] border-[#F4F1EA] pt-3">
-            <span className="block text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-1">Email</span>
+            <span className="block text-base font-bold text-[#8869fd] mb-1">Email</span>
             <a href="mailto:hello@blackrabbit-creative.com" className="brc-hit inline-block text-xl font-bold hover:underline">
               hello@blackrabbit-creative.com
             </a>
           </div>
           <div className="border-t-[3px] border-[#F4F1EA] pt-3">
-            <span className="block text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-1">Phone</span>
+            <span className="block text-base font-bold text-[#8869fd] mb-1">Phone</span>
             <a href="tel:8024160905" className="brc-hit inline-block text-xl font-bold hover:underline">802-416-0905</a>
           </div>
         </motion.div>

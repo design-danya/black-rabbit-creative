@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { JsonLd } from '../components/JsonLd'
+import { breadcrumbSchema } from '../structured-data'
 import Contact from '../pages/Contact'
 
 export const metadata: Metadata = {
@@ -10,5 +12,10 @@ export const metadata: Metadata = {
 }
 
 export default function ContactPage() {
-  return <Contact />
+  return (
+    <>
+      <JsonLd schema={breadcrumbSchema([{ name: 'Contact', path: '/contact' }])} />
+      <Contact />
+    </>
+  )
 }

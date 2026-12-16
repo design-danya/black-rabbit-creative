@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { JsonLd } from '../../components/JsonLd'
+import { breadcrumbSchema } from '../../structured-data'
 import PressAwards from '../../pages/about/PressAwards'
 
 export const metadata: Metadata = {
@@ -10,5 +12,10 @@ export const metadata: Metadata = {
 }
 
 export default function PressAwardsPage() {
-  return <PressAwards />
+  return (
+    <>
+      <JsonLd schema={breadcrumbSchema([{ name: 'About', path: '/about' }, { name: 'Press & Awards', path: '/about/press-awards' }])} />
+      <PressAwards />
+    </>
+  )
 }

@@ -151,7 +151,7 @@ export default function Services() {
                   <h2 className="font-black uppercase mb-4" style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.9 }}>
                     {service.title}
                   </h2>
-                  <p className="text-[11px] uppercase tracking-[0.2em] text-gray-400">
+                  <p className="text-base">
                     {service.tagline}
                   </p>
                 </div>
@@ -161,7 +161,7 @@ export default function Services() {
                   <p className="text-base leading-[1.5] mb-4 whitespace-pre-line">
                     {service.description}
                   </p>
-                  <p className="text-[11px] uppercase tracking-[0.2em] text-gray-400">
+                  <p className="text-base">
                     <span className="text-[#0B0B0B] font-bold">Best for: </span>
                     {service.bestFor}
                   </p>
@@ -169,7 +169,7 @@ export default function Services() {
 
                 {/* List items + CTA */}
                 <div className="md:col-span-3">
-                  <p className="text-[10px] uppercase tracking-[0.3em] text-gray-400 mb-3">
+                  <p className="text-base mb-3">
                     {service.listLabel}
                   </p>
                   <ul className="space-y-2 mb-6">
@@ -185,7 +185,7 @@ export default function Services() {
                   </ul>
                   <Link
                     href={service.to}
-                    className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#0B0B0B] hover:text-[#8869fd] transition-colors duration-300 font-bold group/link"
+                    className="brc-hit inline-flex items-center gap-2 text-base text-[#0B0B0B] hover:text-[#8869fd] transition-colors duration-300 font-bold group/link"
                   >
                     Learn more
                     <ArrowUpRight
@@ -206,7 +206,7 @@ export default function Services() {
           viewport={{ once: true }}
           className="mt-6 mb-14 lg:mb-20 pt-5 border-t-[3px] border-[#0B0B0B]"
         >
-          <p className="text-sm uppercase tracking-[0.2em] text-gray-400 mb-4">
+          <p className="text-base mb-4">
             Have something in mind?
           </p>
           <Link
