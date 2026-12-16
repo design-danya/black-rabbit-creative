@@ -11,7 +11,9 @@ const DESCRIPTION =
 
 export const metadata: Metadata = {
   title: 'Elm City Brewing — Brewery Brand Identity Case Study',
-  description: DESCRIPTION,
+  // Search results cut off near 160 characters; the long one is for the markup.
+  description:
+    "Brand identity for Elm City Brewing, Keene NH's first brewery: a refined logo system, palette, illustrations, taproom signage and a 31-page brand guide.",
   keywords: [
     'brewery branding',
     'brewery logo design',

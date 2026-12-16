@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import MonadnockBerries from '../../pages/portfolio/MonadnockBerries'
+import { JsonLd } from '../../components/JsonLd'
+import { caseStudySchema, breadcrumbSchema } from '../../structured-data'
 
 export const metadata: Metadata = {
   title: "Monadnock Berries — Logo & Identity",
@@ -15,5 +17,27 @@ export const metadata: Metadata = {
 }
 
 export default function MonadnockBerriesPage() {
-  return <MonadnockBerries />
+  return (
+    <>
+      <JsonLd
+        schema={[
+          caseStudySchema({
+            name: "Monadnock Berries — Logo & Identity",
+            headline: "Monadnock Berries — Logo & Identity",
+            description: metadata.description as string,
+            path: '/work/monadnock-berries',
+            image: '/og/monadnock-berries.png',
+            clientName: 'Monadnock Berries',
+            year: '2026',
+            keywords: ['logo design', 'brand identity design'],
+          }),
+          breadcrumbSchema([
+            { name: 'Work', path: '/work' },
+            { name: 'Monadnock Berries', path: '/work/monadnock-berries' },
+          ]),
+        ]}
+      />
+      <MonadnockBerries />
+    </>
+  )
 }

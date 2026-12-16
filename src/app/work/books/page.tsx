@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import Books from '../../pages/portfolio/Books'
+import { JsonLd } from '../../components/JsonLd'
+import { breadcrumbSchema } from '../../structured-data'
 
 export const metadata: Metadata = {
   title: 'Book Design & Layout Portfolio',
@@ -10,5 +12,17 @@ export const metadata: Metadata = {
 }
 
 export default function BooksPage() {
-  return <Books />
+  return (
+    <>
+      <JsonLd
+        schema={[
+          breadcrumbSchema([
+            { name: 'Work', path: '/work' },
+            { name: 'Books', path: '/work/books' },
+          ]),
+        ]}
+      />
+      <Books />
+    </>
+  )
 }

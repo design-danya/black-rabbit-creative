@@ -11,7 +11,9 @@ const DESCRIPTION =
 
 export const metadata: Metadata = {
   title: 'Fortified Motherhood — Award-Winning Postpartum Brand Identity',
-  description: DESCRIPTION,
+  // Search results cut off near 160 characters; the long one is for the markup.
+  description:
+    "Brand identity for Fortified Motherhood, a New Hampshire postpartum practice. Eight hand-drawn botanicals and a 2026 GDUSA Health+Wellness Design Award.",
   keywords: [
     'postpartum brand identity',
     'wellness brand design',

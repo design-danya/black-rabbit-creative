@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import NovaDerm from '../../pages/portfolio/NovaDerm'
+import { JsonLd } from '../../components/JsonLd'
+import { caseStudySchema, breadcrumbSchema } from '../../structured-data'
 
 export const metadata: Metadata = {
   title: "Nova Dermatology — Brand Identity",
@@ -10,5 +12,27 @@ export const metadata: Metadata = {
 }
 
 export default function NovaDermPage() {
-  return <NovaDerm />
+  return (
+    <>
+      <JsonLd
+        schema={[
+          caseStudySchema({
+            name: "Nova Dermatology — Brand Identity",
+            headline: "Nova Dermatology — Brand Identity",
+            description: metadata.description as string,
+            path: '/work/nova-dermatology',
+            image: '/assets/e70fdcb5ccc84272667c059482c68732ec2f27a7.png',
+            clientName: 'Nova Dermatology',
+            year: '2024',
+            keywords: ['brand identity design', 'logo design'],
+          }),
+          breadcrumbSchema([
+            { name: 'Work', path: '/work' },
+            { name: 'Nova Dermatology', path: '/work/nova-dermatology' },
+          ]),
+        ]}
+      />
+      <NovaDerm />
+    </>
+  )
 }

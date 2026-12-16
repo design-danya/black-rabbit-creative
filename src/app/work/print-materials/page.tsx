@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import PrintMaterials from '../../pages/portfolio/PrintMaterials'
+import { JsonLd } from '../../components/JsonLd'
+import { breadcrumbSchema } from '../../structured-data'
 
 export const metadata: Metadata = {
   title: "Print Materials — Graphic Design",
@@ -10,5 +12,17 @@ export const metadata: Metadata = {
 }
 
 export default function PrintMaterialsPage() {
-  return <PrintMaterials />
+  return (
+    <>
+      <JsonLd
+        schema={[
+          breadcrumbSchema([
+            { name: 'Work', path: '/work' },
+            { name: 'Print Materials', path: '/work/print-materials' },
+          ]),
+        ]}
+      />
+      <PrintMaterials />
+    </>
+  )
 }

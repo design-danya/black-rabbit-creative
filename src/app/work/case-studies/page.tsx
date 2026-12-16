@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import CaseStudies from '../../pages/portfolio/CaseStudies'
+import { JsonLd } from '../../components/JsonLd'
+import { breadcrumbSchema } from '../../structured-data'
 
 export const metadata: Metadata = {
   title: 'Branding Case Studies',
@@ -10,5 +12,17 @@ export const metadata: Metadata = {
 }
 
 export default function CaseStudiesPage() {
-  return <CaseStudies />
+  return (
+    <>
+      <JsonLd
+        schema={[
+          breadcrumbSchema([
+            { name: 'Work', path: '/work' },
+            { name: 'Case Studies', path: '/work/case-studies' },
+          ]),
+        ]}
+      />
+      <CaseStudies />
+    </>
+  )
 }
