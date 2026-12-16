@@ -66,7 +66,7 @@ export function TouchpointsWheel() {
                         onBlur={() => setActive(null)}
                         animate={{ scale: on ? 1.04 : 1 }}
                         transition={{ duration: 0.2 }}
-                        className={`px-3 py-1.5 text-[11px] md:text-xs uppercase tracking-[0.06em] border transition-colors duration-200 ${
+                        className={`px-3 min-h-11 min-w-11 text-[11px] md:text-xs uppercase tracking-[0.06em] border transition-colors duration-200 ${
                           on
                             ? 'bg-[#0B0B0B] border-[#0B0B0B] text-white'
                             : 'bg-white/[0.03] border-white/10 text-white/70 hover:text-white'

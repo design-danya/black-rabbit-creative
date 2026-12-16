@@ -334,7 +334,7 @@ export default function About() {
               <p className="text-[11px] uppercase tracking-[0.25em] text-white/40 mb-2">Email</p>
               <a
                 href="mailto:hello@blackrabbit-creative.com"
-                className="text-white hover:text-[#8869fd] transition-colors"
+                className="brc-hit inline-block text-white hover:text-[#8869fd] transition-colors"
               >
                 hello@blackrabbit-creative.com
               </a>
@@ -343,7 +343,7 @@ export default function About() {
               <p className="text-[11px] uppercase tracking-[0.25em] text-white/40 mb-2">Phone</p>
               <a
                 href="tel:8024160905"
-                className="text-white hover:text-[#8869fd] transition-colors"
+                className="brc-hit inline-block text-white hover:text-[#8869fd] transition-colors"
               >
                 802-416-0905
               </a>
@@ -400,12 +400,11 @@ export default function About() {
             <div>
               <Link
                 href="/contact"
-                className="group relative inline-flex items-center gap-3 bg-[#0B0B0B] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-[#0B0B0B]/80 transition-all duration-500 overflow-hidden"
+                className="group brc-btn"
               >
                 <span className="relative z-10 flex items-center gap-3">
-                  Start a Project <ArrowRight size={14} />
+                  Start a project <ArrowRight size={14} />
                 </span>
-                <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
               </Link>
             </div>
           </motion.div>

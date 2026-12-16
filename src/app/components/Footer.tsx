@@ -41,9 +41,9 @@ function NewsletterSignup() {
         type="email"
         autoComplete="email"
         placeholder="you@company.com"
-        className="flex-1 bg-white/5 border border-white/15 px-5 py-3 text-sm text-white placeholder-gray-500 outline-none focus:border-[#7c5fe6] transition-colors"
+        className="brc-field flex-1"
       />
-      <button className="group inline-flex items-center justify-center gap-2 bg-[#0B0B0B] hover:bg-[#4A4844] px-7 py-3 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300 whitespace-nowrap">
+      <button className="group brc-btn whitespace-nowrap">
         Subscribe
         <ArrowUpRight size={13} className="group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
       </button>
@@ -63,9 +63,9 @@ export function Footer() {
           </h2>
           <Link
             href="/contact"
-            className="group inline-flex items-center gap-3 bg-white/10 backdrop-blur-md border border-white/20 px-8 py-4 text-xs uppercase tracking-[0.2em] text-white hover:bg-white/20 transition-all duration-300 shadow-[0_0_15px_rgba(255,255,255,0.05)]"
+            className="group brc-btn"
           >
-            Start a Project
+            Start a project
             <ArrowUpRight size={14} className="group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
           </Link>
         </div>
@@ -106,12 +106,12 @@ export function Footer() {
           {/* Navigation */}
           <div className="md:col-span-2">
             <h3 className="text-xs uppercase tracking-[0.2em] text-[#8869fd] mb-5">Navigation</h3>
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col">
               {footerLinks.map((link) => (
                 <Link
                   key={link.path}
                   href={link.path}
-                  className="text-sm text-gray-300 hover:text-white transition-colors"
+                  className="flex items-center min-h-11 text-sm text-gray-300 hover:text-white transition-colors"
                 >
                   {link.name}
                 </Link>
@@ -122,24 +122,24 @@ export function Footer() {
           {/* Specialties — niche keyword links for SEO */}
           <div className="md:col-span-3">
             <h3 className="text-xs uppercase tracking-[0.2em] text-[#8869fd] mb-5">Specialties</h3>
-            <div className="flex flex-col gap-3">
-              <Link href="/services/brand-identity" className="text-sm text-gray-300 hover:text-white transition-colors">Brand Identity Design</Link>
-              <Link href="/services/packaging-design" className="text-sm text-gray-300 hover:text-white transition-colors">Packaging Design</Link>
-              <Link href="/services/brewery-branding" className="text-sm text-gray-300 hover:text-white transition-colors">Brewery Branding</Link>
-              <Link href="/services/logo-design" className="text-sm text-gray-300 hover:text-white transition-colors">Logo Design</Link>
-              <Link href="/services/graphic-design" className="text-sm text-gray-300 hover:text-white transition-colors">Graphic Design</Link>
+            <div className="flex flex-col">
+              <Link href="/services/brand-identity" className="flex items-center min-h-11 text-sm text-gray-300 hover:text-white transition-colors">Brand Identity Design</Link>
+              <Link href="/services/packaging-design" className="flex items-center min-h-11 text-sm text-gray-300 hover:text-white transition-colors">Packaging Design</Link>
+              <Link href="/services/brewery-branding" className="flex items-center min-h-11 text-sm text-gray-300 hover:text-white transition-colors">Brewery Branding</Link>
+              <Link href="/services/logo-design" className="flex items-center min-h-11 text-sm text-gray-300 hover:text-white transition-colors">Logo Design</Link>
+              <Link href="/services/graphic-design" className="flex items-center min-h-11 text-sm text-gray-300 hover:text-white transition-colors">Graphic Design</Link>
             </div>
           </div>
 
           {/* Connect */}
           <div className="md:col-span-2">
             <h3 className="text-xs uppercase tracking-[0.2em] text-[#8869fd] mb-5">Connect</h3>
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col">
               {socials.map((s) => (
                 <a
                   key={s.name}
                   href={s.href}
-                  className="text-sm text-gray-300 hover:text-white transition-colors"
+                  className="flex items-center min-h-11 text-sm text-gray-300 hover:text-white transition-colors"
                 >
                   {s.name}
                 </a>
@@ -151,7 +151,7 @@ export function Footer() {
                 href="https://g.page/r/CVgPQVm1INAxEAE/review"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm text-gray-300 hover:text-white transition-colors"
+                className="flex items-center min-h-11 text-sm text-gray-300 hover:text-white transition-colors"
               >
                 Leave a Review
               </a>
@@ -161,9 +161,9 @@ export function Footer() {
           {/* Studio */}
           <div className="md:col-span-2">
             <h3 className="text-xs uppercase tracking-[0.2em] text-[#8869fd] mb-5">Contact</h3>
-            <div className="flex flex-col gap-1 text-sm text-gray-400">
-              <a href="mailto:hello@blackrabbit-creative.com" className="hover:text-white transition-colors">hello@blackrabbit-creative.com</a>
-              <a href="tel:8024160905" className="mt-3 hover:text-white transition-colors">802-416-0905</a>
+            <div className="flex flex-col text-sm text-gray-400">
+              <a href="mailto:hello@blackrabbit-creative.com" className="flex items-center min-h-11 hover:text-white transition-colors">hello@blackrabbit-creative.com</a>
+              <a href="tel:8024160905" className="flex items-center min-h-11 hover:text-white transition-colors">802-416-0905</a>
             </div>
           </div>
         </div>

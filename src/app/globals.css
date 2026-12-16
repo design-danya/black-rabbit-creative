@@ -34,16 +34,8 @@ body {
    -------------------------------------------------------------------------- */
 /* (replaced by the inherited-custom-property block at the end of this file) */
 
-/* Square corners and a focus ring that is never removed (Brand Guidelines p38:
-   44x44 tap targets, 2 px Rabbit Black outline). */
-:where(a, button, [role="button"], input, select, textarea):focus-visible {
-  outline: 2px solid #0B0B0B;
-  outline-offset: 2px;
-}
-.bg-black :where(a, button, [role="button"]):focus-visible,
-.bg-\[\#0B0B0B\] :where(a, button, [role="button"]):focus-visible {
-  outline-color: #F4F1EA;
-}
+/* Square corners and a focus ring that is never removed: see "Tap targets,
+   focus, buttons, fields" at the end of this file (Brand Guidelines p41). */
 
 /* --- display type ---------------------------------------------------------
    The site marks all display type with font-black, including the hero, which
@@ -175,9 +167,14 @@ body {
 [data-brand="studio"] section.bg-\[\#0B0B0B\]:not(:has(h1)) { position: relative; }
 
 [data-brand="studio"] section.bg-black:not(:has(h1)) > *,
-[data-brand="studio"] section.bg-\[\#0B0B0B\]:not(:has(h1)) > * {
+[data-brand="studio"] section.bg-\[\#0B0B0B\]:not(:has(h1)) > * { z-index: 1; }
+
+/* Only children still in the flow need a position for that z-index to take.
+   Setting it on all of them overrode `.absolute`, which dropped the Subway tag
+   word out of open Ink and on top of the reviews heading. */
+[data-brand="studio"] section.bg-black:not(:has(h1)) > :not(.absolute, .fixed, .sticky),
+[data-brand="studio"] section.bg-\[\#0B0B0B\]:not(:has(h1)) > :not(.absolute, .fixed, .sticky) {
   position: relative;
-  z-index: 1;
 }
 
 /* --- The last of the violet ----------------------------------------------
@@ -219,9 +216,13 @@ body {
    panel nested inside an Ink section resets it on the way back down. Nothing
    to keep in sync.
    ======================================================================== */
-:root { --brc-quiet: #4A4844; }                 /* Graphite: Paper is default */
+:root {
+  --brc-quiet: #4A4844;                         /* Graphite: Paper is default */
+  --brc-ground: #F4F1EA;                        /* what we are standing on */
+  --brc-figure: #0B0B0B;                        /* what reads on it */
+}
 
-.bg-black, .bg-\[\#0B0B0B\], .bg-\[\#111\],
+.bg-black, .bg-black\/95, .bg-\[\#0B0B0B\], .bg-\[\#111\],
 .bg-neutral-950, .bg-neutral-900, .bg-zinc-950, .bg-zinc-900,
 .bg-gray-950, .bg-gray-900, .bg-stone-950, .bg-stone-900,
 .bg-\[\#0d2e1a\], .bg-\[\#0a0f1a\], .bg-\[\#0a0a14\],
@@ -234,11 +235,17 @@ body {
      it is actually best at - hairlines, rules and borders - and is left on
      those untouched. */
   --brc-quiet: #F4F1EA;
+  --brc-ground: #0B0B0B;
+  --brc-figure: #F4F1EA;
 }
 
 /* Paper panels put it back, however deeply they sit inside an Ink section. */
 .bg-white, .bg-\[\#F4F1EA\], .bg-\[\#E6E2D3\], .bg-\[\#EBE6DE\],
-.bg-\[\#eee9e4\], .bg-\[\#e4eaf5\] { --brc-quiet: #4A4844; }
+.bg-\[\#eee9e4\], .bg-\[\#e4eaf5\] {
+  --brc-quiet: #4A4844;
+  --brc-ground: #F4F1EA;
+  --brc-figure: #0B0B0B;
+}
 
 .text-\[\#8869fd\], .text-\[\#a894f0\] { color: var(--brc-quiet); }
 
@@ -388,3 +395,77 @@ body {
 /* Display is the one role that tracks negative. On screen (p41) Display is
    64-160 px, which on this site is the hero headline. */
 .brc-display { letter-spacing: -0.01em; }
+
+
+/* === Tap targets, focus, buttons, fields (p41) ===========================
+   "Buttons: Rabbit Black fill, Paper text, Forma Bold 15-16 px, square
+    corners. Fields: Paper with a 1 px Graphite rule. Yellow is never a
+    button."
+   "44 x 44 px minimum. Focus is a 2 px Rabbit Black outline. Never removed."
+
+   p41 draws these on Paper. On Ink, Rabbit Black would vanish, so the pair
+   flips, as the Ink hero on p42 shows. --brc-ground and --brc-figure carry
+   that: each ground declares them above and everything inside inherits.
+   ======================================================================== */
+
+/* A control that is itself filled (an Ink button on Paper) would otherwise
+   read its own fill as the ground. Its ring and fill sit on what is behind
+   it, so controls always take the pair from their parent. */
+:is(a, button, input, select, textarea, [role="button"], [role="tab"]) {
+  --brc-ground: inherit;
+  --brc-figure: inherit;
+}
+:is(a, button, input, select, textarea, summary, [role="button"], [role="tab"]):focus-visible {
+  outline: 2px solid var(--brc-figure);
+  outline-offset: 2px;
+}
+
+.brc-btn, .brc-btn-2 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 48px;
+  padding: 0.75rem 1.75rem;
+  border: 2px solid var(--brc-figure);
+  border-radius: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-transform: none;
+  text-align: center;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.brc-btn   { background: var(--brc-figure); color: var(--brc-ground); }
+.brc-btn-2 { background: transparent;       color: var(--brc-figure); }
+.brc-btn:hover   { background: var(--brc-quiet-fill, #4A4844); border-color: var(--brc-quiet-fill, #4A4844); }
+.brc-btn-2:hover { background: var(--brc-figure); color: var(--brc-ground); }
+.bg-black, .bg-\[\#0B0B0B\] { --brc-quiet-fill: #D8D3C8; }
+.bg-white, .bg-\[\#F4F1EA\] { --brc-quiet-fill: #4A4844; }
+
+.brc-field {
+  min-height: 48px;
+  padding: 0.75rem 1.25rem;
+  background: #F4F1EA;
+  color: #0B0B0B;
+  border: 1px solid #4A4844;
+  border-radius: 0;
+  font-size: 16px;
+}
+.brc-field::placeholder { color: #4A4844; opacity: 1; }
+
+/* Text links keep their size; the hit area around them grows to 44. For links
+   that stand alone. Stacked lists get real 44 px rows instead, so that two
+   hit areas never overlap. */
+.brc-hit { position: relative; }
+.brc-hit::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, 44px);
+  height: max(100%, 44px);
+  transform: translate(-50%, -50%);
+}

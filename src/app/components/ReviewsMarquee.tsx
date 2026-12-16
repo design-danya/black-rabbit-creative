@@ -141,7 +141,7 @@ export function ReviewsMarquee() {
           href={GOOGLE_REVIEWS_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="group mb-1 inline-flex items-center gap-1.5 border-b border-white/25 pb-1 text-[10px] uppercase tracking-[0.24em] text-white/60 transition-colors hover:border-white hover:text-white"
+          className="brc-hit group mb-1 inline-flex items-center gap-1.5 border-b border-white/25 pb-1 text-[10px] uppercase tracking-[0.24em] text-white/60 transition-colors hover:border-white hover:text-white"
         >
           Read them on Google
           <ArrowUpRight size={11} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

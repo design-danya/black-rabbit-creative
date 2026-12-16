@@ -46,8 +46,10 @@ export function TagWord({
     const spec = '400 1em "subway-berlin-sc"'
     document.fonts
       .load(spec)
-      .then(() => {
-        if (alive && document.fonts.check(spec)) setHasFace(true)
+      .then((faces) => {
+        /* Count the faces. fonts.check() answers true for a family the page
+           has never heard of, which would let a fallback fake the tag. */
+        if (alive && faces.length > 0) setHasFace(true)
       })
       .catch(() => {
         /* no face, no tag */

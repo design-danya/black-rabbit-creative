@@ -67,7 +67,7 @@ export function OnlynessPopup() {
           <button
             onClick={dismiss}
             aria-label="Dismiss"
-            className="absolute top-3 right-3 w-8 h-8 flex items-center justify-center text-white/40 hover:text-white transition-colors"
+            className="absolute top-1.5 right-1.5 w-11 h-11 flex items-center justify-center text-white/40 hover:text-white transition-colors"
           >
             <X size={16} />
           </button>
@@ -89,7 +89,7 @@ export function OnlynessPopup() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={remember}
-              className="group inline-flex items-center gap-2 bg-[#0B0B0B] hover:bg-[#4A4844] px-6 py-3 text-xs uppercase tracking-[0.2em] font-bold text-white transition-colors duration-300"
+              className="group brc-btn"
             >
               Take the test
               <ArrowUpRight size={14} className="group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />

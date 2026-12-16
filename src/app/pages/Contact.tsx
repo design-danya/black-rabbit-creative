@@ -124,13 +124,13 @@ export default function Contact() {
         >
           <div>
             <span className="block text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-1">Email</span>
-            <a href="mailto:hello@blackrabbit-creative.com" className="text-base hover:underline">
+            <a href="mailto:hello@blackrabbit-creative.com" className="brc-hit inline-block text-base hover:underline">
               hello@blackrabbit-creative.com
             </a>
           </div>
           <div>
             <span className="block text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-1">Phone</span>
-            <a href="tel:8024160905" className="text-base hover:underline">802-416-0905</a>
+            <a href="tel:8024160905" className="brc-hit inline-block text-base hover:underline">802-416-0905</a>
           </div>
         </motion.div>
 
@@ -188,9 +188,9 @@ export default function Contact() {
               href="https://g.page/r/CVgPQVm1INAxEAE/review"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center bg-[#0B0B0B] hover:bg-[#4A4844] px-6 py-3 text-xs font-bold uppercase tracking-[0.18em] text-white transition-colors"
+              className="brc-btn"
             >
-              Leave a Google Review
+              Leave a Google review
             </a>
           </div>
         </motion.div>

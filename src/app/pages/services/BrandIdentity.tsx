@@ -230,7 +230,7 @@ export default function BrandIdentity() {
           >
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
+              className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
             >
               <ArrowLeft size={12} /> All Services
             </Link>
@@ -274,12 +274,11 @@ export default function BrandIdentity() {
               <div>
                 <Link
                   href="/contact"
-                  className="group relative inline-flex items-center gap-3 bg-white/5 backdrop-blur-xl border border-white/10 text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-white/10 hover:border-white/30 transition-all duration-500 overflow-hidden shadow-[0_0_20px_rgba(255,255,255,0.05)]"
+                  className="group brc-btn"
                 >
                   <span className="relative z-10 flex items-center gap-3">
-                    Start a Project <ArrowRight size={14} />
+                    Start a project <ArrowRight size={14} />
                   </span>
-                  <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/20 to-transparent" />
                 </Link>
               </div>
             </motion.div>
@@ -542,7 +541,7 @@ export default function BrandIdentity() {
                 {pkg.example && (
                   <Link
                     href={pkg.example.href}
-                    className="group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#8869fd] hover:text-white transition-colors duration-300 mb-4 mt-auto"
+                    className="brc-hit group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#8869fd] hover:text-white transition-colors duration-300 mb-4 mt-auto"
                   >
                     {pkg.example.label}
                     <ArrowRight
@@ -555,12 +554,11 @@ export default function BrandIdentity() {
                 {/* CTA */}
                 <Link
                   href="/contact"
-                  className="group relative inline-flex items-center justify-center gap-3 px-8 py-4 uppercase tracking-[0.25em] text-xs font-bold transition-all duration-500 overflow-hidden bg-white/5 backdrop-blur-xl border border-white/10 text-white hover:bg-white/10 hover:border-white/30 shadow-[0_0_20px_rgba(255,255,255,0.05)]"
+                  className="group brc-btn"
                 >
                   <span className="relative z-10 flex items-center gap-3">
-                    Inquire About This Package <ArrowRight size={13} />
+                    Inquire about this package <ArrowRight size={13} />
                   </span>
-                  <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/15 to-transparent" />
                 </Link>
               </motion.div>
             ))}
@@ -690,7 +688,6 @@ export default function BrandIdentity() {
                     size={18}
                     className="relative z-10 text-white/20 group-hover:text-[#8869fd] group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-300"
                   />
-                  <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/20 to-transparent" />
                 </Link>
               </motion.div>
             ))}

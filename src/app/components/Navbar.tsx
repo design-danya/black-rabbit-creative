@@ -152,7 +152,7 @@ export function Navbar() {
               <Link
                 href={overviewPath}
                 onClick={close}
-                className={`py-2 text-[10px] uppercase tracking-[0.25em] transition-colors ${
+                className={`flex items-center min-h-11 text-[10px] uppercase tracking-[0.25em] transition-colors ${
                   pathname === overviewPath
                     ? "text-[#8869fd]"
                     : "text-white/30 hover:text-white/60"
@@ -171,7 +171,7 @@ export function Navbar() {
                   <Link
                     href={s.path}
                     onClick={close}
-                    className={`flex items-baseline gap-2 py-2.5 transition-colors group/sub ${
+                    className={`flex items-center min-h-11 gap-2 transition-colors group/sub ${
                       pathname === s.path
                         ? "text-[#8869fd]"
                         : "text-white/40 hover:text-white"
@@ -204,7 +204,7 @@ export function Navbar() {
       }`}
     >
       <div className="max-w-[1920px] mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
-        <Link href="/" className="flex items-center group" onClick={close}>
+        <Link href="/" className="flex items-center min-h-11 group" onClick={close}>
           <Image
             src={isDark ? darkLogo : lightLogo}
             alt="Black Rabbit Creative logo"
@@ -218,7 +218,7 @@ export function Navbar() {
 
         {/* Hamburger toggle */}
         <button
-          className={`relative z-[110] p-2 rounded-full transition-all duration-300 backdrop-blur-md border ${
+          className={`relative z-[110] p-2 transition-all duration-300 backdrop-blur-md border ${
             isDark
               ? "text-white bg-white/10 border-white/10 hover:bg-white/20"
               : "text-black bg-black/5 border-black/5 hover:bg-black/10"
@@ -331,7 +331,7 @@ export function Navbar() {
                   <p className="text-[10px] uppercase tracking-[0.25em] text-white/25 mb-2">Get in touch</p>
                   <a
                     href="mailto:hello@blackrabbit-creative.com"
-                    className="text-[11px] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
+                    className="flex items-center min-h-11 text-[11px] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
                     onClick={close}
                   >
                     hello@blackrabbit-creative.com

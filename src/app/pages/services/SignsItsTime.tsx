@@ -151,7 +151,7 @@ export function SignsItsTime() {
                           </span>
                           <Link
                             href={s.href}
-                            className="group inline-flex items-center gap-2 text-[#a894f0] hover:text-white text-sm md:text-base font-bold uppercase tracking-[0.04em] transition-colors"
+                            className="brc-hit group inline-flex items-center gap-2 text-[#a894f0] hover:text-white text-sm md:text-base font-bold uppercase tracking-[0.04em] transition-colors"
                           >
                             {s.need}
                             <ArrowUpRight size={15} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />

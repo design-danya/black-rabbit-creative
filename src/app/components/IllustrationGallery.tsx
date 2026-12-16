@@ -127,7 +127,7 @@ export function IllustrationGallery() {
               onClick={() => setFilter(id)}
               aria-pressed={on}
               className={[
-                'border px-4 py-2 text-[10px] uppercase tracking-[0.2em] transition-colors duration-200',
+                'border px-4 min-h-11 text-[10px] uppercase tracking-[0.2em] transition-colors duration-200',
                 on
                   ? 'border-[#0B0B0B] bg-[#0B0B0B] text-white'
                   : 'border-white/15 text-white/55 hover:border-white/40 hover:text-white',
@@ -150,7 +150,7 @@ export function IllustrationGallery() {
             type="button"
             onClick={() => setOpenIndex(i)}
             aria-label={'View ' + item.title}
-            className="group relative block w-full overflow-hidden border border-white/10 bg-[#0B0B0B] transition-colors duration-300 hover:border-[#0B0B0B]/70 focus:outline-none focus-visible:border-[#0B0B0B]"
+            className="group relative block w-full overflow-hidden border border-white/10 bg-[#0B0B0B] transition-colors duration-300 hover:border-[#0B0B0B]/70"
           >
             <Image
               src={srcFor(item)}
@@ -198,7 +198,7 @@ export function IllustrationGallery() {
                 type="button"
                 onClick={close}
                 aria-label="Close"
-                className="p-2 text-white/60 transition-colors hover:text-white"
+                className="flex h-11 w-11 items-center justify-center text-white/60 transition-colors hover:text-white"
               >
                 <X size={20} />
               </button>
@@ -212,7 +212,7 @@ export function IllustrationGallery() {
                 type="button"
                 onClick={() => step(-1)}
                 aria-label="Previous illustration"
-                className="my-auto shrink-0 self-center border border-white/15 p-2.5 text-white/60 transition-colors hover:border-white/50 hover:text-white md:p-3"
+                className="my-auto shrink-0 self-center flex h-11 w-11 items-center justify-center border border-white/15 text-white/60 transition-colors hover:border-white/50 hover:text-white"
               >
                 <ArrowLeft size={18} />
               </button>
@@ -238,7 +238,7 @@ export function IllustrationGallery() {
                 type="button"
                 onClick={() => step(1)}
                 aria-label="Next illustration"
-                className="my-auto shrink-0 self-center border border-white/15 p-2.5 text-white/60 transition-colors hover:border-white/50 hover:text-white md:p-3"
+                className="my-auto shrink-0 self-center flex h-11 w-11 items-center justify-center border border-white/15 text-white/60 transition-colors hover:border-white/50 hover:text-white"
               >
                 <ArrowRight size={18} />
               </button>

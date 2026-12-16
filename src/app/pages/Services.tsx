@@ -185,7 +185,7 @@ export default function Services() {
                   </ul>
                   <Link
                     href={service.to}
-                    className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#0B0B0B] hover:text-[#8869fd] transition-colors duration-300 font-bold group/link"
+                    className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#0B0B0B] hover:text-[#8869fd] transition-colors duration-300 font-bold group/link"
                   >
                     Learn more
                     <ArrowUpRight
@@ -213,7 +213,7 @@ export default function Services() {
           </p>
           <Link
             href="/contact"
-            className="inline-block text-2xl md:text-3xl font-black uppercase tracking-[0.07em] hover:text-[#8869fd] transition-colors border-b-2 border-black hover:border-[#0B0B0B] pb-1"
+            className="brc-hit inline-block text-2xl md:text-3xl font-black uppercase tracking-[0.07em] hover:text-[#8869fd] transition-colors border-b-2 border-black hover:border-[#0B0B0B] pb-1"
           >
             Let's talk about it
           </Link>

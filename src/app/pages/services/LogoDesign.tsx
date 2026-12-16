@@ -77,7 +77,7 @@ export default function LogoDesign() {
           <div>
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
+              className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
             >
               <ArrowLeft size={11} /> All Services
             </Link>
@@ -122,12 +122,11 @@ export default function LogoDesign() {
             >
               <Link
                 href="/contact"
-                className="group relative inline-flex items-center gap-3 bg-white/5 backdrop-blur-xl border border-white/10 text-white px-9 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-white/10 hover:border-white/30 transition-all duration-500 overflow-hidden"
+                className="group brc-btn"
               >
                 <span className="relative z-10 flex items-center gap-3">
-                  Start a Project <ArrowRight size={13} />
+                  Start a project <ArrowRight size={13} />
                 </span>
-                <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/20 to-transparent" />
               </Link>
             </motion.div>
           </div>
@@ -221,7 +220,7 @@ export default function LogoDesign() {
               >
                 <Link
                   href="/work/monadnock-berries"
-                  className="group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#8869fd] hover:text-[#0B0B0B] transition-colors duration-300"
+                  className="brc-hit group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#8869fd] hover:text-[#0B0B0B] transition-colors duration-300"
                 >
                   See a Logo Case Study — Monadnock Berries
                   <ArrowRight size={12} className="group-hover:translate-x-1 transition-transform duration-300" />
@@ -273,14 +272,14 @@ export default function LogoDesign() {
                 {/* Prev / Next */}
                 <button
                   onClick={prev}
-                  className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center border border-[#0B0B0B]/10 bg-white/80 backdrop-blur-sm hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
+                  className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B]/10 bg-white/80 backdrop-blur-sm hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
                   aria-label="Previous"
                 >
                   <ChevronLeft size={14} />
                 </button>
                 <button
                   onClick={next}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center border border-[#0B0B0B]/10 bg-white/80 backdrop-blur-sm hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
+                  className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B]/10 bg-white/80 backdrop-blur-sm hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
                   aria-label="Next"
                 >
                   <ChevronRight size={14} />
@@ -316,14 +315,19 @@ export default function LogoDesign() {
               </AnimatePresence>
 
               {/* Dot indicators */}
-              <div className="flex items-center justify-center gap-2.5 mt-5">
+              {/* Eleven 44 px targets do not fit across a phone. There the arrows
+                  (44 px) do the moving and this says where you are. */}
+              <p className="lg:hidden mt-5 text-center text-[13px] uppercase" aria-hidden="true">
+                {activeSlide + 1} / {logos.length}
+              </p>
+              <div className="hidden lg:flex flex-wrap items-center justify-center mt-5">
                 {logos.map((_, i) => (
                   <button
                     key={i}
                     onClick={() => { setSlideDir(i > activeSlide ? 1 : -1); setActiveSlide(i); }}
-                    /* The dot stays small; the button around it is padded out
-                       to a 24x24 hit area so it clears WCAG 2.5.8. It was 6x6. */
-                    className="flex items-center justify-center w-6 h-6 -m-1 transition-all duration-300"
+                    /* The dot stays small; the button around it is the 44x44
+                       tap target p41 asks for. */
+                    className="flex items-center justify-center w-11 h-11"
                     aria-label={`Go to slide ${i + 1}`}
                     aria-current={i === activeSlide ? "true" : undefined}
                   >
@@ -479,12 +483,11 @@ export default function LogoDesign() {
               </p>
               <Link
                 href="/contact"
-                className="group relative inline-flex items-center justify-center gap-3 px-8 py-4 uppercase tracking-[0.25em] text-xs font-bold overflow-hidden bg-white/5 border border-white/15 hover:bg-white/10 hover:border-white/40 transition-all duration-500"
+                className="group brc-btn"
               >
                 <span className="relative z-10 flex items-center gap-3">
-                  Enquire About This Package <ArrowRight size={13} />
+                  Enquire about this package <ArrowRight size={13} />
                 </span>
-                <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/15 to-transparent" />
               </Link>
             </motion.div>
           </div>
@@ -523,7 +526,6 @@ export default function LogoDesign() {
                     <span className="text-sm font-black uppercase tracking-[0.07em] text-white">{s.label}</span>
                   </div>
                   <ArrowUpRight size={16} className="text-white/15 group-hover:text-[#8869fd] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
-                  <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/8 to-transparent" />
                 </Link>
               </motion.div>
             ))}

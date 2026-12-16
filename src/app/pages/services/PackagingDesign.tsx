@@ -167,7 +167,7 @@ export default function PackagingDesign() {
           >
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
+              className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
             >
               <ArrowLeft size={12} /> All Services
             </Link>
@@ -209,12 +209,11 @@ export default function PackagingDesign() {
                 <div>
                   <Link
                     href="/contact"
-                    className="group relative inline-flex items-center gap-3 bg-white/5 backdrop-blur-xl border border-white/10 text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-white/10 hover:border-white/30 transition-all duration-500 overflow-hidden"
+                    className="group brc-btn"
                   >
                     <span className="relative z-10 flex items-center gap-3">
-                      Start a Project <ArrowRight size={14} />
+                      Start a project <ArrowRight size={14} />
                     </span>
-                    <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/20 to-transparent" />
                   </Link>
                 </div>
               </motion.div>
@@ -468,7 +467,8 @@ export default function PackagingDesign() {
 
             {/* Close button */}
             <button
-              className="absolute top-5 right-5 z-10 p-2 text-white/60 hover:text-white hover:bg-white/10 transition-all duration-200"
+              className="absolute top-5 right-5 z-10 w-11 h-11 flex items-center justify-center text-white/60 hover:text-white hover:bg-white/10 transition-all duration-200"
+              aria-label="Close"
               onClick={closeLightbox}
             >
               <X size={22} />
@@ -477,12 +477,14 @@ export default function PackagingDesign() {
             {/* Prev / Next */}
             <button
               className="absolute left-4 top-1/2 -translate-y-1/2 z-10 p-3 text-white/50 hover:text-white hover:bg-white/10 transition-all duration-200"
+              aria-label="Previous"
               onClick={(e) => { e.stopPropagation(); setLightbox((lightbox - 1 + workItems.length) % workItems.length); }}
             >
               <ArrowLeft size={20} />
             </button>
             <button
               className="absolute right-4 top-1/2 -translate-y-1/2 z-10 p-3 text-white/50 hover:text-white hover:bg-white/10 transition-all duration-200"
+              aria-label="Next"
               onClick={(e) => { e.stopPropagation(); setLightbox((lightbox + 1) % workItems.length); }}
             >
               <ArrowRight size={20} />
@@ -509,13 +511,17 @@ export default function PackagingDesign() {
                 <span className="text-[10px] uppercase tracking-[0.3em] text-white/55">{workItems[lightbox].name}</span>
                 <span className="text-[10px] font-mono tracking-[0.15em] text-[#8869fd]">{workItems[lightbox].label}</span>
               </div>
-              <div className="flex gap-2 mt-4">
+              <div className="hidden lg:flex flex-wrap justify-center mt-2">
                 {workItems.map((_, i) => (
                   <button
                     key={i}
                     onClick={() => setLightbox(i)}
-                    className={`w-1.5 h-1.5 transition-all duration-200 ${i === lightbox ? "bg-[#0B0B0B] w-4" : "bg-white/20 hover:bg-white/40"}`}
-                  />
+                    className="group flex items-center justify-center w-11 h-11"
+                    aria-label={`Go to image ${i + 1}`}
+                    aria-current={i === lightbox ? "true" : undefined}
+                  >
+                    <span className={`block h-1.5 transition-all duration-200 ${i === lightbox ? "w-4 bg-white" : "w-1.5 bg-white/40 group-hover:bg-white/70"}`} />
+                  </button>
                 ))}
               </div>
             </motion.div>
@@ -627,12 +633,11 @@ export default function PackagingDesign() {
               </p>
               <Link
                 href="/contact"
-                className="group relative inline-flex items-center gap-3 bg-white/5 backdrop-blur-xl border border-white/10 text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-white/10 hover:border-white/30 transition-all duration-500 overflow-hidden"
+                className="group brc-btn"
               >
                 <span className="relative z-10 flex items-center gap-3">
                   Enquire <ArrowRight size={13} />
                 </span>
-                <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/20 to-transparent" />
               </Link>
             </div>
           </motion.div>
@@ -668,7 +673,6 @@ export default function PackagingDesign() {
                     <span className="text-sm font-black uppercase tracking-[0.07em] text-white">{s.label}</span>
                   </div>
                   <ArrowUpRight size={16} className="text-white/15 group-hover:text-[#8869fd] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
-                  <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/8 to-transparent" />
                 </Link>
               </motion.div>
             ))}

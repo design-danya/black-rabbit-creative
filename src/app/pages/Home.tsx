@@ -359,10 +359,9 @@ export default function Home() {
               </h2>
               <Link
                 href="/contact"
-                className="group relative inline-flex items-center gap-3 bg-[#0B0B0B]/80 backdrop-blur-xl border border-black/10 text-white px-12 py-4 uppercase tracking-[0.3em] text-xs font-bold hover:bg-[#0B0B0B] hover:border-black/30 transition-all duration-500 overflow-hidden shadow-[0_0_20px_rgba(0,0,0,0.08)] hover:shadow-[0_0_30px_rgba(0,0,0,0.15)]"
+                className="group brc-btn"
               >
                 <span className="relative z-10">Enquire</span>
-                <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
               </Link>
             </div>
 
@@ -545,7 +544,7 @@ export default function Home() {
           <div className="md:hidden mt-12 text-center">
             <Link
               href="/work"
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] border-b border-white pb-1"
+              className="brc-hit inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] border-b border-white pb-1"
             >
               View All Projects <ArrowRight size={12} />
             </Link>

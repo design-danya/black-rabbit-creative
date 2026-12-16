@@ -159,9 +159,9 @@ export default function BreweryBranding() {
           >
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-3 bg-[#0B0B0B] hover:bg-[#4A4844] px-8 py-4 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
+              className="group brc-btn"
             >
-              Start Your Brewery Brand
+              Start your brewery brand
               <ArrowRight
                 size={14}
                 className="group-hover:translate-x-1 transition-transform"
@@ -169,9 +169,9 @@ export default function BreweryBranding() {
             </Link>
             <Link
               href="/work"
-              className="group inline-flex items-center gap-3 bg-white/5 border border-white/15 hover:bg-white/10 px-8 py-4 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
+              className="group brc-btn-2"
             >
-              View Brewery Work
+              View brewery work
               <ArrowUpRight size={14} />
             </Link>
           </motion.div>
@@ -474,9 +474,9 @@ export default function BreweryBranding() {
           >
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-3 bg-[#0B0B0B] hover:bg-[#4A4844] px-10 py-5 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
+              className="group brc-btn"
             >
-              Get in Touch
+              Get in touch
               <ArrowRight
                 size={14}
                 className="group-hover:translate-x-1 transition-transform"

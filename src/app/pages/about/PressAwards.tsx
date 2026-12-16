@@ -76,7 +76,7 @@ export default function PressAwards() {
       <section className="px-6 md:px-16 lg:px-24 pt-40 pb-16 md:pb-24 max-w-7xl mx-auto">
         <Link
           href="/about"
-          className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors mb-10"
+          className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors mb-10"
         >
           <ArrowLeft size={12} /> About
         </Link>
@@ -325,12 +325,11 @@ export default function PressAwards() {
           >
             <Link
               href="/contact"
-              className="group relative inline-flex items-center gap-3 bg-[#0B0B0B] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-[#4a32b0] transition-all duration-500 overflow-hidden"
+              className="group brc-btn"
             >
               <span className="relative z-10 flex items-center gap-3">
-                Start a Project <ArrowRight size={14} />
+                Start a project <ArrowRight size={14} />
               </span>
-              <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
             </Link>
           </motion.div>
         </div>
