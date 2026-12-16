@@ -98,7 +98,7 @@ export default function LogoDesign() {
                 transition={{ duration: 0.7 }}
               >
                 A smart place{" "}
-                <em className="not-italic text-[#8869fd]">to begin.</em>
+                <em className="not-italic brc-mark">to begin.</em>
               </motion.h3>
 
               <motion.div

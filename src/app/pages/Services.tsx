@@ -109,7 +109,7 @@ export default function Services() {
         >
           <h1 className="brc-display font-black uppercase" style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}>
             What we{" "}
-            <em className="not-italic text-[#8869fd]">do.</em>
+            <em className="not-italic brc-mark">do.</em>
           </h1>
           <motion.p
             initial={{ opacity: 0, y: 10 }}

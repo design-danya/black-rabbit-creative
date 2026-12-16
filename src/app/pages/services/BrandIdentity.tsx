@@ -208,7 +208,7 @@ export default function BrandIdentity() {
             >
               More than a logo.
               <br />A complete{" "}
-              <em className="not-italic text-[#8869fd]">system.</em>
+              <em className="not-italic brc-mark">system.</em>
             </h2>
             <p className="text-lg leading-[1.5] mb-6">
               Your brand identity is the sum of every visual and verbal signal
@@ -314,7 +314,7 @@ export default function BrandIdentity() {
               style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               How we{" "}
-              <em className="not-italic text-[#8869fd]">get there.</em>
+              <em className="not-italic brc-mark">get there.</em>
             </h2>
           </motion.div>
 

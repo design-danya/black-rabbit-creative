@@ -67,7 +67,7 @@ export default function GraphicDesign() {
               style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Every touchpoint,{" "}
-              <em className="not-italic text-[#8869fd]">intentional.</em>
+              <em className="not-italic brc-mark">intentional.</em>
             </h2>
             <p className="text-lg leading-[1.5] mb-6">
               Strong brands require more than a logo and packaging. Every touchpoint — from marketing materials to digital graphics — should feel cohesive, intentional, and unmistakably yours.
@@ -139,7 +139,7 @@ export default function GraphicDesign() {
               style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Designed to support the{" "}
-              <em className="not-italic text-[#8869fd]">whole brand.</em>
+              <em className="not-italic brc-mark">whole brand.</em>
             </h2>
             <p className="text-lg leading-[1.5] mb-6">
               This work is never treated as one-off decoration. Every piece is developed within the context of your brand system, reinforcing the visual language we've established and maintaining consistency across platforms.
@@ -215,7 +215,7 @@ export default function GraphicDesign() {
               style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Depth and personality,{" "}
-              <em className="not-italic text-[#8869fd]">with intention.</em>
+              <em className="not-italic brc-mark">with intention.</em>
             </h2>
             <p className="text-lg leading-[1.5]">
               Illustration can add depth and personality when used with intention. At Black Rabbit Creative, illustration is approached as a strategic extension of the brand — not surface decoration.
@@ -281,7 +281,7 @@ export default function GraphicDesign() {
                 style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
               >
                 This service is{" "}
-                <em className="not-italic text-[#8869fd]">ideal for:</em>
+                <em className="not-italic brc-mark">ideal for:</em>
               </h3>
             </div>
             <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-3">
@@ -307,7 +307,7 @@ export default function GraphicDesign() {
                 style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
               >
                 Brand first,{" "}
-                <em className="not-italic text-[#8869fd]">always.</em>
+                <em className="not-italic brc-mark">always.</em>
               </h3>
             </div>
 

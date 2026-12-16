@@ -158,7 +158,7 @@ export default function PackagingDesign() {
               style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Seconds to{" "}
-              <em className="not-italic text-[#8869fd]">impress.</em>
+              <em className="not-italic brc-mark">impress.</em>
             </h2>
             <p className="text-lg leading-[1.5] mb-6">
               In competitive retail environments, packaging has seconds to make an impression. Strong packaging doesn't just look good — it communicates clearly, builds trust, and helps your product stand apart on crowded shelves.
@@ -212,7 +212,7 @@ export default function PackagingDesign() {
               style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Design that{" "}
-              <em className="not-italic text-[#8869fd]">works.</em>
+              <em className="not-italic brc-mark">works.</em>
             </h3>
             <p className="text-lg leading-[1.5] mb-8">
               We design packaging that is:
@@ -435,7 +435,7 @@ export default function PackagingDesign() {
               style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Strategy first,{" "}
-              <em className="not-italic text-[#8869fd]">always.</em>
+              <em className="not-italic brc-mark">always.</em>
             </h2>
           </motion.div>
 
