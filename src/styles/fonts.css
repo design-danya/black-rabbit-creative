@@ -2,11 +2,14 @@
    Vinila Compressed ExtraBold (display), Forma DJR Text (body/UI), Galix Mono (labels)
    from the studio's Adobe Fonts web project, kit thg2qim ("Black Rabbit Studio Hub").
 
-   NOTE ON DOMAINS: the kit is currently allowed on black-rabbit-studio-hub.vercel.app,
-   *.vercel.app and localhost. It therefore renders on Vercel previews but NOT on
-   blackrabbit-creative.com until that domain is added to the web project in Adobe Fonts.
-   Until then production falls back to Oswald/Arial, which is the fallback the Style Lock
-   names: it keeps the job, not the look.
+   Verified 2026-12-16 by fetching the kit from the production origin: it returns
+   200 with all five families and real font files, so there is no domain allowlist
+   on it. (A comment in the brand hub's client.css claims the kit is limited to
+   *.vercel.app and localhost. That is stale - Adobe Fonts web projects no longer
+   restrict by domain, and the project has no domains field.)
+
+   Oswald and Arial stay in the stacks as the Style Lock's named fallback, for the
+   moment the kit is slow or blocked, not as the normal path.
 
    Subway Berlin SC (the yellow tag face) is deliberately absent. It has no fallback:
    the guidelines say use the PNG/SVG or leave it out. Poppins is retired. */
