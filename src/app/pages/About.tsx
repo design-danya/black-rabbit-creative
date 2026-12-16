@@ -4,7 +4,7 @@ import { useSEO } from "../components/useSEO";
 import { ArrowRight } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { motion } from "motion/react";
-import { Numeral, PageFoot, Photo, RunningHead, Scratch } from "../components/GuidePage";
+import { Photo, Scratch } from "../components/GuidePage";
 /**
  * The same portrait from the studio's B&W library. Guide p38: photography is
  * black and white. Self-hosted, never hotlinked.
@@ -12,19 +12,16 @@ import { Numeral, PageFoot, Photo, RunningHead, Scratch } from "../components/Gu
 const danyaImg = "/assets/brand/photo/danya-headshot.webp";
 const beliefs = [
   {
-    num: "01",
     statement: "Design should be felt, not just seen.",
     detail:
       "The strongest brands create an immediate impression. We design identity systems that connect instinctively — work that resonates before a single word is read.",
   },
   {
-    num: "02",
     statement: "Simplicity is the hardest thing to get right.",
     detail:
       "Clarity takes discipline. We remove what doesn't serve the brand and refine what remains until every element feels intentional, balanced, and built to last.",
   },
   {
-    num: "03",
     statement: "Your brand should hold its ground.",
     detail:
       "In crowded markets, blending in is the fastest way to be overlooked. We create distinctive brand systems that give businesses the confidence to stand apart and be remembered.",
@@ -101,14 +98,12 @@ export default function About() {
       </section>
 
       {/* ─── STUDIO INTRO ─── */}
-      <section className="bg-white text-[#0B0B0B] overflow-hidden py-7">
+      <section className="bg-white text-[#0B0B0B] overflow-hidden py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="01" title="The studio" />
-          <div className="flex items-start justify-between gap-6 mt-5 mb-8 lg:mb-10">
-            <h2 className="font-black uppercase" style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}>
+          <div className="mb-8 lg:mb-10">
+            <h2 className="font-black uppercase max-w-[10em]" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.92 }}>
               Boutique by design.
             </h2>
-            <span className="hidden sm:block"><Numeral n="01" /></span>
           </div>
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-6 items-center mb-12 lg:mb-14">
             <img
@@ -130,22 +125,20 @@ export default function About() {
               </p>
             </div>
           </div>
-          <PageFoot n="01" />
         </div>
       </section>
 
       {/* ─── FOUNDER ─── */}
       {/* No Ink class on these sections: the page is already Ink, and Pattern D
           stays out from under copy and the portrait. */}
-      <section className="py-7">
+      <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="02" title="Founded by a designer who understands business" />
-          <div className="flex items-start justify-between gap-6 mt-5 mb-10 lg:mb-14">
-            <h2 className="font-black uppercase" style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}>
+          <p className="text-lg mb-6">Founded by a designer who understands business</p>
+          <div className="mb-10 lg:mb-14">
+            <h2 className="font-black uppercase" style={{ fontSize: "clamp(2.75rem, 6.5vw, 5.75rem)", lineHeight: 0.92 }}>
               Award-winning design.<br />
               Business-minded thinking.
             </h2>
-            <span className="hidden sm:block"><Numeral n="02" /></span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 items-start">
@@ -206,20 +199,20 @@ export default function About() {
               </span>
             ))}
           </div>
-          <PageFoot n="02" />
         </div>
       </section>
 
       {/* ─── WHAT WE BELIEVE ─── */}
-      <section className="bg-white text-[#0B0B0B] py-7">
+      <section className="bg-white text-[#0B0B0B] py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="03" title="What We Believe" />
-          <div aria-hidden className="flex justify-end mt-5 mb-8 lg:mb-10"><Numeral n="03" /></div>
+          <h2 className="font-black uppercase max-w-[10em] mb-12 lg:mb-16" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}>
+            What we believe
+          </h2>
 
           <div className="space-y-0">
             {beliefs.map((belief, i) => (
               <motion.div
-                key={belief.num}
+                key={belief.statement}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-30px" }}
@@ -227,11 +220,8 @@ export default function About() {
                 className="border-t border-[#0B0B0B] py-8 md:py-10"
               >
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-start">
-                  <span className="md:col-span-1 text-xs tracking-[0.2em] text-[#8869fd] font-mono">
-                    {belief.num}
-                  </span>
                   <h3
-                    className="md:col-span-5 font-black uppercase"
+                    className="md:col-span-6 font-black uppercase"
                     style={{ fontSize: "clamp(1.75rem, 3vw, 2.625rem)" }}
                   >
                     {belief.statement}
@@ -243,17 +233,17 @@ export default function About() {
               </motion.div>
             ))}
           </div>
-          <div className="mt-6"><PageFoot n="03" /></div>
         </div>
       </section>
 
       {/* ─── STUDIO SNAPSHOT ─── */}
-      <section className="py-7">
+      <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="04" title="Studio Snapshot" />
-          <div aria-hidden className="flex justify-end mt-5 mb-8 lg:mb-10"><Numeral n="04" /></div>
+          <h2 className="font-black uppercase max-w-[10em] mb-12 lg:mb-16" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}>
+            Studio snapshot
+          </h2>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-3 gap-y-10 mb-12 lg:mb-14">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-3 gap-y-10">
             {stats.map((stat, i) => (
               <motion.div
                 key={stat.label}
@@ -276,15 +266,15 @@ export default function About() {
               </motion.div>
             ))}
           </div>
-          <PageFoot n="04" />
         </div>
       </section>
 
       {/* ─── BOOK A CALL ─── */}
-      <section className="py-7">
+      <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="05" title="Get in Touch" />
-          <div aria-hidden className="flex justify-end mt-5 mb-8 lg:mb-10"><Numeral n="05" /></div>
+          <h2 className="font-black uppercase max-w-[10em] mb-12 lg:mb-16" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}>
+            Get in touch
+          </h2>
 
           <motion.div
             className="flex flex-col sm:flex-row gap-10 mb-16"
@@ -319,24 +309,21 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.2 }}
           >
-            <p className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
+            <h3 className="font-black uppercase text-[2rem] mb-6">
               Book a Discovery Call
-            </p>
+            </h3>
             <MoxieBooking />
           </motion.div>
-          <div className="mt-10"><PageFoot n="05" /></div>
         </div>
       </section>
 
       {/* ─── LOOKING AHEAD / CTA ─── */}
-      <section className="bg-white text-[#0B0B0B] py-7">
+      <section className="bg-white text-[#0B0B0B] py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="06" title="Looking Ahead" />
-          <div className="flex items-start justify-between gap-6 mt-5 mb-10 lg:mb-14">
-            <h2 className="font-black uppercase" style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}>
+          <div className="mb-10 lg:mb-14">
+            <h2 className="font-black uppercase max-w-[10em]" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.92 }}>
               Distinct by design.
             </h2>
-            <span className="hidden sm:block"><Numeral n="06" /></span>
           </div>
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-6 items-end mb-12 lg:mb-14">
             <div className="lg:col-span-7 lg:col-start-6 flex flex-col items-start gap-8 max-w-[38em]">
@@ -348,7 +335,6 @@ export default function About() {
               </Link>
             </div>
           </div>
-          <PageFoot n="06" />
         </div>
       </section>
 

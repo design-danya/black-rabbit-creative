@@ -30,16 +30,16 @@ const links = [
 ];
 
 const serviceLinks = [
-  { num: "01", name: "Logo Design", path: "/services/logo-design" },
-  { num: "02", name: "Brand Identity", path: "/services/brand-identity" },
-  { num: "03", name: "Packaging Design", path: "/services/packaging-design" },
-  { num: "04", name: "Graphic Design & Illustration", path: "/services/graphic-design" },
-  { num: "05", name: "Brewery Branding", path: "/services/brewery-branding" },
+  { name: "Logo Design", path: "/services/logo-design" },
+  { name: "Brand Identity", path: "/services/brand-identity" },
+  { name: "Packaging Design", path: "/services/packaging-design" },
+  { name: "Graphic Design & Illustration", path: "/services/graphic-design" },
+  { name: "Brewery Branding", path: "/services/brewery-branding" },
 ];
 
 const aboutLinks = [
-  { num: "01", name: "FAQ", path: "/about/faq" },
-  { num: "02", name: "Press & Awards", path: "/about/press-awards" },
+  { name: "FAQ", path: "/about/faq" },
+  { name: "Press & Awards", path: "/about/press-awards" },
 ];
 
 /* The Paper bar on desktop (p41, p42): wordmark, Forma nav, one Ink button.
@@ -184,9 +184,6 @@ export function Navbar() {
                         : "text-white/40 hover:text-white"
                     }`}
                   >
-                    <span className="text-[9px] font-mono text-[#8869fd]/60 group-hover/sub:text-[#8869fd] transition-colors shrink-0">
-                      {s.num}
-                    </span>
                     <span className="text-[13px] font-semibold uppercase tracking-[0.06em] leading-tight">
                       {s.name}
                     </span>

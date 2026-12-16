@@ -2,7 +2,6 @@
 import Link from 'next/link';
 import { motion } from "motion/react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { Numeral, PageFoot, RunningHead } from "../../components/GuidePage";
 import { useSEO } from "../../components/useSEO";
 
 /**
@@ -113,15 +112,14 @@ export default function PressAwards() {
       </section>
 
       {/* ─── LATEST RECOGNITION HIGHLIGHT ─── */}
-      <section className="bg-white text-[#0B0B0B] py-7">
+      <section className="bg-white text-[#0B0B0B] py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="01" title="Latest Recognition — 2026" />
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="mt-5 mb-12 lg:mb-14"
+            className=""
           >
             <div className="grid md:grid-cols-12 gap-8 md:gap-6 items-start">
               <div className="md:col-span-5 order-2 md:order-1 grid grid-cols-2 gap-3 items-start">
@@ -145,8 +143,9 @@ export default function PressAwards() {
                 />
               </div>
               <div className="md:col-span-7 order-1 md:order-2 md:pl-6">
-                <div className="flex items-start justify-between gap-6 mb-6">
+                <div className="mb-6">
                   <div>
+                    <p className="text-lg mb-3">Latest recognition, 2026</p>
                     <h2
                       className="font-black uppercase"
                       style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}
@@ -154,7 +153,6 @@ export default function PressAwards() {
                       Health+Wellness Design Award
                     </h2>
                   </div>
-                  <span className="hidden lg:block"><Numeral n="01" /></span>
                 </div>
                 <p className="text-lg leading-[1.5]">
                   Fortified Motherhood won a 2026 Health+Wellness Design Award from Graphic Design USA, in the 25th annual edition of the program. The category spans traditional medicine, healthcare services, healthy lifestyles, self-care and public health, judged across design firms, agencies, corporations and institutions.
@@ -165,15 +163,15 @@ export default function PressAwards() {
               </div>
             </div>
           </motion.div>
-          <PageFoot n="01" />
         </div>
       </section>
 
       {/* ─── MAJOR AWARDS ─── */}
-      <section className="py-7">
+      <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="02" title="Major Awards" />
-          <div aria-hidden className="flex justify-end mt-5 mb-8"><Numeral n="02" /></div>
+          <h2 className="font-black uppercase max-w-[10em] mb-12 lg:mb-16" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}>
+            Major awards
+          </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-x-3 gap-y-10 mb-12 lg:mb-14">
             {majorAwards.map((a, i) => (
@@ -196,15 +194,15 @@ export default function PressAwards() {
               </motion.div>
             ))}
           </div>
-          <PageFoot n="02" />
         </div>
       </section>
 
       {/* ─── PROFESSIONAL RECOGNITION TIMELINE ─── */}
-      <section className="bg-white text-[#0B0B0B] py-7">
+      <section className="bg-white text-[#0B0B0B] py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="03" title="Professional Recognition" />
-          <div aria-hidden className="flex justify-end mt-5 mb-8"><Numeral n="03" /></div>
+          <h2 className="font-black uppercase max-w-[10em] mb-12 lg:mb-16" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}>
+            Professional recognition
+          </h2>
 
           <div>
             {professionalRecognition.map((item, i) => (
@@ -228,15 +226,15 @@ export default function PressAwards() {
               </motion.div>
             ))}
           </div>
-          <div className="mt-8"><PageFoot n="03" /></div>
         </div>
       </section>
 
       {/* ─── PRESS COVERAGE ─── */}
-      <section className="py-7">
+      <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="04" title="Recent Press Coverage" />
-          <div aria-hidden className="flex justify-end mt-5 mb-8"><Numeral n="04" /></div>
+          <h2 className="font-black uppercase max-w-[10em] mb-12 lg:mb-16" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}>
+            Recent press coverage
+          </h2>
 
           <div className="space-y-0">
             {pressItems.map((item, i) => (
@@ -265,14 +263,12 @@ export default function PressAwards() {
               </motion.div>
             ))}
           </div>
-          <div className="mt-8"><PageFoot n="04" /></div>
         </div>
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="py-7">
+      <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="05" title="Start a project" />
           <motion.h2
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -308,7 +304,6 @@ export default function PressAwards() {
               </span>
             </Link>
           </motion.div>
-          <div className="mt-12 lg:mt-16"><PageFoot n="05" /></div>
         </div>
       </section>
     </div>

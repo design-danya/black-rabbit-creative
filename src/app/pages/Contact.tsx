@@ -2,7 +2,6 @@
 
 import { useEffect, useRef } from "react";
 import { motion } from "motion/react";
-import { PageFoot, RunningHead } from "../components/GuidePage";
 import { useSEO } from "../components/useSEO";
 
 function JotForm() {
@@ -140,10 +139,10 @@ export default function Contact() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.25 }}
-          className="mb-14"
+          className="mb-20 lg:mb-28"
         >
-          <RunningHead n="01" title="Project form" />
-          <div className="mt-8"><JotForm /></div>
+          <h2 className="font-black uppercase mb-8" style={{ fontSize: "clamp(2.5rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}>Start a project</h2>
+          <JotForm />
         </motion.div>
 
         {/* Moxie booking — full width */}
@@ -152,11 +151,9 @@ export default function Contact() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.35 }}
         >
-          <h2 className="sr-only">Book a Discovery Call</h2>
-          <RunningHead n="02" title="Book a Discovery Call" />
-          <div className="h-8" />
+          <h2 className="font-black uppercase mb-8" style={{ fontSize: "clamp(2.5rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}>Book a discovery call</h2>
           <MoxieBooking />
-          <div className="h-14" />
+          <div className="h-20" />
         </motion.div>
 
         {/* Reviews Widget */}
@@ -165,9 +162,7 @@ export default function Contact() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.45 }}
         >
-          <h2 className="sr-only">Reviews</h2>
-          <RunningHead n="03" title="Reviews" />
-          <div className="h-8" />
+          <h2 className="font-black uppercase mb-8" style={{ fontSize: "clamp(2.5rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}>Reviews</h2>
           <div className="bg-[#F4F1EA] text-[#0B0B0B] p-6 md:p-10 mb-12">
             <div className="flex items-center gap-1 text-[#0B0B0B] text-xl mb-4" aria-label="5 star reviews">
               ★★★★★
@@ -191,7 +186,6 @@ export default function Contact() {
             </a>
           </div>
         </motion.div>
-        <PageFoot n="03" />
 
       </div>
     </div>

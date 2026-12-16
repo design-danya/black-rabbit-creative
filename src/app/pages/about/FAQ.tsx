@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 import { Accordion } from "../../components/Accordion";
-import { Numeral, PageFoot, RunningHead } from "../../components/GuidePage";
 import { faqData } from "../../data/faq";
 
 export default function FAQ() {
@@ -59,30 +58,26 @@ export default function FAQ() {
       {faqData.map((category, catIdx) => (
         <section
           key={category.title}
-          className={`py-7 ${catIdx % 2 === 0 ? "bg-white text-[#0B0B0B]" : ""}`}
+          className={`py-16 lg:py-24 ${catIdx % 2 === 0 ? "bg-white text-[#0B0B0B]" : ""}`}
         >
           <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-            <RunningHead n={String(catIdx + 1).padStart(2, "0")} title="Frequently Asked Questions" />
-            <div className="grid lg:grid-cols-12 gap-x-6 gap-y-8 mt-5 mb-12 lg:mb-14">
-              <div className="lg:col-span-5 flex lg:flex-col items-start justify-between gap-8">
-                <h2 className="font-black uppercase" style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}>
+            <div className="grid lg:grid-cols-12 gap-x-6 gap-y-8">
+              <div className="lg:col-span-5">
+                <h2 className="font-black uppercase lg:sticky lg:top-28" style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)" }}>
                   {category.title}
                 </h2>
-                <span className="hidden sm:block"><Numeral n={String(catIdx + 1).padStart(2, "0")} /></span>
               </div>
               <div className="lg:col-span-7">
                 <Accordion items={category.items} idPrefix={`faq-${catIdx}`} />
               </div>
             </div>
-            <PageFoot n={String(catIdx + 1).padStart(2, "0")} />
           </div>
         </section>
       ))}
 
       {/* ─── CTA ─── */}
-      <section className="py-7">
+      <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n={String(faqData.length + 1).padStart(2, "0")} title="Get in touch" />
           <motion.h2
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -117,7 +112,6 @@ export default function FAQ() {
               </span>
             </Link>
           </motion.div>
-          <div className="mt-12 lg:mt-16"><PageFoot n={String(faqData.length + 1).padStart(2, "0")} /></div>
         </div>
       </section>
     </div>

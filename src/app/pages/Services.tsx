@@ -2,12 +2,11 @@
 import { motion } from "motion/react";
 import Link from 'next/link';
 import { ArrowUpRight } from "lucide-react";
-import { PageFoot, Photo, RunningHead, Scratch } from "../components/GuidePage";
+import { Photo, Scratch } from "../components/GuidePage";
 import { useSEO } from "../components/useSEO";
 
 const services = [
   {
-    num: "01",
     title: "Brand Identity Design",
     tagline: "Build a brand with clarity, cohesion, and presence.",
     description:
@@ -25,7 +24,6 @@ const services = [
     to: "/services/brand-identity",
   },
   {
-    num: "02",
     title: "Logo Design",
     tagline: "Distinctive marks built with purpose.",
     description:
@@ -41,7 +39,6 @@ const services = [
     to: "/services/logo-design",
   },
   {
-    num: "03",
     title: "Packaging Design",
     tagline: "Designed to stand out on the shelf.",
     description:
@@ -58,7 +55,6 @@ const services = [
     to: "/services/packaging-design",
   },
   {
-    num: "04",
     title: "Graphic Design & Illustration",
     tagline: "Strategic visuals with personality and purpose.",
     description:
@@ -76,7 +72,6 @@ const services = [
     to: "/services/graphic-design",
   },
   {
-    num: "05",
     title: "Brewery Branding",
     tagline: "From taproom to tap handle.",
     description:
@@ -128,7 +123,7 @@ export default function Services() {
         </motion.div>
 
         {/* p38: a real place from the studio's own library, hard edges */}
-        <div className="relative -mx-6 md:-mx-12 lg:-mx-16 mb-7">
+        <div className="relative -mx-6 md:-mx-12 lg:-mx-16 mb-16 lg:mb-24">
           <Photo
             name="studio"
             alt="The Black Rabbit studio wall: framed art around a neon sign reading Distinct By Design"
@@ -137,13 +132,12 @@ export default function Services() {
           />
           <Scratch mark="04" className="w-[80px] lg:w-[130px] right-[5%] bottom-[10%]" />
         </div>
-        <RunningHead n="01" title="Services" />
 
         {/* Services list */}
         <div className="space-y-0">
           {services.map((service, index) => (
             <motion.div
-              key={service.num}
+              key={service.title}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
@@ -152,16 +146,9 @@ export default function Services() {
             >
               <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
 
-                {/* Number */}
-                <div className="md:col-span-2">
-                  <span className="brc-numeral">
-                    {service.num}
-                  </span>
-                </div>
-
                 {/* Title + tagline */}
-                <div className="md:col-span-3">
-                  <h2 className="text-[2.5rem] lg:text-5xl font-black uppercase mb-3">
+                <div className="md:col-span-5 md:pr-6">
+                  <h2 className="font-black uppercase mb-4" style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.9 }}>
                     {service.title}
                   </h2>
                   <p className="text-[11px] uppercase tracking-[0.2em] text-gray-400">
@@ -230,7 +217,6 @@ export default function Services() {
             Let's talk about it
           </Link>
         </motion.div>
-        <PageFoot n="01" />
       </div>
     </div>
   );

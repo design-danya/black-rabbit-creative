@@ -1,5 +1,4 @@
 'use client'
-const rabbitEars = "/assets/black-rabbit-ears.webp";
 const graniteRootsImg = "/assets/50e23837cf920f2e5faee0e0a19273c2909f747d.png";
 const kapiloffLogoMark = "/assets/813500a7323a190b78d4a353bedbc57a5d5c1fd1.png";
 const basicBalanceThumb = "/assets/c2966b48a7c59fc377cbe7b0bbefc3111f13f42b.png";
@@ -22,34 +21,8 @@ import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ReviewsMarquee } from "../components/ReviewsMarquee";
 import { ClientLogoMarquee } from "../components/ClientLogoMarquee";
 import { TagWord } from "../components/TagWord";
-import { Numeral, PageFoot, Photo, RunningHead, Scratch } from "../components/GuidePage";
+import { Photo, Scratch } from "../components/GuidePage";
 import { useSEO } from "../components/useSEO";
-
-// Animated WebP is served to browsers that support it (~776KB); the original
-// GIF stays as the <picture> fallback. Identical 8s loop, 100 frames of motion.
-const RABBIT_WEBP_SM = "/assets/black-rabbit-ears.webp";
-const services = [
-  {
-    name: "Full Brand Identity",
-    num: "01",
-    desc: "Strategic brand systems built from insight to execution — positioning, voice, and visual identity",
-  },
-  {
-    name: "Logo Design",
-    num: "02",
-    desc: "Distinctive, precise marks engineered to become lasting icons",
-  },
-  {
-    name: "Packaging Design",
-    num: "03",
-    desc: "Shelf-stopping packaging with strategic intent and premium craft",
-  },
-  {
-    name: "Graphic Design & Illustration",
-    num: "04",
-    desc: "High-impact print and digital design with clarity and character",
-  },
-];
 
 const projects = [
   {
@@ -249,20 +222,18 @@ export default function Home() {
       <ClientLogoMarquee />
 
       {/* ─── SECTION 2: BRAND PHILOSOPHY ─── */}
-      <section className="bg-white text-[#0B0B0B] pt-7 pb-7">
+      <section className="bg-white text-[#0B0B0B] pt-20 lg:pt-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <RunningHead n="01" title="Studio Philosophy" />
 
-          <div className="flex items-start justify-between gap-6 mt-5 mb-12 lg:mb-16">
+          <div className="mb-12 lg:mb-20">
             <h2
-              className="font-black uppercase leading-[0.95] max-w-[13em]"
-              style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}
+              className="font-black uppercase max-w-[11em]"
+              style={{ fontSize: "clamp(3rem, 8vw, 7.5rem)", lineHeight: 0.92 }}
             >
               Blending in{" "}
               <em className="not-italic brc-mark">costs more</em>{" "}
               than branding does.
             </h2>
-            <span className="hidden sm:block"><Numeral n="01" /></span>
           </div>
 
           {/* ── Nola and the argument ── p36: one Nola per layout, Ink on Paper */}
@@ -280,7 +251,7 @@ export default function Home() {
 
             <div className="lg:col-span-7 order-1 lg:order-2 space-y-5 text-lg leading-[1.5] max-w-[38em]">
               <p className="text-2xl leading-[1.3]">
-                Black Rabbit Creative is a brand identity, logo, and packaging design studio in Portsmouth, NH — building visual identity systems for product-based businesses across New England.
+                Black Rabbit Creative is a brand identity, logo, and packaging design studio in Portsmouth, New Hampshire — building visual identity systems for product-based businesses across New England.
               </p>
               <p>
                 More businesses are competing for the same attention than ever. A good product isn't enough — if your brand doesn't register, it doesn't get remembered, and it{" "}
@@ -299,32 +270,28 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-12 lg:mb-14">
             {[
               {
-                num: "01",
                 label: "Brand Identity Design",
                 desc: "Full brand systems — strategy, positioning, voice, and visual identity built to last.",
                 to: "/services/brand-identity",
               },
               {
-                num: "02",
                 label: "Logo Design",
                 desc: "Precise, distinctive marks engineered to become the lasting face of your brand.",
                 to: "/services/logo-design",
               },
               {
-                num: "03",
                 label: "Packaging",
                 desc: "Shelf-stopping packaging that commands attention and earns trust at first glance.",
                 to: "/services/packaging-design",
               },
               {
-                num: "04",
                 label: "Graphic Design & Illustration",
                 desc: "High-impact print and digital design — clarity and character in every deliverable.",
                 to: "/services/graphic-design",
               },
             ].map((item, i) => (
               <motion.div
-                key={item.num}
+                key={item.label}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -334,22 +301,7 @@ export default function Home() {
                   href={item.to}
                   className="group relative overflow-hidden flex flex-col border-t-[3px] border-[#0B0B0B] hover:bg-[#0B0B0B] transition-all duration-300 pt-3 pb-6 pr-5 hover:pl-5 focus-visible:pl-5 h-full min-h-[220px]"
                 >
-                  <picture className="contents">
-                    <source srcSet={RABBIT_WEBP_SM} type="image/webp" />
-                    <img
-                      src={rabbitEars}
-                      alt=""
-                      aria-hidden="true"
-                      className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-full w-[55%] opacity-0 group-hover:opacity-[0.15] group-hover:translate-y-[30%] transition-all duration-1000 ease-out invert pointer-events-none select-none"
-                      width={400}
-                      height={470}
-                      loading="lazy"
-                    />
-                  </picture>
-                  <div className="flex items-start justify-between mb-8">
-                    <span className="text-[11px] uppercase text-[#4A4844] group-hover:text-white transition-colors">
-                      {item.num}
-                    </span>
+                  <div className="flex justify-end mb-8">
                     <ArrowUpRight
                       size={16}
                       className="text-[#0B0B0B] group-hover:text-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-300"
@@ -378,9 +330,6 @@ export default function Home() {
           position="center 24%"
           className="h-[clamp(220px,32vw,460px)]"
         />
-        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-7">
-          <PageFoot n="01" />
-        </div>
       </section>
 
       {/* ─── SELECTED WORKS ─── */}
@@ -413,8 +362,7 @@ export default function Home() {
               <Scratch mark="06" className="w-[110px] lg:w-[170px] left-[5%] top-[9%]" style={{ transform: "rotate(8deg)" }} />
               <Scratch mark="04" className="w-[52px] lg:w-[80px] left-[9%] bottom-[10%]" style={{ transform: "rotate(-14deg)" }} />
             </div>
-            <div className="relative max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-7 pb-10 lg:pb-12 flex flex-col justify-between gap-10 lg:min-h-[min(680px,78vh)]">
-              <div className="lg:w-[38%]"><RunningHead n="02" title="Portfolio" /></div>
+            <div className="relative max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-10 pb-10 lg:pb-12 flex flex-col justify-end gap-10 lg:min-h-[min(680px,78vh)]">
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -499,23 +447,20 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-12 lg:mt-16"><PageFoot n="02" /></div>
           </div>
         </div>
       </section>
 
       {/* ─── REVIEWS ─── */}
-      <section className="relative overflow-hidden bg-[#0B0B0B] text-white pt-7 border-t border-white/15">
+      <section className="relative overflow-hidden bg-[#0B0B0B] text-white pt-20 lg:pt-28">
         <div className="relative max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pb-14 lg:pb-20">
-          <RunningHead n="03" title="What clients say" />
-          <div className="flex items-start justify-between gap-6 mt-5 mb-12 lg:mb-16">
+          <div className="mb-12 lg:mb-16">
             <h2
-              className="font-black uppercase leading-[0.95] max-w-[11em]"
-              style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}
+              className="font-black uppercase max-w-[8em]"
+              style={{ fontSize: "clamp(3rem, 8vw, 7.5rem)", lineHeight: 0.92 }}
             >
               Trusted by New England brands
             </h2>
-            <span className="hidden sm:block"><Numeral n="03" /></span>
           </div>
           {/* THE TAG LAYER - one Subway Berlin word, Marker Yellow, on open Ink.
               p29: "One Subway word per layout, on Ink or a dark photo. Full
@@ -536,13 +481,6 @@ export default function Home() {
           position="center 62%"
           className="h-[clamp(220px,32vw,460px)]"
         />
-        {/* Its own Ink ground: the foot carries the ear mark, and Pattern D
-            never goes under a logo. */}
-        <div className="bg-[#0B0B0B]">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 py-7">
-            <PageFoot n="03" />
-          </div>
-        </div>
       </section>
 
     </div>

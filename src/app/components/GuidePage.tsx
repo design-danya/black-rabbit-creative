@@ -1,33 +1,10 @@
 /**
- * The furniture that makes a section behave like a page of the Brand
- * Guidelines (p42: "Built like the guide"): a running head over a hairline, a
- * big numeral, a foot with the ear mark, and the photographs between them.
+ * The brand pieces shared by the studio pages: photographs and scratch marks.
  *
- * Colours come from the ground each piece stands on (--brc-figure and
- * --brc-quiet in globals.css), so the same parts work on Paper and on Ink.
+ * The guide's running heads, page numbers and foot strips are presentation
+ * furniture. Dawn took them off the website on 2026-12-16: don't bring them
+ * back, and don't number sections.
  */
-
-export function RunningHead({ n, title }: { n: string; title: string }) {
-  return (
-    <div className="brc-runhead font-mono text-[13px]">
-      <span>{n} {title}</span>
-      <span aria-hidden className="hidden sm:block">Black Rabbit Creative</span>
-    </div>
-  )
-}
-
-export function Numeral({ n }: { n: string }) {
-  return <span aria-hidden className="brc-numeral">{n}</span>
-}
-
-export function PageFoot({ n }: { n: string }) {
-  return (
-    <div aria-hidden className="brc-foot font-mono text-[13px]">
-      <span className="brc-foot__sig">Distinct by design.</span>
-      <span>{n}</span>
-    </div>
-  )
-}
 
 /**
  * A B&W photograph from the studio library, uncoloured and unfiltered (p38).

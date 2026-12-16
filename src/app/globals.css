@@ -257,7 +257,8 @@ body {
 
 /* The Moxie calendar is another site in a frame: its font and lavender accent
    can only be changed in Moxie. Greyscale keeps the violet off our pages. */
-iframe[src*="withmoxie.com"] { filter: grayscale(1); }
+iframe[src*="withmoxie.com"],
+iframe[src*="jotform.com"] { filter: grayscale(1); }
 
 /* The Tailwind grey ramp folded onto the same two brand values. */
 .text-gray-300, .text-gray-400, .text-gray-500, .text-gray-600,
@@ -484,39 +485,4 @@ iframe[src*="withmoxie.com"] { filter: grayscale(1); }
 }
 
 
-/* === Guide-page furniture (p42, "Built like the guide") ==================
-   Running head, numeral and foot for GuidePage.tsx. Sizes are the mock's.
-   Rules are Ink on Paper and a quiet grey on Ink, set per ground like the
-   rest.
-   ======================================================================== */
-:root, .bg-white, .bg-\[\#F4F1EA\] { --brc-rule: #0B0B0B; --brc-numeral: #D8D3C8; }
-.bg-black, .bg-\[\#0B0B0B\], .bg-neutral-950 { --brc-rule: #3A3936; --brc-numeral: #262523; }
 
-.brc-runhead, .brc-foot {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  color: var(--brc-quiet);
-}
-.brc-runhead { border-bottom: 1px solid var(--brc-rule); padding-bottom: 10px; }
-.brc-foot    { border-top: 1px solid var(--brc-rule); padding-top: 12px; }
-.brc-foot__sig { display: flex; align-items: center; gap: 10px; }
-.brc-foot__sig::before {
-  content: "";
-  width: 18px;
-  height: 18px;
-  background: url("/assets/brand/ear-mark-ink.svg") center / contain no-repeat;
-}
-.bg-black .brc-foot__sig::before,
-.bg-\[\#0B0B0B\] .brc-foot__sig::before { background-image: url("/assets/brand/ear-mark-paper.svg"); }
-.bg-white .brc-foot__sig::before { background-image: url("/assets/brand/ear-mark-ink.svg"); }
-
-.brc-numeral {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: clamp(75px, 9vw, 133px);
-  line-height: 0.78;
-  color: var(--brc-numeral);
-  user-select: none;
-}
