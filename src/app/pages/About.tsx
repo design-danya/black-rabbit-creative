@@ -269,6 +269,32 @@ export default function About() {
         </div>
       </section>
 
+      {/* ─── COLLABORATORS ─── */}
+      <section className="bg-white text-[#0B0B0B] py-20 lg:py-28">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+          <h2 className="font-black uppercase max-w-[10em] mb-12 lg:mb-16" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.92 }}>
+            Collaborators
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-10">
+            <div className="border-t-[3px] border-[#0B0B0B] pt-4">
+              <h3 className="font-black uppercase text-[2rem] lg:text-[2.5rem] leading-none mb-4">When a project needs more</h3>
+              <p className="text-lg leading-[1.5] max-w-[34em]">
+                I design brands. I don't build websites, and some projects need one. When yours needs a skill I don't have, I can help you find the right person.
+              </p>
+            </div>
+            <div className="border-t-[3px] border-[#0B0B0B] pt-4">
+              <h3 className="font-black uppercase text-[2rem] lg:text-[2.5rem] leading-none mb-4">Join the collaboration</h3>
+              <p className="text-lg leading-[1.5] max-w-[34em] mb-8">
+                Web designers, developers, photographers, writers, printers: if you'd like to work on brands together, tell me what you do and show me something you're proud of.
+              </p>
+              <a href="mailto:hello@blackrabbit-creative.com?subject=Join%20the%20collaboration" className="brc-btn">
+                Join the collaboration <ArrowRight size={16} />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ─── BOOK A CALL ─── */}
       <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
