@@ -113,3 +113,39 @@ body {
   font-size: 16px;
   line-height: 1.5;
 }
+
+/* --- surfaces -------------------------------------------------------------
+   Brand Guidelines, Surfaces: "The brand never sits on a flat digital color.
+   Ink pages get ink-static, Paper pages get paper-grain, at full strength."
+   This is also the answer to the ground reading as odd cream - Paper is not
+   meant to be a flat fill, it is meant to carry grain.
+
+   Applied to the page grounds only, never to a logo and never over copy:
+   the texture is a background on the ground, so every bit of text sits above
+   it. Tiles are 600px, made seamless by mirror-blending the edges, 2.4 KB and
+   25 KB. Full strength, as specified - the grain is subtle in the file itself
+   (paper std 3.0, static std 7.3 on 0-255), so no opacity is applied.
+   -------------------------------------------------------------------------- */
+body {
+  background-image: url("/assets/brand/paper-grain.webp");
+  background-repeat: repeat;
+  background-size: 600px 600px;
+  background-blend-mode: multiply;
+}
+
+.bg-black,
+.bg-\[\#0B0B0B\],
+.bg-\[\#111\],
+.bg-\[\#0d2e1a\],
+.bg-\[\#0a0f1a\],
+.bg-\[\#0a0a14\] {
+  background-image: url("/assets/brand/ink-static.webp");
+  background-repeat: repeat;
+  background-size: 600px 600px;
+  background-blend-mode: screen;
+}
+
+/* Never texture inside a logo, and never behind a photo or an embedded form. */
+.bg-black img, .bg-\[\#0B0B0B\] img, img, iframe, svg, video {
+  background-image: none;
+}
