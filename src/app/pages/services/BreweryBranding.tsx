@@ -245,7 +245,7 @@ export default function BreweryBranding() {
               <p className="text-base mb-3">Mock-up, never produced</p>
               <h3 className="text-[2rem] lg:text-[2.5rem] font-black uppercase leading-none mb-4">Shark can concept</h3>
               <p className="text-lg leading-[1.5]">
-                An early idea I drew for Elm City Brewing. It wasn&rsquo;t used, and you won&rsquo;t find it on a shelf.
+                An early idea for Elm City Brewing. It wasn&rsquo;t used, and you won&rsquo;t find it on a shelf.
               </p>
             </figcaption>
           </figure>
