@@ -88,7 +88,7 @@ export default async function OpengraphImage() {
           >
             <div style={{ display: 'flex', gap: '26px' }}>
               <span>Distinct</span>
-              <span style={{ color: CONCRETE }}>by</span>
+              <span style={{ color: PAPER }}>by</span>
             </div>
             <div style={{ display: 'flex' }}>
               <span>Design</span>
@@ -100,8 +100,8 @@ export default async function OpengraphImage() {
               fontSize: 27,
               fontWeight: 400,
               lineHeight: 1.5,
-              color: CONCRETE,
-              opacity: 0.78,
+              color: PAPER,
+              opacity: 0.72,
               maxWidth: 880,
             }}
           >

@@ -228,7 +228,12 @@ body {
 .bg-\[\#1F2010\], .bg-\[\#1f2431\], .bg-\[\#1a2a1a\],
 .bg-\[\#2a1854\], .bg-\[\#4a2d7a\], .bg-\[\#3d2a5e\],
 .bg-\[\#3a1f5a\], .bg-\[\#3a1a5c\], .bg-\[\#4A4844\] {
-  --brc-quiet: #D8D3C8;                          /* Concrete: labels on Ink */
+  /* Paper, not Concrete. The guide gives Concrete "hairlines, rules, labels
+     on Ink", and at #D8D3C8 it reads as cream the moment it sits next to
+     Paper type. Danya's call: text on Ink is white. Concrete keeps the job
+     it is actually best at - hairlines, rules and borders - and is left on
+     those untouched. */
+  --brc-quiet: #F4F1EA;
 }
 
 /* Paper panels put it back, however deeply they sit inside an Ink section. */
