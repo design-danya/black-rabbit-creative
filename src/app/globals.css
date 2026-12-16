@@ -358,6 +358,9 @@ body {
    It counts as the one yellow thing in its frame.
    ======================================================================== */
 .brc-mark {
+  /* One swipe, one line: split over two it collapses to a sliver. */
+  display: inline-block;
+  white-space: nowrap;
   position: relative;
   isolation: isolate;
   color: #0B0B0B;
