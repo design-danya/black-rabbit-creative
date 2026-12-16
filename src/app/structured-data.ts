@@ -19,6 +19,11 @@ export const organizationSchema = {
   telephone: '+18024160905',
   image: `${SITE_URL}/assets/Black_Rabbitv3-16.png`,
   logo: `${SITE_URL}/assets/Black_Rabbitv3-16.png`,
+  founder: { '@id': `${SITE_URL}/about#danya-pugliese` },
+  award: [
+    '2026 GDUSA Health+Wellness Design Award, Fortified Motherhood',
+    '2025 GDUSA American Package Design Award, Granite Roots Brewing',
+  ],
   currenciesAccepted: 'USD',
   paymentAccepted: 'Cash, Credit Card',
   address: {
@@ -80,6 +85,19 @@ export const organizationSchema = {
     'Visual Identity Systems',
     'Small Business Branding',
   ],
+}
+
+/** The founder, so search and answer engines can tie the person to the studio. */
+export const founderSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': `${SITE_URL}/about#danya-pugliese`,
+  name: 'Danya Pugliese',
+  jobTitle: 'Founder & Creative Director',
+  url: `${SITE_URL}/about`,
+  image: `${SITE_URL}/assets/brand/photo/danya-headshot.webp`,
+  worksFor: { '@id': `${SITE_URL}/#organization` },
+  knowsAbout: ['Brand Identity', 'Packaging Design', 'Logo Design', 'Illustration'],
 }
 
 /** Sitewide search + site identity, helps Google build the knowledge panel. */

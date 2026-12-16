@@ -27,8 +27,6 @@ import { useSEO } from "../components/useSEO";
 
 // Animated WebP is served to browsers that support it (~776KB); the original
 // GIF stays as the <picture> fallback. Identical 8s loop, 100 frames of motion.
-const RABBIT_IMG = "/assets/homepage-rabbit.gif";
-const RABBIT_WEBP = "/assets/homepage-rabbit.webp";
 const RABBIT_WEBP_SM = "/assets/black-rabbit-ears.webp";
 const services = [
   {
@@ -247,44 +245,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ─── THE RABBIT ─── */}
-      {/* Moved down from the hero so the ears can be the only image up there,
-          with the paragraph that sat beside it. A div, not a section: Pattern D
-          goes on Ink sections and would put ears behind the rabbit. */}
-      <div className="bg-black text-white overflow-hidden border-t border-white/15 px-6 md:px-12 lg:px-16">
-        <div className="max-w-[1440px] mx-auto grid lg:grid-cols-2 gap-x-16 items-center pb-14 lg:pb-0">
-          <motion.div
-            animate={{ opacity: [0, 1, 1, 0.3, 0] }}
-            initial={{ opacity: 0 }}
-            transition={{
-              duration: 12,
-              times: [0, 0.1, 0.75, 0.9, 1],
-              repeat: Infinity,
-              ease: "easeInOut",
-            }}
-            className="mx-auto w-full max-w-[560px] will-change-opacity mix-blend-lighten"
-          >
-            <div className="brc-grained relative w-full aspect-square flex items-center justify-center" style={{ maskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)", WebkitMaskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)" }}>
-              <picture>
-                <source srcSet={RABBIT_WEBP} type="image/webp" />
-                <img
-                  src={RABBIT_IMG}
-                  alt="Animated black rabbit mascot illustration"
-                  className="w-full h-full object-contain mix-blend-lighten"
-                  loading="lazy"
-                  width={800}
-                  height={800}
-                  decoding="async"
-                />
-              </picture>
-            </div>
-          </motion.div>
-          <p className="text-xl md:text-2xl leading-[1.35] max-w-[24em]">
-            Black Rabbit Creative is a brand identity, logo, and packaging design studio in Portsmouth, NH — building visual identity systems for product-based businesses across New England.
-          </p>
-        </div>
-      </div>
-
       {/* ─── CLIENT LOGOS ─── */}
       <ClientLogoMarquee />
 
@@ -319,6 +279,9 @@ export default function Home() {
             </div>
 
             <div className="lg:col-span-7 order-1 lg:order-2 space-y-5 text-lg leading-[1.5] max-w-[38em]">
+              <p className="text-2xl leading-[1.3]">
+                Black Rabbit Creative is a brand identity, logo, and packaging design studio in Portsmouth, NH — building visual identity systems for product-based businesses across New England.
+              </p>
               <p>
                 More businesses are competing for the same attention than ever. A good product isn't enough — if your brand doesn't register, it doesn't get remembered, and it{" "}
                 <strong className="font-bold">doesn't get chosen.</strong>

@@ -202,7 +202,8 @@ body {
    our backdrop, not the client's palette, so they come to Ink. (Sequoia's and
    Basic Balance's own documented colours inside the case studies are left
    exactly as they are - those belong to the client.) */
-.bg-\[\#5a2d82\], .bg-\[\#3a2a52\], .bg-\[\#4a2060\] { background-color: #0B0B0B; }
+.bg-\[\#5a2d82\], .bg-\[\#3a2a52\], .bg-\[\#4a2060\],
+[data-brand="studio"] .bg-\[\#3a1f5a\], [data-brand="studio"] .bg-\[\#3a1a5c\] { background-color: #0B0B0B; }
 
 
 /* === Ground-aware colour, done properly ==================================
@@ -248,6 +249,15 @@ body {
 }
 
 .text-\[\#8869fd\], .text-\[\#a894f0\] { color: var(--brc-quiet); }
+
+/* Hover is a separate class name in Tailwind, so the rule above never caught
+   it and links still flashed violet under the cursor. */
+.hover\:text-\[\#8869fd\]:hover,
+.group:hover .group-hover\:text-\[\#8869fd\] { color: var(--brc-quiet); }
+
+/* The Moxie calendar is another site in a frame: its font and lavender accent
+   can only be changed in Moxie. Greyscale keeps the violet off our pages. */
+iframe[src*="withmoxie.com"] { filter: grayscale(1); }
 
 /* The Tailwind grey ramp folded onto the same two brand values. */
 .text-gray-300, .text-gray-400, .text-gray-500, .text-gray-600,
