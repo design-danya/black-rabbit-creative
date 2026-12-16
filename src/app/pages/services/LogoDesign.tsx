@@ -383,7 +383,7 @@ export default function LogoDesign() {
                 className="group brc-btn"
               >
                 <span className="relative z-10 flex items-center gap-3">
-                  Enquire about this package <ArrowRight size={13} />
+                  Inquire about this package <ArrowRight size={13} />
                 </span>
               </Link>
             </motion.div>

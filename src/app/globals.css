@@ -486,3 +486,7 @@ iframe[src*="jotform.com"] { filter: grayscale(1); }
 
 
 
+
+/* Entrance animations start a few pixels to the side. Without this a phone
+   can be dragged sideways before they finish. clip keeps sticky working. */
+body { overflow-x: clip; }

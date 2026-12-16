@@ -246,7 +246,7 @@ export default function Home() {
                 loading="lazy"
                 decoding="async"
               />
-              <Link href="/contact" className="brc-btn">Enquire</Link>
+              <Link href="/contact" className="brc-btn">Inquire</Link>
             </div>
 
             <div className="lg:col-span-7 order-1 lg:order-2 space-y-5 text-lg leading-[1.5] max-w-[38em]">
@@ -254,14 +254,14 @@ export default function Home() {
                 Black Rabbit Creative is a brand identity, logo, and packaging design studio in Portsmouth, New Hampshire — building visual identity systems for product-based businesses across New England.
               </p>
               <p>
-                More businesses are competing for the same attention than ever. A good product isn't enough — if your brand doesn't register, it doesn't get remembered, and it{" "}
+                More businesses are competing for the same attention than ever. A good product isn't enough. If your brand doesn't register, it doesn't get remembered, and it{" "}
                 <strong className="font-bold">doesn't get chosen.</strong>
               </p>
               <p>
-                Distinctive brands aren't accidents. Like the black rabbit — curious, quick, impossible to miss — they stand out because every decision behind them was deliberate.
+                Distinct brands aren't accidents. Like the black rabbit, they're curious, quick and impossible to miss, because somebody made every decision on purpose.
               </p>
               <p>
-                That means going past surface-level design. It means identity and packaging with enough clarity and presence to hold attention on a shelf, in a feed, and in someone's memory a week later.
+                So I start with research: what your competitors all say, and what you can claim that they can't. Then I draw the brand by hand and write down the rules for using it, so it holds attention on a shelf, in a feed and in someone's memory a week later.
               </p>
             </div>
           </div>
@@ -271,22 +271,22 @@ export default function Home() {
             {[
               {
                 label: "Brand Identity Design",
-                desc: "Full brand systems — strategy, positioning, voice, and visual identity built to last.",
+                desc: "The whole system: research, positioning, voice, marks, color, type and the rules for using them.",
                 to: "/services/brand-identity",
               },
               {
                 label: "Logo Design",
-                desc: "Precise, distinctive marks engineered to become the lasting face of your brand.",
+                desc: "A mark drawn for your business, then tested at 16 pixels, at one inch, in one color and reversed.",
                 to: "/services/logo-design",
               },
               {
                 label: "Packaging",
-                desc: "Shelf-stopping packaging that commands attention and earns trust at first glance.",
+                desc: "Cans, labels and boxes that hold their ground on the shelf, with files your printer can use.",
                 to: "/services/packaging-design",
               },
               {
                 label: "Graphic Design & Illustration",
-                desc: "High-impact print and digital design — clarity and character in every deliverable.",
+                desc: "Posters, menus, stickers and illustrations, drawn by hand for your brand.",
                 to: "/services/graphic-design",
               },
             ].map((item, i) => (

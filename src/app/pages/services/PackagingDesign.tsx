@@ -516,7 +516,7 @@ export default function PackagingDesign() {
                 className="group brc-btn"
               >
                 <span className="relative z-10 flex items-center gap-3">
-                  Enquire <ArrowRight size={13} />
+                  Inquire <ArrowRight size={13} />
                 </span>
               </Link>
             </div>
