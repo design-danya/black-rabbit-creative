@@ -247,7 +247,7 @@ export default function Portfolio({ dbItems = [] }: { dbItems?: DbProject[] }) {
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.15 }}
-          className="flex flex-wrap gap-3"
+          className="flex flex-wrap gap-3 mt-10"
         >
           {CATEGORIES.map((cat) => (
             <button

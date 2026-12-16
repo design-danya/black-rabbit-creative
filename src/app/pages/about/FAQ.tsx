@@ -55,7 +55,7 @@ export default function FAQ() {
         </motion.p>
       </section>
 
-      <TaggedPhoto name="pleasant-st" alt="A lit street sign for Pleasant Street against a black night sky" position="center 50%" word="Ask away" marks={["burst"]} rotate={-6} place="left-[5%] bottom-[12%]" />
+      <TaggedPhoto name="pleasant-st" alt="A lit street sign for Pleasant Street against a black night sky" position="center 50%" word="Ask away" marks={["swirl"]} rotate={-6} place="left-[5%] bottom-[16%]" />
 
       {/* ─── FAQ CATEGORIES ─── */}
       {faqData.map((category, catIdx) => (

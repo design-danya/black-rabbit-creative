@@ -6,7 +6,7 @@ type TagMark = 'burst' | 'dots' | 'swirl' | 'drips' | 'xstar'
 
 /* Where a writer would put each one, sized off the word so they scale with it. */
 const MARK_STYLE: Record<TagMark, React.CSSProperties> = {
-  burst: { width: '0.5em', right: '-0.42em', top: '-0.28em', transform: 'rotate(38deg)' },
+  burst: { width: '0.5em', right: '-0.36em', top: '-0.16em', transform: 'rotate(38deg)' },
   dots: { width: '0.42em', left: '-0.56em', top: '0.46em' },
   swirl: { width: '86%', left: '8%', top: '0.98em' },
   drips: { width: '0.6em', left: '12%', top: '0.96em' },

@@ -151,7 +151,7 @@ export default function Contact() {
         </motion.div>
 
         <div className="-mx-6 md:-mx-12 lg:-mx-16 mb-20 lg:mb-28">
-          <Photo name="tugboats" alt="Tugboats and the bridge on the Portsmouth waterfront at dusk" position="center 55%" className="h-[clamp(240px,36vw,520px)]" />
+          <Photo name="harbor" alt="A wide evening sky over rooftops, trees and water" position="center 30%" className="h-[clamp(240px,36vw,520px)]" />
         </div>
 
         {/* Moxie booking — full width */}

@@ -96,9 +96,9 @@ export default function BreweryBranding() {
         lead="From tap handle to shelf to Instagram, we build brewery identities that hold up everywhere they’re seen. Award-winning packaging design from a Portsmouth, NH studio working with breweries across New England."
         actions={<><Link href="/contact" className="brc-btn">Start your brewery brand <ArrowRight size={14} /></Link><Link href="/work" className="brc-btn-2">View brewery work <ArrowUpRight size={14} /></Link></>}
         layout="band"
-        photo="harbor"
-        alt="A wide evening sky over rooftops, trees and water"
-        position="center 78%"
+        photo="tugboats"
+        alt="Tugboats and the bridge on the Portsmouth waterfront at dusk"
+        position="center 70%"
       >
         <div className="absolute right-[9%] bottom-[14%]">
           <TagWord word="On tap" marks={["drips", "burst"]} rotate={-5} style={{ fontSize: "clamp(3.25rem, 9vw, 8.5rem)" }} />
