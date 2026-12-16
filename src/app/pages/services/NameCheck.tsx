@@ -1,8 +1,10 @@
+import Link from 'next/link';
+
 /**
  * Where a trademark attorney fits in a project. An introduction only: legal
  * work is never part of a package, the client hires and pays the attorney
  * directly, no referral fee moves either way, and they can choose anyone or
- * no one. Keep the copy inside those lines, and name no attorney here.
+ * no one. Keep the copy inside those lines. The Collaborators page names who.
  */
 const steps = [
   {
@@ -40,6 +42,9 @@ export function NameCheck() {
         <p className="text-lg leading-[1.5] max-w-[38em] mt-12 lg:mt-16">
           Legal work isn't part of my packages. You'd hire and pay the attorney directly, and I don't take a referral fee.
         </p>
+        <Link href="/about/collaborators" className="brc-hit inline-block text-lg underline underline-offset-4 mt-6">
+          Meet my collaborators
+        </Link>
       </div>
     </section>
   );

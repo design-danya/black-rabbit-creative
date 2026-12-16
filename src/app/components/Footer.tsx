@@ -21,6 +21,7 @@ const footerLinks = [
   // served HTML and were effectively orphaned from crawlers.
   { name: "FAQ", path: "/about/faq" },
   { name: "Press & Awards", path: "/about/press-awards" },
+  { name: "Collaborators", path: "/about/collaborators" },
   { name: "Contact", path: "/contact" },
 ];
 

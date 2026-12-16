@@ -40,6 +40,7 @@ const serviceLinks = [
 const aboutLinks = [
   { name: "FAQ", path: "/about/faq" },
   { name: "Press & Awards", path: "/about/press-awards" },
+  { name: "Collaborators", path: "/about/collaborators" },
 ];
 
 /* The Paper bar on desktop (p41, p42): wordmark, Forma nav, one Ink button.
@@ -49,15 +50,14 @@ const barLinks = [
   { name: "Work", path: "/work" },
   { name: "Services", path: "/services" },
   { name: "About", path: "/about" },
-  { name: "FAQ", path: "/about/faq" },
-  { name: "Press", path: "/about/press-awards" },
   { name: "Onlyness Test", path: "/onlyness-test/", external: true },
   { name: "Blog", path: BLOG_URL, external: true },
 ];
 
-/* Services in the desktop bar. The word still goes to the overview; hovering,
-   or the chevron for keyboard and touch, opens the five service pages. */
-function ServicesMenu({ className, pathname }: { className: string; pathname: string }) {
+/* Services and About in the desktop bar. The word still goes to the overview;
+   hovering, or the chevron for keyboard and touch, opens the pages under it. */
+function BarMenu({ name, path, items, className, pathname }: { name: string; path: string; items: { name: string; path: string }[]; className: string; pathname: string }) {
+  const id = `${name.toLowerCase()}-menu`
   const [open, setOpen] = useState(false)
   const toggle = useRef<HTMLButtonElement>(null)
   useEffect(() => setOpen(false), [pathname])
@@ -74,24 +74,24 @@ function ServicesMenu({ className, pathname }: { className: string; pathname: st
         }
       }}
     >
-      <Link href="/services" aria-current={pathname === '/services' ? 'page' : undefined} className={className}>
-        <span>Services</span>
+      <Link href={path} aria-current={pathname === path ? 'page' : undefined} className={className}>
+        <span>{name}</span>
       </Link>
       <button
         ref={toggle}
         type="button"
-        aria-label="Show all services"
+        aria-label={`Show pages under ${name}`}
         aria-expanded={open}
-        aria-controls="services-menu"
+        aria-controls={id}
         onClick={() => setOpen((v) => !v)}
         className="w-11 h-11 -ml-2 -mr-4 flex items-center justify-center text-black"
       >
         <ChevronDown size={16} className={`transition-transform duration-200 motion-reduce:transition-none ${open ? 'rotate-180' : ''}`} />
       </button>
       {/* pt fills the gap down to the bar's edge so the pointer never falls out. */}
-      <div id="services-menu" className={`absolute left-0 top-full -ml-6 pt-[18px] ${open ? '' : 'hidden'}`}>
+      <div id={id} className={`absolute left-0 top-full -ml-6 pt-[18px] ${open ? '' : 'hidden'}`}>
         <ul className="w-[340px] bg-white text-[#0B0B0B] border border-t-0 border-[#0B0B0B]">
-          {serviceLinks.map((s) => (
+          {items.map((s) => (
             <li key={s.path} className="border-b border-[#0B0B0B] last:border-b-0">
               <Link
                 href={s.path}
@@ -277,10 +277,11 @@ export function Navbar() {
               ? false
               : pathname === link.path ||
                 (link.path === "/services" && pathname.startsWith("/services/")) ||
+                (link.path === "/about" && pathname.startsWith("/about/")) ||
                 (link.path === "/work" && pathname.startsWith("/work/"));
             const cls = `flex items-center min-h-11 min-w-11 justify-center text-base text-black underline-offset-[6px] decoration-2 brc-nav ${current ? "underline" : ""}`;
-            if (link.path === "/services") {
-              return <ServicesMenu key={link.name} className={cls} pathname={pathname} />;
+            if (link.path === "/services" || link.path === "/about") {
+              return <BarMenu key={link.name} name={link.name} path={link.path} items={link.path === "/about" ? aboutLinks : serviceLinks} className={cls} pathname={pathname} />;
             }
             return (
               <li key={link.name}>

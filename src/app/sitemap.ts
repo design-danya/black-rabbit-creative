@@ -32,6 +32,7 @@ const PAGES: Entry[] = [
   { path: '/about',                         lastModified: '2026-12-16', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/about/faq',                     lastModified: '2026-12-16', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/about/press-awards',            lastModified: '2026-12-16', priority: 0.7, changeFrequency: 'monthly' },
+  { path: '/about/collaborators',           lastModified: '2026-12-16', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/contact',                       lastModified: '2026-12-16', priority: 0.8, changeFrequency: 'monthly' },
 
   { path: '/work/fortified-motherhood',     lastModified: '2026-09-16', priority: 0.8, changeFrequency: 'yearly'  },
