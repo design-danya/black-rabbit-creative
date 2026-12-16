@@ -366,3 +366,25 @@ body {
   transform: rotate(-1.1deg) skewX(-7deg);
   z-index: -1;
 }
+
+
+/* === Heading tracking, from the guide's table ============================
+   p26 TYPE SYSTEM gives tracking per role:
+       Display  Vinila ExtraBold  0.9 leading   -1%
+       H1 / H2  Vinila ExtraBold  0.95-1.0      0 to +1%
+       Label    Galix Mono        1.3           +5%
+   and p29 TYPE RULES states it outright: "Labels always track +5%.
+   Headings never open past +1%. The display face has its spacing built in.
+   The label face doesn't."
+
+   The site had 200 headings at tracking-[0.07em] - +7%, seven times the
+   ceiling - which is why the compressed caps read airy instead of tight.
+   Vinila's spacing is drawn in; opening it up fights the face.
+   ======================================================================== */
+.tracking-\[0\.04em\],
+.tracking-\[0\.06em\],
+.tracking-\[0\.07em\] { letter-spacing: 0.01em; }
+
+/* Display is the one role that tracks negative. On screen (p41) Display is
+   64-160 px, which on this site is the hero headline. */
+.brc-display { letter-spacing: -0.01em; }

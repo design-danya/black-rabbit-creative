@@ -257,7 +257,7 @@ export default function Home() {
               initial={{ opacity: 1, x: 0 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0 }}
-              className="relative flex flex-col text-4xl md:text-6xl lg:text-7xl xl:text-[6rem] uppercase tracking-[0.07em] font-black leading-[0.95] mb-8 pt-[0.15em]"
+              className="brc-display relative flex flex-col text-4xl md:text-6xl lg:text-7xl xl:text-[6rem] uppercase tracking-[0.07em] font-black leading-[0.95] mb-8 pt-[0.15em]"
             >
               {/* THE ONE YELLOW THING.
                   Lives inside the h1 on purpose. Every number below is in em,
