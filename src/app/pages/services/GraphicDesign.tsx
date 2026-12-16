@@ -45,6 +45,7 @@ export default function GraphicDesign() {
         title={<>Graphic Design &amp; Illustration</>}
         lead="Strategic visuals that extend your brand."
         actions={<><Link href="/contact" className="brc-btn">Start a project <ArrowRight size={14} /></Link></>}
+        titleSize="clamp(min(4rem, 16vw), 8vw, 7.75rem)"
         nola="/assets/brand/nola-117.webp"
         alt="Nola, the studio's rabbit, drawn by hand with a starfish on her head"
       />

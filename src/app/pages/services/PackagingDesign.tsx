@@ -186,9 +186,9 @@ export default function PackagingDesign() {
                   />
                 </div>
                 {/* Caption */}
-                <div className="flex items-center justify-between bg-[#0B0B0B] px-5 py-3.5">
+                <div className="flex items-center justify-between bg-[#0B0B0B] text-white px-5 py-3.5">
                   <span className="text-base">Granite Roots Brewing</span>
-                  <span className="text-base text-[#8869fd]">GDUSA 2025</span>
+                  <span className="text-base text-white">GDUSA 2025</span>
                 </div>
               </div>
             </div>
@@ -327,13 +327,13 @@ export default function PackagingDesign() {
                   </div>
                   {item.award && (
                     <div className="absolute top-2 left-2 bg-[#0B0B0B]/90  px-2 py-1 border border-[#0B0B0B]/50">
-                      <span className="text-base text-[#8869fd]">GDUSA 2025</span>
+                      <span className="text-base text-white">GDUSA 2025</span>
                     </div>
                   )}
                 </div>
-                <div className="flex items-center justify-between bg-[#0B0B0B] px-3 py-2.5 border-t border-[#F4F1EA]">
-                  <span className="text-base truncate">{item.name}</span>
-                  <span className="text-base text-[#8869fd] shrink-0 ml-1">{item.label}</span>
+                <div className="py-2.5 border-t border-[#F4F1EA] text-white">
+                  <span className="block text-base font-bold">{item.name}</span>
+                  <span className="block text-base">{item.label}</span>
                 </div>
               </motion.div>
             ))}
@@ -357,7 +357,7 @@ export default function PackagingDesign() {
 
             {/* Close button */}
             <button
-              className="absolute top-5 right-5 z-10 w-11 h-11 flex items-center justify-center text-white/60 hover:text-white hover:bg-white/10 transition-all duration-200"
+              className="absolute top-5 right-5 z-10 w-11 h-11 flex items-center justify-center text-white hover:bg-white/10 transition-all duration-200"
               aria-label="Close"
               onClick={closeLightbox}
             >
@@ -366,14 +366,14 @@ export default function PackagingDesign() {
 
             {/* Prev / Next */}
             <button
-              className="absolute left-4 top-1/2 -translate-y-1/2 z-10 p-3 text-white/50 hover:text-white hover:bg-white/10 transition-all duration-200"
+              className="absolute left-4 top-1/2 -translate-y-1/2 z-10 p-3 text-white hover:bg-white/10 transition-all duration-200"
               aria-label="Previous"
               onClick={(e) => { e.stopPropagation(); setLightbox((lightbox - 1 + workItems.length) % workItems.length); }}
             >
               <ArrowLeft size={20} />
             </button>
             <button
-              className="absolute right-4 top-1/2 -translate-y-1/2 z-10 p-3 text-white/50 hover:text-white hover:bg-white/10 transition-all duration-200"
+              className="absolute right-4 top-1/2 -translate-y-1/2 z-10 p-3 text-white hover:bg-white/10 transition-all duration-200"
               aria-label="Next"
               onClick={(e) => { e.stopPropagation(); setLightbox((lightbox + 1) % workItems.length); }}
             >

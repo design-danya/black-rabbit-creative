@@ -49,7 +49,7 @@ export function TouchpointsWheel() {
             {GROUPS.map((g) => (
               <div key={g.title} className="border-t-[3px] border-[#F4F1EA] pt-4 pr-4">
                 <h3 className="text-[2rem] font-black uppercase mb-4">{g.title}</h3>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-x-1 -ml-2">
                   {g.items.map((item) => {
                     const on = active === item
                     return (
@@ -61,10 +61,10 @@ export function TouchpointsWheel() {
                         onBlur={() => setActive(null)}
                         animate={{ scale: on ? 1.04 : 1 }}
                         transition={{ duration: 0.2 }}
-                        className={`px-3 min-h-11 min-w-11 text-base border transition-colors duration-200 ${
+                        className={`px-2 min-h-11 min-w-11 text-xl text-left transition-colors duration-200 ${
                           on
-                            ? 'bg-[#F4F1EA] border-[#F4F1EA] text-[#0B0B0B]'
-                            : 'border-[#F4F1EA]/50 text-white'
+                            ? 'bg-[#F4F1EA] text-[#0B0B0B]'
+                            : 'text-white'
                         }`}
                       >
                         {item}

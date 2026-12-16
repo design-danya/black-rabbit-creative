@@ -17,6 +17,7 @@ export function ServiceHero({
   position = 'center',
   layout = 'split',
   nola,
+  titleSize,
   backHref = '/services',
   children,
 }: {
@@ -28,6 +29,8 @@ export function ServiceHero({
   position?: string
   layout?: 'split' | 'band'
   nola?: string
+  /** For a title with one long word that has to fit half the page. */
+  titleSize?: string
   backHref?: string
   children?: React.ReactNode
 }) {
@@ -56,7 +59,7 @@ export function ServiceHero({
         <div className={split ? 'lg:w-[48%]' : 'mt-14 lg:mt-20'}>
           <h1
             className="brc-display font-black uppercase"
-            style={{ fontSize: split ? 'clamp(3.5rem, 10.5vw, 9.5rem)' : 'clamp(3.5rem, 12vw, 10.5rem)', lineHeight: 0.88 }}
+            style={{ fontSize: titleSize ?? (split ? 'clamp(3.5rem, 10.5vw, 9.5rem)' : 'clamp(3.5rem, 12vw, 10.5rem)'), lineHeight: 0.88 }}
           >
             {title}
           </h1>

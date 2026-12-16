@@ -164,7 +164,7 @@ export default function LogoDesign() {
                   <AnimatePresence mode="wait" initial={false}>
                     <motion.div
                       key={activeSlide}
-                      className="absolute inset-0 flex items-center justify-center px-12 py-12"
+                      className="absolute inset-0 flex items-center justify-center px-20 py-12"
                       initial={{ opacity: 0, x: slideDir * 60 }}
                       animate={{ opacity: 1, x: 0 }}
                       exit={{ opacity: 0, x: slideDir * -60 }}
@@ -183,14 +183,14 @@ export default function LogoDesign() {
                 {/* Prev / Next */}
                 <button
                   onClick={prev}
-                  className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B] bg-white hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
+                  className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B] bg-white text-[#0B0B0B] hover:bg-[#0B0B0B] hover:text-[#F4F1EA] transition-colors duration-300"
                   aria-label="Previous"
                 >
                   <ChevronLeft size={14} />
                 </button>
                 <button
                   onClick={next}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B] bg-white hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
+                  className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B] bg-white text-[#0B0B0B] hover:bg-[#0B0B0B] hover:text-[#F4F1EA] transition-colors duration-300"
                   aria-label="Next"
                 >
                   <ChevronRight size={14} />
@@ -214,14 +214,14 @@ export default function LogoDesign() {
               <AnimatePresence mode="wait">
                 <motion.div
                   key={`caption-${activeSlide}`}
-                  className="flex items-center justify-between bg-[#0B0B0B] px-5 py-3.5"
+                  className="flex items-center justify-between bg-[#0B0B0B] text-white px-5 py-3.5"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.3 }}
                 >
                   <span className="text-base">{logos[activeSlide].name}</span>
-                  <span className="text-base text-[#8869fd]">{logos[activeSlide].year}</span>
+                  <span className="text-base">{logos[activeSlide].year}</span>
                 </motion.div>
               </AnimatePresence>
 
@@ -281,7 +281,7 @@ export default function LogoDesign() {
               </h2>
             </div>
             <div className="lg:col-span-7 flex flex-col justify-end gap-6">
-              <p className="text-lg md:text-xl leading-relaxed text-white/70">
+              <p className="text-lg md:text-xl leading-[1.5]">
                 A focused three-stage process to get you a strong, ownable logo — without a full brand
                 rebuild. Same thinking we bring to comprehensive projects, scoped to fit a logo.
               </p>
