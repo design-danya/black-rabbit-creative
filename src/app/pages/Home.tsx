@@ -369,7 +369,7 @@ export default function Home() {
               >
                 <Link
                   href={item.to}
-                  className="group relative overflow-hidden flex flex-col justify-between border-t-[3px] border-[#0B0B0B] hover:bg-[#0B0B0B] transition-all duration-300 pt-3 pb-6 pr-5 hover:pl-5 focus-visible:pl-5 h-full min-h-[220px]"
+                  className="group relative overflow-hidden flex flex-col border-t-[3px] border-[#0B0B0B] hover:bg-[#0B0B0B] transition-all duration-300 pt-3 pb-6 pr-5 hover:pl-5 focus-visible:pl-5 h-full min-h-[220px]"
                 >
                   <picture className="contents">
                     <source srcSet={RABBIT_WEBP_SM} type="image/webp" />
