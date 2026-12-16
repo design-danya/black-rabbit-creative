@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import BasicBalance from '../../pages/portfolio/BasicBalance'
+import { JsonLd } from '../../components/JsonLd'
+import { caseStudySchema, breadcrumbSchema } from '../../structured-data'
 
 export const metadata: Metadata = {
   title: "Basic Balance — Brand Identity Design",
@@ -10,5 +12,27 @@ export const metadata: Metadata = {
 }
 
 export default function BasicBalancePage() {
-  return <BasicBalance />
+  return (
+    <>
+      <JsonLd
+        schema={[
+          caseStudySchema({
+            name: "Basic Balance — Brand Identity Design",
+            headline: "Basic Balance — Brand Identity Design",
+            description: metadata.description as string,
+            path: '/work/basic-balance-acupuncture',
+            image: '/assets/c2966b48a7c59fc377cbe7b0bbefc3111f13f42b.png',
+            clientName: 'Basic Balance Acupuncture',
+            year: '2025',
+            keywords: ['brand identity design', 'logo design'],
+          }),
+          breadcrumbSchema([
+            { name: 'Work', path: '/work' },
+            { name: 'Basic Balance Acupuncture', path: '/work/basic-balance-acupuncture' },
+          ]),
+        ]}
+      />
+      <BasicBalance />
+    </>
+  )
 }

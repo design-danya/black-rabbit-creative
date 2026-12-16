@@ -156,7 +156,10 @@ export function caseStudySchema(opts: {
   path: string
   image: string
   clientName: string
-  datePublished: string
+  /** Only when the page's publish date is known. */
+  datePublished?: string
+  /** Year the work was made. */
+  year?: string
   keywords: string[]
 }) {
   return {
@@ -168,7 +171,8 @@ export function caseStudySchema(opts: {
     description: opts.description,
     url: `${SITE_URL}${opts.path}`,
     image: `${SITE_URL}${opts.image}`,
-    datePublished: opts.datePublished,
+    ...(opts.datePublished && { datePublished: opts.datePublished }),
+    ...(opts.year && { dateCreated: opts.year }),
     inLanguage: 'en-US',
     creator: { '@id': `${SITE_URL}/#organization` },
     author: { '@id': `${SITE_URL}/#organization` },
