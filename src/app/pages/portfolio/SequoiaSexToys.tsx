@@ -49,7 +49,7 @@ export default function SequoiaSexToys() {
     canonical: "/work/sequoia-sex-toys",
   });
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ── Back nav ── */}
       <div className="px-6 md:px-12 lg:px-20 pt-28 pb-6">
@@ -182,7 +182,7 @@ export default function SequoiaSexToys() {
       </section>
 
       {/* ═══ RESEARCH & STRATEGY ═══ */}
-      <section className="bg-white text-[#060606] px-6 md:px-12 lg:px-20 py-14 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-20 py-14 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -208,15 +208,15 @@ export default function SequoiaSexToys() {
             </p>
             <ul className="space-y-2 text-gray-500 leading-[1.8] text-[15px] mb-8 pl-1">
               <li className="flex items-start gap-3">
-                <span className="block w-1 h-1 rounded-full bg-[#5b3fd6] mt-[10px] shrink-0" />
+                <span className="block w-1 h-1 rounded-full bg-[#0B0B0B] mt-[10px] shrink-0" />
                 Many adult brands rely on clinical minimalism, which can feel cold or impersonal.
               </li>
               <li className="flex items-start gap-3">
-                <span className="block w-1 h-1 rounded-full bg-[#5b3fd6] mt-[10px] shrink-0" />
+                <span className="block w-1 h-1 rounded-full bg-[#0B0B0B] mt-[10px] shrink-0" />
                 Others lean into shock value and explicit visuals, limiting mainstream appeal.
               </li>
               <li className="flex items-start gap-3">
-                <span className="block w-1 h-1 rounded-full bg-[#5b3fd6] mt-[10px] shrink-0" />
+                <span className="block w-1 h-1 rounded-full bg-[#0B0B0B] mt-[10px] shrink-0" />
                 Few brands balance playfulness, sophistication, and warmth.
               </li>
             </ul>
@@ -226,7 +226,7 @@ export default function SequoiaSexToys() {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-[#060606]/5 mt-2">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-[#0B0B0B]/5 mt-2">
             {[
               { title: "Nature", desc: "Grounding the brand in natural materials and botanical symbolism." },
               { title: "Craft", desc: "Highlighting the handmade quality of wooden products." },
@@ -240,8 +240,8 @@ export default function SequoiaSexToys() {
                 transition={{ duration: 0.4 }}
                 className="bg-white px-6 py-8"
               >
-                <p className="text-sm font-bold text-[#060606] mb-2 uppercase tracking-[0.15em]">{item.title}</p>
-                <p className="text-sm text-[#060606]/50 leading-relaxed">{item.desc}</p>
+                <p className="text-sm font-bold text-[#0B0B0B] mb-2 uppercase tracking-[0.15em]">{item.title}</p>
+                <p className="text-sm text-[#0B0B0B]/50 leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -288,10 +288,10 @@ export default function SequoiaSexToys() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <div className="bg-[#060606] aspect-square flex items-center justify-center p-10 md:p-14">
+              <div className="bg-[#0B0B0B] aspect-square flex items-center justify-center p-10 md:p-14">
                 <Image src={logoDarkImg} width={1440} height={1393} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys logo reversed on black — jackalope crest mark | Brand design by Black Rabbit Creative" className="w-full h-full object-contain" />
               </div>
-              <div className="mt-3 pt-3 border-t border-[#060606]/8 pr-4">
+              <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8 pr-4">
                 <p className="text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-1">Reversed — Dark</p>
                 <p className="text-xs text-gray-400 leading-relaxed">White jackalope mark with gold wordmark on black — primary logo for packaging and dark-ground applications.</p>
               </div>
@@ -302,10 +302,10 @@ export default function SequoiaSexToys() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.08 }}
             >
-              <div className="bg-white border border-[#060606]/8 aspect-square flex items-center justify-center p-10 md:p-14">
+              <div className="bg-white border border-[#0B0B0B]/8 aspect-square flex items-center justify-center p-10 md:p-14">
                 <Image src={logoLightImg} width={1440} height={1394} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys logo standard on white — jackalope crest with terracotta wordmark | Brand design by Black Rabbit Creative" className="w-full h-full object-contain" />
               </div>
-              <div className="mt-3 pt-3 border-t border-[#060606]/8 pl-4">
+              <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8 pl-4">
                 <p className="text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-1">Standard — Light</p>
                 <p className="text-xs text-gray-400 leading-relaxed">Black jackalope with terracotta-red wordmark on white — for stationery and light-ground print.</p>
               </div>
@@ -326,7 +326,7 @@ export default function SequoiaSexToys() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: parseInt(item.num) * 0.05, duration: 0.4 }}
-                className="bg-[#060606] px-5 py-6"
+                className="bg-[#0B0B0B] px-5 py-6"
               >
                 <span className="block text-[10px] text-[#8869fd] mb-1.5 font-bold">{item.num}</span>
                 <p className="text-sm font-semibold text-white mb-1">{item.title}</p>
@@ -343,7 +343,7 @@ export default function SequoiaSexToys() {
             transition={{ duration: 0.7 }}
             className="mt-14"
           >
-            <div className="relative w-full overflow-hidden bg-[#060606]" style={{ paddingBottom: "56.25%" }}>
+            <div className="relative w-full overflow-hidden bg-[#0B0B0B]" style={{ paddingBottom: "56.25%" }}>
               <iframe
                 className="absolute inset-0 w-full h-full"
                 src="https://www.youtube.com/embed/1UiCE8LaVgQ?rel=0&modestbranding=1&color=white"
@@ -440,7 +440,7 @@ export default function SequoiaSexToys() {
       </section>
 
       {/* ═══ 4. PACKAGING ═══ */}
-      <section className="bg-white text-[#060606] px-6 md:px-12 lg:px-20 py-14 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-20 py-14 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -479,7 +479,7 @@ export default function SequoiaSexToys() {
             <div className="overflow-hidden bg-[#3d2a5e]">
               <Image src={peachBoxImg} width={2048} height={1424} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys 'For Your Peach' illustrated gift box with custom tissue paper | Packaging design by Black Rabbit Creative" className="w-full object-contain" />
             </div>
-            <div className="mt-3 pt-3 border-t border-[#060606]/8">
+            <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
               <p className="text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-1">Gift Box System</p>
               <p className="text-xs text-gray-400 leading-relaxed">"For Your Peach" gift box with illustrated pin-up character, polka-dot panels, and custom tissue paper.</p>
             </div>
@@ -496,7 +496,7 @@ export default function SequoiaSexToys() {
               <div className="overflow-hidden bg-[#4a2d7a] aspect-[4/3] flex items-center justify-center p-5">
                 <Image src={floralBoxImg} width={2048} height={1152} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys botanical wrap and gift box with gold jackalope seal | Packaging by Black Rabbit Creative" className="w-full h-full object-contain" />
               </div>
-              <div className="mt-3 pt-3 border-t border-[#060606]/8">
+              <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
                 <p className="text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-1">Botanical Wrap & Box</p>
                 <p className="text-xs text-gray-400 leading-relaxed">Art nouveau floral wrap with tonal inner box and gold jackalope seal.</p>
               </div>
@@ -510,7 +510,7 @@ export default function SequoiaSexToys() {
               <div className="overflow-hidden bg-[#4a2d7a] aspect-[4/3] flex items-center justify-center p-5">
                 <Image src={stickerTapeImg} width={2048} height={1503} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys branded sticker tape with repeating jackalope logo | Packaging by Black Rabbit Creative" className="w-full h-full object-contain" />
               </div>
-              <div className="mt-3 pt-3 border-t border-[#060606]/8">
+              <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
                 <p className="text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-1">Branded Sticker Tape</p>
                 <p className="text-xs text-gray-400 leading-relaxed">Custom shipping tape with repeating jackalope logo seals for a premium unboxing.</p>
               </div>
@@ -527,7 +527,7 @@ export default function SequoiaSexToys() {
             <div className="overflow-hidden bg-[#2a1854]">
               <Image src={lubricantBoxImg} width={2048} height={1366} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys lubricant packaging with illustrated mermaid and sea dragon artwork | Product packaging by Black Rabbit Creative" className="w-full object-contain" />
             </div>
-            <div className="mt-3 pt-3 border-t border-[#060606]/8">
+            <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
               <p className="text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-1">Lubricant Packaging</p>
               <p className="text-xs text-gray-400 leading-relaxed">"Wet" and "Tame the Beast" — custom illustrated mermaid and sea dragon artwork on coral with gold accents.</p>
             </div>
@@ -622,7 +622,7 @@ export default function SequoiaSexToys() {
       </section>
 
       {/* ═══ 6. WEBSITE DESIGN ═══ */}
-      <section className="bg-white text-[#060606] px-6 md:px-12 lg:px-20 py-14 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-20 py-14 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -667,7 +667,7 @@ export default function SequoiaSexToys() {
                 <Image src={websiteDesignImg} width={1120} height={578} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys responsive e-commerce website — desktop, laptop, tablet, and mobile views | Web design by Black Rabbit Creative" className="w-full object-contain" />
               </div>
             </div>
-            <div className="mt-3 pt-3 border-t border-[#060606]/8">
+            <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
               <p className="text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-1">Responsive E-Commerce Website</p>
               <p className="text-xs text-gray-400 leading-relaxed">
                 Squarespace e-commerce build with plum-to-gold palette, illustrated hero sections,
@@ -677,7 +677,7 @@ export default function SequoiaSexToys() {
           </motion.div>
 
           {/* Website highlights */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-[#060606]/5 mt-10">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-[#0B0B0B]/5 mt-10">
             {[
               { num: "01", title: "Custom Hero", desc: "'Let's Play' landing with shushing character and 'We won't tell' tagline" },
               { num: "02", title: "E-Commerce", desc: "Full catalog with lubricant, toy, and merchandise categories" },
@@ -693,8 +693,8 @@ export default function SequoiaSexToys() {
                 className="bg-white px-5 py-6"
               >
                 <span className="block text-[10px] text-[#8869fd] mb-1.5 font-bold">{item.num}</span>
-                <p className="text-sm font-semibold text-[#060606] mb-1">{item.title}</p>
-                <p className="text-xs text-[#060606]/45 leading-relaxed">{item.desc}</p>
+                <p className="text-sm font-semibold text-[#0B0B0B] mb-1">{item.title}</p>
+                <p className="text-xs text-[#0B0B0B]/45 leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -707,7 +707,7 @@ export default function SequoiaSexToys() {
             transition={{ duration: 0.7 }}
             className="mt-14"
           >
-            <div className="relative w-full overflow-hidden bg-[#060606]" style={{ paddingBottom: "56.25%" }}>
+            <div className="relative w-full overflow-hidden bg-[#0B0B0B]" style={{ paddingBottom: "56.25%" }}>
               <iframe
                 className="absolute inset-0 w-full h-full"
                 src="https://www.youtube.com/embed/1OQCcpfCmg4?rel=0&modestbranding=1&color=white"
@@ -716,7 +716,7 @@ export default function SequoiaSexToys() {
                 allowFullScreen
               />
             </div>
-            <div className="mt-3 pt-3 border-t border-[#060606]/8">
+            <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
               <p className="text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-1">Website Design Walkthrough</p>
               <p className="text-xs text-gray-400 leading-relaxed">A walkthrough of the responsive Sequoia e-commerce website — hero sections, product pages, brand story, and mobile experience.</p>
             </div>
@@ -758,7 +758,7 @@ export default function SequoiaSexToys() {
             transition={{ duration: 0.7 }}
             className="mb-8"
           >
-            <div className="overflow-hidden bg-[#0a0a0a]">
+            <div className="overflow-hidden bg-[#0B0B0B]">
               <Image src={socialImg} width={1440} height={1028} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys Twitter/X profiles in light and dark mode with illustrated eggplant header | Social media design by Black Rabbit Creative" className="w-full object-contain" />
             </div>
             <div className="mt-3 pt-3 border-t border-white/10">
@@ -803,7 +803,7 @@ export default function SequoiaSexToys() {
       </section>
 
       {/* ═══ 8. DELIVERABLES ═══ */}
-      <section className="bg-white text-[#060606] px-6 md:px-12 lg:px-20 py-14 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-20 py-14 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -824,7 +824,7 @@ export default function SequoiaSexToys() {
             </h2>
           </motion.div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-px bg-[#060606]/5">
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-px bg-[#0B0B0B]/5">
             {deliverables.map((item, i) => (
               <motion.div
                 key={item}
@@ -837,14 +837,14 @@ export default function SequoiaSexToys() {
                 <span className="block text-[10px] text-[#8869fd] mb-1.5 font-bold">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <p className="text-sm text-[#060606]/70 leading-relaxed">{item}</p>
+                <p className="text-sm text-[#0B0B0B]/70 leading-relaxed">{item}</p>
               </motion.div>
             ))}
           </div>
 
           {/* Tags */}
           <motion.div
-            className="mt-8 pt-6 border-t border-[#060606]/8"
+            className="mt-8 pt-6 border-t border-[#0B0B0B]/8"
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -854,7 +854,7 @@ export default function SequoiaSexToys() {
               {["Brand Identity", "Logo Design", "Custom Illustration", "Stationery", "Packaging", "Apparel & Swag", "Website Design", "Social Media", "E-Commerce", "Adult Wellness"].map((tag) => (
                 <span
                   key={tag}
-                  className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-[#060606]/10 text-[#060606]/50 hover:border-[#5b3fd6]/40 hover:text-[#8869fd] transition-colors duration-300"
+                  className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-[#0B0B0B]/10 text-[#0B0B0B]/50 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
                 >
                   {tag}
                 </span>
@@ -865,7 +865,7 @@ export default function SequoiaSexToys() {
       </section>
 
       {/* ═══ 9. CTA ═══ */}
-      <section className="bg-[#060606] text-white px-6 md:px-12 lg:px-20 py-14 md:py-20 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-6 md:px-12 lg:px-20 py-14 md:py-20 border-t border-white/5">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-end">
           <motion.div
             className="lg:col-span-6"
@@ -895,7 +895,7 @@ export default function SequoiaSexToys() {
           >
             <Link
               href="/contact"
-              className="group relative inline-flex items-center justify-center gap-3 bg-[#5b3fd6] text-white px-8 py-3.5 uppercase tracking-[0.25em] text-xs font-bold overflow-hidden transition-all duration-500"
+              className="group relative inline-flex items-center justify-center gap-3 bg-[#0B0B0B] text-white px-8 py-3.5 uppercase tracking-[0.25em] text-xs font-bold overflow-hidden transition-all duration-500"
             >
               <span className="relative z-10 flex items-center gap-3">
                 Start Your Project <ArrowRight size={14} />

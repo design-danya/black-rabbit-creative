@@ -70,7 +70,7 @@ export default function About() {
   });
 
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ─── HERO ─── */}
       <section className="px-6 md:px-16 lg:px-24 pt-40 pb-24 md:pb-32 max-w-7xl mx-auto">
@@ -96,7 +96,7 @@ export default function About() {
       </section>
 
       {/* ─── STUDIO INTRO ─── */}
-      <section className="bg-white text-[#060606] overflow-hidden">
+      <section className="bg-white text-[#0B0B0B] overflow-hidden">
         <div className="max-w-7xl mx-auto">
 
           {/* RIGHT — rabbit + heading + copy */}
@@ -141,7 +141,7 @@ export default function About() {
       </section>
 
       {/* ─── FOUNDER ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <motion.span
             className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-16"
@@ -172,7 +172,7 @@ export default function About() {
                   decoding="async"
                 />
                 {/* subtle gradient at bottom */}
-                <div className="absolute bottom-0 left-0 right-0 h-1/4 bg-gradient-to-t from-[#060606]/60 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 h-1/4 bg-gradient-to-t from-[#0B0B0B]/60 to-transparent" />
               </div>
               <div className="mt-4">
                 <p className="text-white font-black uppercase tracking-[0.07em] text-sm">Danya Pugliese</p>
@@ -228,7 +228,7 @@ export default function About() {
       </section>
 
       {/* ─── WHAT WE BELIEVE ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28">
         <div className="max-w-7xl mx-auto">
           <motion.span
             className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-16"
@@ -248,7 +248,7 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-30px" }}
                 transition={{ delay: i * 0.08, duration: 0.6 }}
-                className="border-t border-[#060606]/10 py-12 md:py-16"
+                className="border-t border-[#0B0B0B]/10 py-12 md:py-16"
               >
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-start">
                   <span className="md:col-span-1 text-xs tracking-[0.2em] text-[#8869fd] font-mono">
@@ -266,13 +266,13 @@ export default function About() {
                 </div>
               </motion.div>
             ))}
-            <div className="border-t border-[#060606]/10" />
+            <div className="border-t border-[#0B0B0B]/10" />
           </div>
         </div>
       </section>
 
       {/* ─── STUDIO SNAPSHOT ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <motion.span
             className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-16"
@@ -292,7 +292,7 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.6 }}
-                className="bg-[#060606] px-8 py-10"
+                className="bg-[#0B0B0B] px-8 py-10"
               >
                 <p
                   className="font-black tracking-tight text-white mb-2"
@@ -311,7 +311,7 @@ export default function About() {
       </section>
 
       {/* ─── BOOK A CALL ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 pt-20 pb-8 md:pt-28 md:pb-10 border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 pt-20 pb-8 md:pt-28 md:pb-10 border-t border-white/5">
         <div className="max-w-4xl mx-auto">
           <motion.span
             className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-10"
@@ -365,7 +365,7 @@ export default function About() {
       </section>
 
       {/* ─── LOOKING AHEAD / CTA ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#060606]/8">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#0B0B0B]/8">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-end">
 
           <motion.div
@@ -400,7 +400,7 @@ export default function About() {
             <div>
               <Link
                 href="/contact"
-                className="group relative inline-flex items-center gap-3 bg-[#060606] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-[#060606]/80 transition-all duration-500 overflow-hidden"
+                className="group relative inline-flex items-center gap-3 bg-[#0B0B0B] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-[#0B0B0B]/80 transition-all duration-500 overflow-hidden"
               >
                 <span className="relative z-10 flex items-center gap-3">
                   Start a Project <ArrowRight size={14} />

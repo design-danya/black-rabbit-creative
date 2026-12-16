@@ -74,7 +74,7 @@ export default function CheshireMuseum() {
     canonical: "/work/cheshire-childrens-museum",
   });
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ── Back nav ── */}
       <div className="px-6 md:px-16 lg:px-24 pt-32 pb-8">
@@ -222,7 +222,7 @@ export default function CheshireMuseum() {
       </section>
 
       {/* ── Shamrock Shuffle Fundraiser ── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -277,7 +277,7 @@ export default function CheshireMuseum() {
                 <ul className="space-y-3">
                   {scope.map((s) => (
                     <li key={s} className="flex items-start gap-3 text-sm text-gray-600">
-                      <span className="mt-[6px] w-1 h-1 rounded-full bg-[#5b3fd6] flex-shrink-0" />
+                      <span className="mt-[6px] w-1 h-1 rounded-full bg-[#0B0B0B] flex-shrink-0" />
                       {s}
                     </li>
                   ))}
@@ -415,7 +415,7 @@ export default function CheshireMuseum() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#060606]/8">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#0B0B0B]/8">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-end">
           <motion.div
             className="lg:col-span-6"
@@ -445,7 +445,7 @@ export default function CheshireMuseum() {
           >
             <Link
               href="/contact"
-              className="group relative inline-flex items-center justify-center gap-3 bg-[#060606] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold overflow-hidden transition-all duration-500"
+              className="group relative inline-flex items-center justify-center gap-3 bg-[#0B0B0B] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold overflow-hidden transition-all duration-500"
             >
               <span className="relative z-10 flex items-center gap-3">
                 Start Your Project <ArrowRight size={14} />
@@ -454,7 +454,7 @@ export default function CheshireMuseum() {
             </Link>
             <Link
               href="/work"
-              className="inline-flex items-center justify-center gap-3 border border-[#060606]/20 text-[#060606] px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:border-[#060606]/60 transition-colors duration-300"
+              className="inline-flex items-center justify-center gap-3 border border-[#0B0B0B]/20 text-[#0B0B0B] px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:border-[#0B0B0B]/60 transition-colors duration-300"
             >
               View More Work
             </Link>

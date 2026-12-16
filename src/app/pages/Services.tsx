@@ -162,7 +162,7 @@ export default function Services() {
                     {service.description}
                   </p>
                   <p className="text-[11px] uppercase tracking-[0.2em] text-gray-400">
-                    <span className="text-[#060606] font-bold">Best for: </span>
+                    <span className="text-[#0B0B0B] font-bold">Best for: </span>
                     {service.bestFor}
                   </p>
                 </div>
@@ -178,14 +178,14 @@ export default function Services() {
                         key={item}
                         className="flex items-center gap-2 text-[12px] text-gray-600"
                       >
-                        <span className="w-1 h-1 rounded-full bg-[#5b3fd6] shrink-0" />
+                        <span className="w-1 h-1 rounded-full bg-[#0B0B0B] shrink-0" />
                         {item}
                       </li>
                     ))}
                   </ul>
                   <Link
                     href={service.to}
-                    className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#060606] hover:text-[#8869fd] transition-colors duration-300 font-bold group/link"
+                    className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#0B0B0B] hover:text-[#8869fd] transition-colors duration-300 font-bold group/link"
                   >
                     Learn more
                     <ArrowUpRight
@@ -213,7 +213,7 @@ export default function Services() {
           </p>
           <Link
             href="/contact"
-            className="inline-block text-2xl md:text-3xl font-black uppercase tracking-[0.07em] hover:text-[#8869fd] transition-colors border-b-2 border-black hover:border-[#5b3fd6] pb-1"
+            className="inline-block text-2xl md:text-3xl font-black uppercase tracking-[0.07em] hover:text-[#8869fd] transition-colors border-b-2 border-black hover:border-[#0B0B0B] pb-1"
           >
             Let's talk about it
           </Link>

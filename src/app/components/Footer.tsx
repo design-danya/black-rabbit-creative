@@ -43,7 +43,7 @@ function NewsletterSignup() {
         placeholder="you@company.com"
         className="flex-1 bg-white/5 border border-white/15 px-5 py-3 text-sm text-white placeholder-gray-500 outline-none focus:border-[#7c5fe6] transition-colors"
       />
-      <button className="group inline-flex items-center justify-center gap-2 bg-[#5b3fd6] hover:bg-[#4a32b8] px-7 py-3 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300 whitespace-nowrap">
+      <button className="group inline-flex items-center justify-center gap-2 bg-[#0B0B0B] hover:bg-[#4A4844] px-7 py-3 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300 whitespace-nowrap">
         Subscribe
         <ArrowUpRight size={13} className="group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
       </button>

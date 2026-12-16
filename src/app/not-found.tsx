@@ -32,7 +32,7 @@ export default function NotFound() {
         <div className="flex flex-wrap gap-4">
           <Link
             href="/work"
-            className="group inline-flex items-center gap-3 bg-[#5b3fd6] hover:bg-[#4a32b8] px-8 py-4 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
+            className="group inline-flex items-center gap-3 bg-[#0B0B0B] hover:bg-[#4A4844] px-8 py-4 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
           >
             View Work
             <ArrowRight

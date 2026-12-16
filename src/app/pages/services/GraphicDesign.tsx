@@ -44,11 +44,11 @@ export default function GraphicDesign() {
     canonical: "/services/graphic-design",
   });
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ─── HERO ─── */}
       <section className="relative min-h-[90vh] overflow-hidden px-6 md:px-16 lg:px-24">
-        <div className="absolute inset-0 z-0 bg-[#060606]" />
+        <div className="absolute inset-0 z-0 bg-[#0B0B0B]" />
 
         {/* Rabbit mascot — right side, desktop */}
         <motion.div
@@ -151,7 +151,7 @@ export default function GraphicDesign() {
       </section>
 
       {/* ─── INTRO ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-center">
 
           {/* Left: copy */}
@@ -200,7 +200,7 @@ export default function GraphicDesign() {
       </section>
 
       {/* ─── DESIGNED TO SUPPORT ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#060606]/8">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#0B0B0B]/8">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
 
           {/* Left: Capabilities */}
@@ -214,11 +214,11 @@ export default function GraphicDesign() {
             <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-8">
               Capabilities
             </span>
-            <div className="space-y-0 border-t border-[#060606]/8">
+            <div className="space-y-0 border-t border-[#0B0B0B]/8">
               {capabilities.map((item, i) => (
                 <motion.div
                   key={i}
-                  className="flex items-center gap-5 py-5 border-b border-[#060606]/8"
+                  className="flex items-center gap-5 py-5 border-b border-[#0B0B0B]/8"
                   initial={{ opacity: 0, x: -12 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
@@ -228,7 +228,7 @@ export default function GraphicDesign() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <Check size={11} className="text-[#8869fd] shrink-0" />
-                  <span className="text-sm text-[#060606]/80 leading-snug">{item}</span>
+                  <span className="text-sm text-[#0B0B0B]/80 leading-snug">{item}</span>
                 </motion.div>
               ))}
             </div>
@@ -263,7 +263,7 @@ export default function GraphicDesign() {
       </section>
 
       {/* ─── SELECTED WORK ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
 
           <motion.div
@@ -297,7 +297,7 @@ export default function GraphicDesign() {
       {/* ... remove this code ... */}
 
       {/* ─── CUSTOM ILLUSTRATION ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#060606]/8">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#0B0B0B]/8">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
 
           {/* Image */}
@@ -350,7 +350,7 @@ export default function GraphicDesign() {
               {["Clean Vector Forms", "Strong Silhouettes", "Refined Detail", "Brand-Integrated"].map((trait, i) => (
                 <motion.span
                   key={i}
-                  className="inline-block px-4 py-2 text-[11px] uppercase tracking-[0.12em] border border-[#060606]/12 text-[#060606]/60 hover:border-[#5b3fd6]/40 hover:text-[#8869fd] transition-colors duration-300"
+                  className="inline-block px-4 py-2 text-[11px] uppercase tracking-[0.12em] border border-[#0B0B0B]/12 text-[#0B0B0B]/60 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
                   initial={{ opacity: 0, scale: 0.95 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
@@ -365,7 +365,7 @@ export default function GraphicDesign() {
       </section>
 
       {/* ─── ILLUSTRATION ARCHIVE ─── */}
-      <section className="bg-[#060606] text-white px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -395,7 +395,7 @@ export default function GraphicDesign() {
       </section>
 
       {/* ─── BEST FIT + APPROACH ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#060606]/8">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#0B0B0B]/8">
         <div className="max-w-7xl mx-auto flex flex-col gap-16 md:gap-20">
 
           {/* Best Fit — full width, tags wrap horizontally */}
@@ -421,21 +421,21 @@ export default function GraphicDesign() {
               {bestFit.map((item, i) => (
                 <motion.div
                   key={i}
-                  className="inline-flex items-center gap-2.5 px-5 py-3 border border-[#060606]/10 hover:border-[#5b3fd6]/40 transition-colors duration-300"
+                  className="inline-flex items-center gap-2.5 px-5 py-3 border border-[#0B0B0B]/10 hover:border-[#0B0B0B]/40 transition-colors duration-300"
                   initial={{ opacity: 0, scale: 0.95 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.06, duration: 0.4 }}
                 >
                   <Check size={11} className="text-[#8869fd] shrink-0" />
-                  <span className="text-sm text-[#060606]/75 leading-snug">{item}</span>
+                  <span className="text-sm text-[#0B0B0B]/75 leading-snug">{item}</span>
                 </motion.div>
               ))}
             </div>
           </motion.div>
 
           {/* Divider */}
-          <div className="border-t border-[#060606]/8" />
+          <div className="border-t border-[#0B0B0B]/8" />
 
           {/* Our Approach — full width, 2-col step grid on desktop */}
           <motion.div
@@ -457,7 +457,7 @@ export default function GraphicDesign() {
               </h3>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[#060606]/6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[#0B0B0B]/6">
               {[
                 {
                   num: "01",
@@ -490,7 +490,7 @@ export default function GraphicDesign() {
                 >
                   <span className="text-[10px] font-mono text-[#8869fd] shrink-0 pt-0.5 w-6">{step.num}</span>
                   <div>
-                    <p className="text-sm font-black uppercase tracking-[0.07em] mb-2 text-[#060606]">{step.title}</p>
+                    <p className="text-sm font-black uppercase tracking-[0.07em] mb-2 text-[#0B0B0B]">{step.title}</p>
                     <p className="text-sm text-gray-500 leading-[1.8]">{step.desc}</p>
                   </div>
                 </motion.div>
@@ -506,7 +506,7 @@ export default function GraphicDesign() {
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 py-24 md:py-32 border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-24 md:py-32 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -546,7 +546,7 @@ export default function GraphicDesign() {
       </section>
 
       {/* ─── OTHER SERVICES ─── */}
-      <section className="bg-[#060606] text-white px-6 md:px-16 lg:px-24 pb-10 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 pb-10 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <div className="py-10">
             <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">Other Services</span>

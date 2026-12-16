@@ -67,10 +67,10 @@ export default function LogoDesign() {
   }, [next, paused]);
 
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ─── HERO ─── */}
-      <section className="relative min-h-[80vh] overflow-hidden bg-[#060606]">
+      <section className="relative min-h-[80vh] overflow-hidden bg-[#0B0B0B]">
 
         {/* Text: aligned to same grid as content below */}
         <div className="relative z-20 max-w-7xl mx-auto px-6 md:px-14 lg:px-20 min-h-[80vh] flex flex-col justify-between pt-28 pb-10">
@@ -142,7 +142,7 @@ export default function LogoDesign() {
           animate={{ opacity: [0, 1, 1, 0] }}
           transition={{ duration: 12, times: [0, 0.12, 0.88, 1], repeat: Infinity, ease: "easeInOut", delay: 0.3 }}
         >
-          <div className="absolute inset-y-0 left-0 w-40 bg-gradient-to-r from-[#060606] to-transparent z-10" />
+          <div className="absolute inset-y-0 left-0 w-40 bg-gradient-to-r from-[#0B0B0B] to-transparent z-10" />
           <picture>
             <source srcSet={SEATED_RABBIT_WEBP} type="image/webp" />
             <img
@@ -151,7 +151,7 @@ export default function LogoDesign() {
               className={`h-full w-full object-contain mix-blend-lighten`}
             />
           </picture>
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_50%,#060606_92%)] z-10" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_50%,#0B0B0B_92%)] z-10" />
         </motion.div>
 
         {/* Rabbit — mobile only, bottom-right corner */}
@@ -173,7 +173,7 @@ export default function LogoDesign() {
       </section>
 
       {/* ─── WHAT IT IS + SELECTED WORK ─── */}
-      <section className="bg-white text-[#060606]">
+      <section className="bg-white text-[#0B0B0B]">
         <div className="px-6 md:px-14 lg:px-20 py-20 md:py-28 max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-start">
 
@@ -221,7 +221,7 @@ export default function LogoDesign() {
               >
                 <Link
                   href="/work/monadnock-berries"
-                  className="group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#8869fd] hover:text-[#060606] transition-colors duration-300"
+                  className="group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#8869fd] hover:text-[#0B0B0B] transition-colors duration-300"
                 >
                   See a Logo Case Study — Monadnock Berries
                   <ArrowRight size={12} className="group-hover:translate-x-1 transition-transform duration-300" />
@@ -238,7 +238,7 @@ export default function LogoDesign() {
             >
               <div className="flex items-center justify-between mb-4">
                 <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">Selected Work</span>
-                <span className="text-[10px] uppercase tracking-[0.25em] text-[#060606]/25 font-mono">
+                <span className="text-[10px] uppercase tracking-[0.25em] text-[#0B0B0B]/25 font-mono">
                   {String(activeSlide + 1).padStart(2, "0")} / {String(logos.length).padStart(2, "0")}
                 </span>
               </div>
@@ -273,25 +273,25 @@ export default function LogoDesign() {
                 {/* Prev / Next */}
                 <button
                   onClick={prev}
-                  className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center border border-[#060606]/10 bg-white/80 backdrop-blur-sm hover:border-[#5b3fd6]/50 hover:text-[#8869fd] text-[#060606]/40 transition-all duration-300"
+                  className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center border border-[#0B0B0B]/10 bg-white/80 backdrop-blur-sm hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
                   aria-label="Previous"
                 >
                   <ChevronLeft size={14} />
                 </button>
                 <button
                   onClick={next}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center border border-[#060606]/10 bg-white/80 backdrop-blur-sm hover:border-[#5b3fd6]/50 hover:text-[#8869fd] text-[#060606]/40 transition-all duration-300"
+                  className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center border border-[#0B0B0B]/10 bg-white/80 backdrop-blur-sm hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
                   aria-label="Next"
                 >
                   <ChevronRight size={14} />
                 </button>
 
                 {/* Progress bar */}
-                <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#060606]/6">
+                <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#0B0B0B]/6">
                   {!paused && (
                     <motion.div
                       key={`bar-${activeSlide}`}
-                      className="h-full bg-[#5b3fd6]"
+                      className="h-full bg-[#0B0B0B]"
                       initial={{ width: "0%" }}
                       animate={{ width: "100%" }}
                       transition={{ duration: 3.5, ease: "linear" }}
@@ -304,7 +304,7 @@ export default function LogoDesign() {
               <AnimatePresence mode="wait">
                 <motion.div
                   key={`caption-${activeSlide}`}
-                  className="flex items-center justify-between bg-[#060606] px-5 py-3.5"
+                  className="flex items-center justify-between bg-[#0B0B0B] px-5 py-3.5"
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
@@ -330,8 +330,8 @@ export default function LogoDesign() {
                     <span
                       className={`block rounded-full transition-all duration-300 ${
                         i === activeSlide
-                          ? "w-5 h-1.5 bg-[#5b3fd6]"
-                          : "w-1.5 h-1.5 bg-[#060606]/15 hover:bg-[#060606]/30"
+                          ? "w-5 h-1.5 bg-[#0B0B0B]"
+                          : "w-1.5 h-1.5 bg-[#0B0B0B]/15 hover:bg-[#0B0B0B]/30"
                       }`}
                     />
                   </button>
@@ -344,7 +344,7 @@ export default function LogoDesign() {
       </section>
 
       {/* ─── LOGO PACKAGE ─── */}
-      <section className="bg-[#060606] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
 
           {/* Section header */}
@@ -412,7 +412,7 @@ export default function LogoDesign() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.6, delay: i * 0.1 }}
-                className="bg-[#060606] p-8 md:p-10 flex flex-col gap-4"
+                className="bg-[#0B0B0B] p-8 md:p-10 flex flex-col gap-4"
               >
                 <div className="flex items-baseline justify-between">
                   <span className="text-[10px] tracking-[0.3em] text-[#8869fd] font-mono">
@@ -453,7 +453,7 @@ export default function LogoDesign() {
                   "Ready-to-use brand assets",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3 text-sm md:text-base text-white/75 leading-relaxed">
-                    <span className="mt-2 h-1.5 w-1.5 rounded-full shrink-0 bg-[#5b3fd6]" />
+                    <span className="mt-2 h-1.5 w-1.5 rounded-full shrink-0 bg-[#0B0B0B]" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -495,7 +495,7 @@ export default function LogoDesign() {
       <LogoTypes />
 
       {/* ─── OTHER SERVICES ─── */}
-      <section className="bg-[#060606] text-white px-6 md:px-14 lg:px-20 pb-10 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 pb-10 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <div className="py-10">
             <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">Other Services</span>

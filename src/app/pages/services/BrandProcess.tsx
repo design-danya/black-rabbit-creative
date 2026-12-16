@@ -45,7 +45,7 @@ export function BrandProcess() {
   const current = STEPS[active]
 
   return (
-    <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-[#060606]/10">
+    <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-[#0B0B0B]/10">
       <div className="max-w-6xl mx-auto">
         <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
           How we work
@@ -55,7 +55,7 @@ export function BrandProcess() {
         </h2>
 
         {/* Step rail */}
-        <div className="grid grid-cols-5 gap-px bg-[#060606]/10 mb-10">
+        <div className="grid grid-cols-5 gap-px bg-[#0B0B0B]/10 mb-10">
           {STEPS.map((s, i) => {
             const on = i === active
             return (
@@ -64,7 +64,7 @@ export function BrandProcess() {
                 onClick={() => setActive(i)}
                 aria-current={on}
                 className={`relative flex flex-col items-start gap-2 px-3 py-4 md:px-5 md:py-6 text-left transition-colors duration-300 ${
-                  on ? 'bg-[#060606] text-white' : 'bg-white text-[#060606]/50 hover:text-[#060606]'
+                  on ? 'bg-[#0B0B0B] text-white' : 'bg-white text-[#0B0B0B]/50 hover:text-[#0B0B0B]'
                 }`}
               >
                 <span
@@ -93,7 +93,7 @@ export function BrandProcess() {
             className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 items-start"
           >
             <div className="md:col-span-3">
-              <span className="text-6xl md:text-7xl font-black text-[#060606]/10 leading-none">
+              <span className="text-6xl md:text-7xl font-black text-[#0B0B0B]/10 leading-none">
                 {current.n}
               </span>
             </div>
@@ -101,7 +101,7 @@ export function BrandProcess() {
               <h3 className="text-2xl md:text-3xl font-black uppercase tracking-[0.05em] mb-4">
                 {current.title}
               </h3>
-              <p className="text-[#060606]/70 text-base md:text-lg leading-relaxed max-w-2xl">
+              <p className="text-[#0B0B0B]/70 text-base md:text-lg leading-relaxed max-w-2xl">
                 {current.blurb}
               </p>
             </div>

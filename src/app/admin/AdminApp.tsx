@@ -62,7 +62,7 @@ export function AdminApp() {
 
 function Shell({ children }: { children: ReactNode }) {
   return (
-    <div className="min-h-screen bg-[#060606] text-white px-6 py-16 md:py-24">
+    <div className="min-h-screen bg-[#0B0B0B] text-white px-6 py-16 md:py-24">
       <div className="max-w-4xl mx-auto">
         <div className="flex items-center gap-3 mb-10">
           <span className="text-lg font-black uppercase tracking-[0.1em]">Black Rabbit</span>
@@ -389,7 +389,7 @@ function Editor({ item, onDone, onCancel }: { email: string; item: Item | null; 
         </div>
 
         {/* ── AI layout ── */}
-        <div className="border border-[#7c5fe6]/30 bg-[#7c5fe6]/[0.06] p-5">
+        <div className="border border-[#7c5fe6]/30 bg-[#0B0B0B]/[0.06] p-5">
           <label className="label !text-[#a894f0]">Design the page with AI</label>
           {item ? (
             <>

@@ -1,1 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,700&display=swap');
+/* Black Rabbit Creative type, Brand Guidelines v1.0 (Dec 2026).
+   Vinila Compressed ExtraBold (display), Forma DJR Text (body/UI), Galix Mono (labels)
+   from the studio's Adobe Fonts web project, kit thg2qim ("Black Rabbit Studio Hub").
+
+   NOTE ON DOMAINS: the kit is currently allowed on black-rabbit-studio-hub.vercel.app,
+   *.vercel.app and localhost. It therefore renders on Vercel previews but NOT on
+   blackrabbit-creative.com until that domain is added to the web project in Adobe Fonts.
+   Until then production falls back to Oswald/Arial, which is the fallback the Style Lock
+   names: it keeps the job, not the look.
+
+   Subway Berlin SC (the yellow tag face) is deliberately absent. It has no fallback:
+   the guidelines say use the PNG/SVG or leave it out. Poppins is retired. */
+@import url("https://use.typekit.net/thg2qim.css");
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap");

@@ -129,7 +129,7 @@ export function IllustrationGallery() {
               className={[
                 'border px-4 py-2 text-[10px] uppercase tracking-[0.2em] transition-colors duration-200',
                 on
-                  ? 'border-[#5b3fd6] bg-[#5b3fd6] text-white'
+                  ? 'border-[#0B0B0B] bg-[#0B0B0B] text-white'
                   : 'border-white/15 text-white/55 hover:border-white/40 hover:text-white',
               ].join(' ')}
             >
@@ -150,7 +150,7 @@ export function IllustrationGallery() {
             type="button"
             onClick={() => setOpenIndex(i)}
             aria-label={'View ' + item.title}
-            className="group relative block w-full overflow-hidden border border-white/10 bg-[#0c0c0c] transition-colors duration-300 hover:border-[#5b3fd6]/70 focus:outline-none focus-visible:border-[#5b3fd6]"
+            className="group relative block w-full overflow-hidden border border-white/10 bg-[#0B0B0B] transition-colors duration-300 hover:border-[#0B0B0B]/70 focus:outline-none focus-visible:border-[#0B0B0B]"
           >
             <Image
               src={srcFor(item)}

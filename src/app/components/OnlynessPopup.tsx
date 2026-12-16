@@ -62,7 +62,7 @@ export function OnlynessPopup() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 24 }}
           transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          className="fixed bottom-4 right-4 z-[120] w-[calc(100%-2rem)] max-w-[360px] bg-[#060606] text-white border border-white/12 shadow-[0_20px_60px_rgba(0,0,0,0.6)]"
+          className="fixed bottom-4 right-4 z-[120] w-[calc(100%-2rem)] max-w-[360px] bg-[#0B0B0B] text-white border border-white/12 shadow-[0_20px_60px_rgba(0,0,0,0.6)]"
         >
           <button
             onClick={dismiss}
@@ -89,7 +89,7 @@ export function OnlynessPopup() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={remember}
-              className="group inline-flex items-center gap-2 bg-[#5b3fd6] hover:bg-[#4a32b8] px-6 py-3 text-xs uppercase tracking-[0.2em] font-bold text-white transition-colors duration-300"
+              className="group inline-flex items-center gap-2 bg-[#0B0B0B] hover:bg-[#4A4844] px-6 py-3 text-xs uppercase tracking-[0.2em] font-bold text-white transition-colors duration-300"
             >
               Take the test
               <ArrowUpRight size={14} className="group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />

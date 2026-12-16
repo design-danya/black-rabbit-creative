@@ -71,7 +71,7 @@ export default function PressAwards() {
   });
 
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
       {/* ─── HERO ─── */}
       <section className="px-6 md:px-16 lg:px-24 pt-40 pb-16 md:pb-24 max-w-7xl mx-auto">
         <Link
@@ -119,7 +119,7 @@ export default function PressAwards() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="relative border border-[#5b3fd6]/30 bg-[#5b3fd6]/5 p-8 md:p-12"
+            className="relative border border-[#0B0B0B]/30 bg-[#0B0B0B]/5 p-8 md:p-12"
           >
             <div className="flex flex-col md:flex-row items-center gap-6 md:gap-10">
               <div className="shrink-0 w-32 sm:w-40 md:w-44 lg:w-52 flex flex-col gap-4">
@@ -144,7 +144,7 @@ export default function PressAwards() {
               </div>
               <div className="flex-1">
                 <div className="flex items-start gap-5 mb-4">
-                  <div className="shrink-0 w-12 h-12 flex items-center justify-center bg-[#5b3fd6]/20 text-[#8869fd]">
+                  <div className="shrink-0 w-12 h-12 flex items-center justify-center bg-[#0B0B0B]/20 text-[#8869fd]">
                     <Award size={24} />
                   </div>
                   <div>
@@ -172,7 +172,7 @@ export default function PressAwards() {
       </section>
 
       {/* ─── MAJOR AWARDS ─── */}
-      <section className="px-6 md:px-16 lg:px-24 py-16 md:py-24 bg-[#0a0a0a] border-t border-white/5">
+      <section className="px-6 md:px-16 lg:px-24 py-16 md:py-24 bg-[#0B0B0B] border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <motion.span
             initial={{ opacity: 0 }}
@@ -192,7 +192,7 @@ export default function PressAwards() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.6 }}
-                className="bg-[#0a0a0a] p-8 md:p-10 flex flex-col"
+                className="bg-[#0B0B0B] p-8 md:p-10 flex flex-col"
               >
                 <span className="text-[#8869fd] text-sm font-mono mb-4">{a.year}</span>
                 <h3 className="font-black uppercase tracking-[0.07em] text-base leading-tight mb-3">
@@ -248,7 +248,7 @@ export default function PressAwards() {
       </section>
 
       {/* ─── PRESS COVERAGE ─── */}
-      <section className="px-6 md:px-16 lg:px-24 py-16 md:py-24 bg-[#0a0a0a] border-t border-white/5">
+      <section className="px-6 md:px-16 lg:px-24 py-16 md:py-24 bg-[#0B0B0B] border-t border-white/5">
         <div className="max-w-5xl mx-auto">
           <motion.div
             initial={{ opacity: 0 }}
@@ -295,7 +295,7 @@ export default function PressAwards() {
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2
             initial={{ opacity: 0, y: 24 }}
@@ -325,7 +325,7 @@ export default function PressAwards() {
           >
             <Link
               href="/contact"
-              className="group relative inline-flex items-center gap-3 bg-[#5b3fd6] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-[#4a32b0] transition-all duration-500 overflow-hidden"
+              className="group relative inline-flex items-center gap-3 bg-[#0B0B0B] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-[#4a32b0] transition-all duration-500 overflow-hidden"
             >
               <span className="relative z-10 flex items-center gap-3">
                 Start a Project <ArrowRight size={14} />

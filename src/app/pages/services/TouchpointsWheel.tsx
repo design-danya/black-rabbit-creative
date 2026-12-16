@@ -31,7 +31,7 @@ export function TouchpointsWheel() {
   const [active, setActive] = useState<string | null>(null)
 
   return (
-    <section className="bg-[#060606] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
+    <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
       <div className="max-w-6xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-4 lg:sticky lg:top-28">
@@ -50,7 +50,7 @@ export function TouchpointsWheel() {
 
           <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-px bg-white/5">
             {GROUPS.map((g) => (
-              <div key={g.title} className="bg-[#060606] p-6 md:p-8">
+              <div key={g.title} className="bg-[#0B0B0B] p-6 md:p-8">
                 <span className="block text-[10px] uppercase tracking-[0.3em] text-white/40 mb-5">
                   {g.title}
                 </span>
@@ -68,7 +68,7 @@ export function TouchpointsWheel() {
                         transition={{ duration: 0.2 }}
                         className={`px-3 py-1.5 text-[11px] md:text-xs uppercase tracking-[0.06em] border transition-colors duration-200 ${
                           on
-                            ? 'bg-[#5b3fd6] border-[#5b3fd6] text-white'
+                            ? 'bg-[#0B0B0B] border-[#0B0B0B] text-white'
                             : 'bg-white/[0.03] border-white/10 text-white/70 hover:text-white'
                         }`}
                       >

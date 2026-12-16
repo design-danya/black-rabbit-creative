@@ -49,7 +49,7 @@ export default function Kapiloff() {
     <div className="bg-white text-[#111] min-h-screen">
 
       {/* ── Black top block ── */}
-      <div className="bg-[#060606]">
+      <div className="bg-[#0B0B0B]">
         <div className="px-6 md:px-16 lg:px-24 pt-32 pb-8">
           <Link
             href="/work"
@@ -114,7 +114,7 @@ export default function Kapiloff() {
       </div>
 
       {/* ── Before / After ── */}
-      <section className="px-6 md:px-16 lg:px-24 pt-16 md:pt-20 pb-12 md:pb-16 bg-[#060606]">
+      <section className="px-6 md:px-16 lg:px-24 pt-16 md:pt-20 pb-12 md:pb-16 bg-[#0B0B0B]">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -408,7 +408,7 @@ export default function Kapiloff() {
       </section>
 
       {/* ── Brand in Action ── */}
-      <section className="bg-[#060606] py-20 md:py-28">
+      <section className="bg-[#0B0B0B] py-20 md:py-28">
         <div className="px-6 md:px-16 lg:px-24 max-w-7xl mx-auto mb-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -438,7 +438,7 @@ export default function Kapiloff() {
             className="flex flex-col items-center"
           >
             <div
-              className="relative overflow-hidden bg-[#060606] flex items-center justify-center w-full"
+              className="relative overflow-hidden bg-[#0B0B0B] flex items-center justify-center w-full"
               style={{ height: "clamp(280px, 36vw, 480px)" }}
             >
               <Image src={signPhoto} width={840} height={1120} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Kapiloff Insurance Solutions outdoor LED pylon sign — designed by Black Rabbit Creative" className="w-full h-full object-contain" />
@@ -457,7 +457,7 @@ export default function Kapiloff() {
             className="flex flex-col items-center"
           >
             <div
-              className="relative overflow-hidden bg-[#060606] flex items-center justify-center w-full"
+              className="relative overflow-hidden bg-[#0B0B0B] flex items-center justify-center w-full"
               style={{ height: "clamp(280px, 36vw, 480px)" }}
             >
               <Image src={mapsGalaAd} width={1725} height={2664} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Kapiloff Insurance MAPS Gala sponsorship ad — designed by Black Rabbit Creative" className="w-full h-full object-contain" />

@@ -83,7 +83,7 @@ export default function CaseStudies() {
     canonical: "/work/case-studies",
   });
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ── Back nav ── */}
       <div className="px-4 sm:px-6 md:px-12 lg:px-20 pt-28 pb-6">
@@ -275,7 +275,7 @@ export default function CaseStudies() {
       </section>
 
       {/* ═══ DESIGN CONTEXT — White section ═══ */}
-      <section className="bg-white text-[#060606] px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -301,7 +301,7 @@ export default function CaseStudies() {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-[#060606]/5">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-[#0B0B0B]/5">
             {lobsterPrinciples.map((item, i) => (
               <motion.div
                 key={item.title}
@@ -314,8 +314,8 @@ export default function CaseStudies() {
                 <span className="block text-[10px] font-bold mb-1.5" style={{ color: teal }}>
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <p className="text-sm font-semibold text-[#060606] mb-1">{item.title}</p>
-                <p className="text-xs text-[#060606]/45 leading-relaxed">{item.desc}</p>
+                <p className="text-sm font-semibold text-[#0B0B0B] mb-1">{item.title}</p>
+                <p className="text-xs text-[#0B0B0B]/45 leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -415,7 +415,7 @@ export default function CaseStudies() {
       </section>
 
       {/* ═══ ENVIRONMENTAL & MERCH — White section ═══ */}
-      <section className="bg-white text-[#060606] px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -459,7 +459,7 @@ export default function CaseStudies() {
                   className="w-full object-cover aspect-[4/3]"
                 />
               </div>
-              <div className="mt-3 pt-3 border-t border-[#060606]/8">
+              <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
                 <p className="text-[10px] uppercase tracking-[0.3em] mb-1" style={{ color: red }}>
                   Storefront Signage
                 </p>
@@ -486,7 +486,7 @@ export default function CaseStudies() {
                   className="w-full object-cover aspect-[4/3]"
                 />
               </div>
-              <div className="mt-3 pt-3 border-t border-[#060606]/8">
+              <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
                 <p className="text-[10px] uppercase tracking-[0.3em] mb-1" style={{ color: red }}>
                   Branded Merchandise
                 </p>
@@ -544,7 +544,7 @@ export default function CaseStudies() {
               {["Practice Brief", "Brand Identity", "Logo Design", "Packaging Design", "Menu Design", "Illustration", "Merchandise", "Environmental Graphics", "Restaurant Branding"].map((tag) => (
                 <span
                   key={tag}
-                  className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#5b3fd6]/40 hover:text-[#8869fd] transition-colors duration-300"
+                  className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
                 >
                   {tag}
                 </span>
@@ -558,7 +558,7 @@ export default function CaseStudies() {
           DIVIDER — Between case studies
       ══════════════════════════════════════════════ */}
       <div className="px-4 sm:px-6 md:px-12 lg:px-20 py-6">
-        <div className="border-t border-[#5b3fd6]/30" />
+        <div className="border-t border-[#0B0B0B]/30" />
       </div>
 
       {/* ══════════════════════════════════════════════
@@ -714,7 +714,7 @@ export default function CaseStudies() {
       </section>
 
       {/* ═══ DESIGN CONTEXT — White section ═══ */}
-      <section className="bg-white text-[#060606] px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -741,7 +741,7 @@ export default function CaseStudies() {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-[#060606]/5">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-[#0B0B0B]/5">
             {calentonPrinciples.map((item, i) => (
               <motion.div
                 key={item.title}
@@ -754,8 +754,8 @@ export default function CaseStudies() {
                 <span className="block text-[10px] font-bold mb-1.5" style={{ color: salsa }}>
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <p className="text-sm font-semibold text-[#060606] mb-1">{item.title}</p>
-                <p className="text-xs text-[#060606]/45 leading-relaxed">{item.desc}</p>
+                <p className="text-sm font-semibold text-[#0B0B0B] mb-1">{item.title}</p>
+                <p className="text-xs text-[#0B0B0B]/45 leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -841,7 +841,7 @@ export default function CaseStudies() {
       </section>
 
       {/* ═══ MERCH — White section ═══ */}
-      <section className="bg-white text-[#060606] px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -883,7 +883,7 @@ export default function CaseStudies() {
                 className="w-full object-contain"
               />
             </div>
-            <div className="mt-3 pt-3 border-t border-[#060606]/8">
+            <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
               <p className="text-[10px] uppercase tracking-[0.3em] mb-1" style={{ color: salsa }}>
                 Hoodie &amp; Tote Bag
               </p>
@@ -940,7 +940,7 @@ export default function CaseStudies() {
               {["Practice Brief", "Brand Identity", "Logo Design", "Packaging Design", "Character Design", "Illustration", "Merchandise", "Pattern Design", "Hot Sauce", "CPG Branding"].map((tag) => (
                 <span
                   key={tag}
-                  className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#5b3fd6]/40 hover:text-[#8869fd] transition-colors duration-300"
+                  className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
                 >
                   {tag}
                 </span>
@@ -985,7 +985,7 @@ export default function CaseStudies() {
       </section>
 
       {/* ═══ CTA ═══ */}
-      <section className="bg-[#060606] text-white px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20 border-t border-white/5">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-20 items-end">
           <motion.div
             className="lg:col-span-6"
@@ -1015,7 +1015,7 @@ export default function CaseStudies() {
           >
             <Link
               href="/contact"
-              className="group relative inline-flex items-center justify-center gap-3 bg-[#5b3fd6] text-white px-6 sm:px-8 py-3.5 uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[11px] sm:text-xs font-bold overflow-hidden transition-all duration-500"
+              className="group relative inline-flex items-center justify-center gap-3 bg-[#0B0B0B] text-white px-6 sm:px-8 py-3.5 uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[11px] sm:text-xs font-bold overflow-hidden transition-all duration-500"
             >
               <span className="relative z-10 flex items-center gap-3">
                 Start Your Project <ArrowRight size={14} />

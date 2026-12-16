@@ -61,7 +61,7 @@ export function WorkMarquee() {
             return (
               <figure
                 key={`${shot.slug}-${i}`}
-                className="group relative shrink-0 snap-start overflow-hidden border border-white/10 bg-[#111] transition-colors duration-300 hover:border-[#5b3fd6]/70"
+                className="group relative shrink-0 snap-start overflow-hidden border border-white/10 bg-[#111] transition-colors duration-300 hover:border-[#0B0B0B]/70"
                 style={{ width, height: HEIGHT }}
               >
                 <Image
@@ -72,14 +72,14 @@ export function WorkMarquee() {
                   sizes="460px"
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.05]"
                 />
-                <span className="absolute left-3 top-3 border border-white/10 bg-[#060606]/80 px-2.5 py-1 text-[8px] uppercase tracking-[0.25em] text-[#8869fd] backdrop-blur-sm">
+                <span className="absolute left-3 top-3 border border-white/10 bg-[#0B0B0B]/80 px-2.5 py-1 text-[8px] uppercase tracking-[0.25em] text-[#8869fd] backdrop-blur-sm">
                   {shot.tag}
                 </span>
-                <figcaption className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-[#060606] via-[#060606]/85 to-transparent px-3 pb-2.5 pt-8">
+                <figcaption className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-[#0B0B0B] via-[#0B0B0B]/85 to-transparent px-3 pb-2.5 pt-8">
                   <span className="truncate text-[9px] uppercase tracking-[0.2em] text-white/70">
                     {shot.client}
                   </span>
-                  <span className="ml-2 h-1 w-1 shrink-0 bg-[#5b3fd6]" />
+                  <span className="ml-2 h-1 w-1 shrink-0 bg-[#0B0B0B]" />
                 </figcaption>
               </figure>
             )

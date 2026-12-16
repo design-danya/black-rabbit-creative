@@ -28,7 +28,7 @@ export default function Books() {
     canonical: "/work/books",
   });
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* -- Back nav -- */}
       <div className="px-4 sm:px-6 md:px-12 lg:px-20 pt-28 pb-6">
@@ -248,7 +248,7 @@ export default function Books() {
             {["Book Cover Design", "Redesign", "Typography", "Illustration", "Sci-Fi", "Print Design", "Douglas Adams"].map((tag) => (
               <span
                 key={tag}
-                className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#5b3fd6]/40 hover:text-[#8869fd] transition-colors duration-300"
+                className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
               >
                 {tag}
               </span>
@@ -259,7 +259,7 @@ export default function Books() {
 
       {/* Divider before Book 02 */}
       <div className="px-4 sm:px-6 md:px-12 lg:px-20 py-6">
-        <div className="border-t border-[#5b3fd6]/30" />
+        <div className="border-t border-[#0B0B0B]/30" />
       </div>
 
       {/* ======================================================
@@ -380,7 +380,7 @@ export default function Books() {
             {["Book Design", "Editorial Layout", "Typography", "Recipe Book", "Proposal", "Digital Book", "Mocktails"].map((tag) => (
               <span
                 key={tag}
-                className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#5b3fd6]/40 hover:text-[#8869fd] transition-colors duration-300"
+                className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
               >
                 {tag}
               </span>
@@ -391,7 +391,7 @@ export default function Books() {
 
       {/* Divider before Book 03 */}
       <div className="px-4 sm:px-6 md:px-12 lg:px-20 py-6">
-        <div className="border-t border-[#5b3fd6]/30" />
+        <div className="border-t border-[#0B0B0B]/30" />
       </div>
 
       {/* ======================================================
@@ -542,7 +542,7 @@ export default function Books() {
             {["Book Design", "Watercolor", "Art Book", "Typography", "Editorial Layout", "Print Design", "Bill Whyte"].map((tag) => (
               <span
                 key={tag}
-                className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#5b3fd6]/40 hover:text-[#8869fd] transition-colors duration-300"
+                className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
               >
                 {tag}
               </span>
@@ -552,7 +552,7 @@ export default function Books() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#060606] text-white px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-4 sm:px-6 md:px-12 lg:px-20 py-10 md:py-20 border-t border-white/5">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-20 items-end">
           <motion.div
             className="lg:col-span-6"
@@ -582,7 +582,7 @@ export default function Books() {
           >
             <Link
               href="/contact"
-              className="group relative inline-flex items-center justify-center gap-3 bg-[#5b3fd6] text-white px-6 sm:px-8 py-3.5 uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[11px] sm:text-xs font-bold overflow-hidden transition-all duration-500"
+              className="group relative inline-flex items-center justify-center gap-3 bg-[#0B0B0B] text-white px-6 sm:px-8 py-3.5 uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[11px] sm:text-xs font-bold overflow-hidden transition-all duration-500"
             >
               <span className="relative z-10 flex items-center gap-3">
                 Start Your Project <ArrowRight size={14} />

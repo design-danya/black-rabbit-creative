@@ -9,7 +9,7 @@ export default function SitemapRedirect() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#060606] flex items-center justify-center text-white/40 text-sm tracking-widest uppercase">
+    <div className="min-h-screen bg-[#0B0B0B] flex items-center justify-center text-white/40 text-sm tracking-widest uppercase">
       Redirecting to sitemap…
     </div>
   );

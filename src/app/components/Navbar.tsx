@@ -252,7 +252,7 @@ export function Navbar() {
               role="dialog"
               aria-modal="true"
               aria-label="Site menu"
-              className="fixed top-0 right-0 h-full z-[106] bg-[#060606] w-72 flex flex-col pt-24 pb-12 px-10 border-l border-white/8 overflow-y-auto"
+              className="fixed top-0 right-0 h-full z-[106] bg-[#0B0B0B] w-72 flex flex-col pt-24 pb-12 px-10 border-l border-white/8 overflow-y-auto"
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}

@@ -127,11 +127,11 @@ export default function PackagingDesign() {
   const closeLightbox = () => setLightbox(null);
 
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ─── HERO ─── */}
       <section className="relative min-h-[90vh] overflow-hidden">
-        <div className="absolute inset-0 z-0 bg-[#060606]" />
+        <div className="absolute inset-0 z-0 bg-[#0B0B0B]" />
 
         {/* Rabbit mascot — behind content */}
         <motion.div
@@ -228,7 +228,7 @@ export default function PackagingDesign() {
       </section>
 
       {/* ─── INTRO ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-center">
 
           {/* Left: copy */}
@@ -275,7 +275,7 @@ export default function PackagingDesign() {
                   />
                 </div>
                 {/* Caption */}
-                <div className="flex items-center justify-between bg-[#060606] px-5 py-3.5">
+                <div className="flex items-center justify-between bg-[#0B0B0B] px-5 py-3.5">
                   <span className="text-[10px] uppercase tracking-[0.3em] text-white/55">Granite Roots Brewing</span>
                   <span className="text-[10px] font-mono tracking-[0.15em] text-[#8869fd]">GDUSA 2025</span>
                 </div>
@@ -286,7 +286,7 @@ export default function PackagingDesign() {
       </section>
 
       {/* ─── FOCUS + SERVICES INCLUDE ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#060606]/8">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#0B0B0B]/8">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
 
           {/* What We Focus On */}
@@ -320,7 +320,7 @@ export default function PackagingDesign() {
                   transition={{ delay: i * 0.07, duration: 0.5 }}
                 >
                   <Check size={13} className="text-[#8869fd] shrink-0 mt-0.5" />
-                  <span className="text-[#060606] text-sm leading-snug">{point}</span>
+                  <span className="text-[#0B0B0B] text-sm leading-snug">{point}</span>
                 </motion.li>
               ))}
             </ul>
@@ -342,11 +342,11 @@ export default function PackagingDesign() {
               <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-8">
                 Services Include
               </span>
-              <div className="space-y-0 border-t border-[#060606]/8">
+              <div className="space-y-0 border-t border-[#0B0B0B]/8">
                 {services.map((item, i) => (
                   <motion.div
                     key={i}
-                    className="flex items-center gap-4 py-4 border-b border-[#060606]/8"
+                    className="flex items-center gap-4 py-4 border-b border-[#0B0B0B]/8"
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     viewport={{ once: true }}
@@ -355,7 +355,7 @@ export default function PackagingDesign() {
                     <span className="text-[9px] font-mono text-[#8869fd] shrink-0">
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <span className="text-sm text-[#060606]/80">{item}</span>
+                    <span className="text-sm text-[#0B0B0B]/80">{item}</span>
                   </motion.div>
                 ))}
               </div>
@@ -375,7 +375,7 @@ export default function PackagingDesign() {
                 {bestFit.map((item, i) => (
                   <motion.span
                     key={i}
-                    className="inline-block px-4 py-2 text-[11px] uppercase tracking-[0.12em] border border-[#060606]/12 text-[#060606]/60 hover:border-[#5b3fd6]/40 hover:text-[#8869fd] transition-colors duration-300"
+                    className="inline-block px-4 py-2 text-[11px] uppercase tracking-[0.12em] border border-[#0B0B0B]/12 text-[#0B0B0B]/60 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
                     initial={{ opacity: 0, scale: 0.95 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
@@ -392,7 +392,7 @@ export default function PackagingDesign() {
       </section>
 
       {/* ─── SELECTED WORK ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
 
           <motion.div
@@ -433,16 +433,16 @@ export default function PackagingDesign() {
                     className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-[1.04]"
                   />
                   {/* Hover overlay */}
-                  <div className="absolute inset-0 bg-[#060606]/0 group-hover:bg-[#060606]/40 transition-all duration-300 flex items-center justify-center">
+                  <div className="absolute inset-0 bg-[#0B0B0B]/0 group-hover:bg-[#0B0B0B]/40 transition-all duration-300 flex items-center justify-center">
                     <ZoomIn size={20} className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   </div>
                   {item.award && (
-                    <div className="absolute top-2 left-2 bg-[#060606]/90 backdrop-blur-sm px-2 py-1 border border-[#5b3fd6]/50">
+                    <div className="absolute top-2 left-2 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-1 border border-[#0B0B0B]/50">
                       <span className="text-[8px] uppercase tracking-[0.2em] text-[#8869fd]">GDUSA 2025</span>
                     </div>
                   )}
                 </div>
-                <div className="flex items-center justify-between bg-[#0d0d0d] px-3 py-2.5 border-t border-white/5">
+                <div className="flex items-center justify-between bg-[#0B0B0B] px-3 py-2.5 border-t border-white/5">
                   <span className="text-[9px] uppercase tracking-[0.25em] text-white/50 truncate">{item.name}</span>
                   <span className="text-[9px] font-mono tracking-[0.1em] text-[#8869fd] shrink-0 ml-1">{item.label}</span>
                 </div>
@@ -464,7 +464,7 @@ export default function PackagingDesign() {
             onClick={closeLightbox}
           >
             {/* Backdrop */}
-            <div className="absolute inset-0 bg-[#060606]/95 backdrop-blur-md" />
+            <div className="absolute inset-0 bg-[#0B0B0B]/95 backdrop-blur-md" />
 
             {/* Close button */}
             <button
@@ -505,7 +505,7 @@ export default function PackagingDesign() {
                   className="max-h-[80vh] max-w-full object-contain"
                 />
               </div>
-              <div className="flex items-center justify-between w-full bg-[#0d0d0d] px-5 py-3 border-t border-white/5 mt-0">
+              <div className="flex items-center justify-between w-full bg-[#0B0B0B] px-5 py-3 border-t border-white/5 mt-0">
                 <span className="text-[10px] uppercase tracking-[0.3em] text-white/55">{workItems[lightbox].name}</span>
                 <span className="text-[10px] font-mono tracking-[0.15em] text-[#8869fd]">{workItems[lightbox].label}</span>
               </div>
@@ -514,7 +514,7 @@ export default function PackagingDesign() {
                   <button
                     key={i}
                     onClick={() => setLightbox(i)}
-                    className={`w-1.5 h-1.5 transition-all duration-200 ${i === lightbox ? "bg-[#5b3fd6] w-4" : "bg-white/20 hover:bg-white/40"}`}
+                    className={`w-1.5 h-1.5 transition-all duration-200 ${i === lightbox ? "bg-[#0B0B0B] w-4" : "bg-white/20 hover:bg-white/40"}`}
                   />
                 ))}
               </div>
@@ -524,7 +524,7 @@ export default function PackagingDesign() {
       </AnimatePresence>
 
       {/* ─── OUR APPROACH ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#060606]/8">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#0B0B0B]/8">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-start">
 
           <motion.div
@@ -553,7 +553,7 @@ export default function PackagingDesign() {
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.15 }}
           >
-            <div className="space-y-0 border-t border-[#060606]/8 mt-2">
+            <div className="space-y-0 border-t border-[#0B0B0B]/8 mt-2">
               {[
                 {
                   num: "01",
@@ -578,7 +578,7 @@ export default function PackagingDesign() {
               ].map((step, i) => (
                 <motion.div
                   key={step.num}
-                  className="flex gap-8 py-8 border-b border-[#060606]/8"
+                  className="flex gap-8 py-8 border-b border-[#0B0B0B]/8"
                   initial={{ opacity: 0, x: 16 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
@@ -586,7 +586,7 @@ export default function PackagingDesign() {
                 >
                   <span className="text-[10px] font-mono text-[#8869fd] shrink-0 pt-0.5 w-6">{step.num}</span>
                   <div>
-                    <p className="text-sm font-black uppercase tracking-[0.07em] mb-2 text-[#060606]">{step.title}</p>
+                    <p className="text-sm font-black uppercase tracking-[0.07em] mb-2 text-[#0B0B0B]">{step.title}</p>
                     <p className="text-sm text-gray-500 leading-[1.8]">{step.desc}</p>
                   </div>
                 </motion.div>
@@ -600,7 +600,7 @@ export default function PackagingDesign() {
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 py-24 md:py-32 border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-24 md:py-32 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -640,7 +640,7 @@ export default function PackagingDesign() {
       </section>
 
       {/* ─── OTHER SERVICES ─── */}
-      <section className="bg-[#060606] text-white px-6 md:px-16 lg:px-24 pb-10 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 pb-10 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <div className="py-10">
             <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">Other Services</span>

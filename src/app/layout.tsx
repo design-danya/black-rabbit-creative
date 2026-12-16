@@ -1,18 +1,10 @@
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from 'next'
-import { Poppins } from 'next/font/google'
 import Script from 'next/script'
 import './globals.css'
 import { ClientShell } from './_client'
 import { organizationSchema, websiteSchema } from './structured-data'
-
-const poppins = Poppins({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-poppins',
-  display: 'swap',
-})
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.blackrabbit-creative.com'),
@@ -61,7 +53,7 @@ export const viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={poppins.variable}>
+    <html lang="en">
       <head>
         {/* Google Analytics */}
         <Script

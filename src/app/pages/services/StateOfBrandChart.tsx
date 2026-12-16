@@ -25,7 +25,7 @@ export function StateOfBrandChart() {
   const [hover, setHover] = useState<number | null>(null)
 
   return (
-    <section className="bg-[#060606] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
+    <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
       <div className="max-w-5xl mx-auto">
         <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
           What the industry says
@@ -75,7 +75,7 @@ export function StateOfBrandChart() {
                     transition={{ duration: 1, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
                     className={`h-full rounded-sm transition-colors duration-300 ${
                       isHot
-                        ? 'bg-[#5b3fd6]'
+                        ? 'bg-[#0B0B0B]'
                         : active
                         ? 'bg-white/50'
                         : 'bg-white/25'

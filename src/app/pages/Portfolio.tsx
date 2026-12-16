@@ -208,7 +208,7 @@ export default function Portfolio({ dbItems = [] }: { dbItems?: DbProject[] }) {
     active === "All" ? allProjects : allProjects.filter((p) => p.category === active);
 
   return (
-    <div className="bg-[#060606] text-white min-h-screen pt-28 pb-24">
+    <div className="bg-[#0B0B0B] text-white min-h-screen pt-28 pb-24">
 
       {/* ── Header ── */}
       <div className="px-6 md:px-16 lg:px-24 mb-16">
@@ -262,9 +262,9 @@ export default function Portfolio({ dbItems = [] }: { dbItems?: DbProject[] }) {
                 active === cat ? "font-bold" : "font-medium"
               }`}
               style={{
-                borderColor: active === cat ? "#5b3fd6" : "rgba(255,255,255,0.15)",
+                borderColor: active === cat ? "#0B0B0B" : "rgba(255,255,255,0.15)",
                 borderWidth: active === cat ? 2 : 1,
-                backgroundColor: active === cat ? "#5b3fd6" : "transparent",
+                backgroundColor: active === cat ? "#0B0B0B" : "transparent",
                 color: active === cat ? "#fff" : "rgba(255,255,255,0.45)",
               }}
             >
@@ -358,7 +358,7 @@ function ProjectCardInner({ project }: { project: Card }) {
       >
         <span
           className="block text-[9px] uppercase tracking-[0.3em] mb-1"
-          style={{ color: isLight ? "#1058CF" : "#5b3fd6" }}
+          style={{ color: isLight ? "#1058CF" : "#0B0B0B" }}
         >
           {project.category}
         </span>
@@ -382,14 +382,14 @@ function ProjectCardInner({ project }: { project: Card }) {
 
       {/* Award badge */}
       {"award" in project && (project as any).award && (
-        <div className="absolute top-3 left-3 bg-[#5b3fd6]/90 backdrop-blur-sm px-2 py-[3px] text-[8px] uppercase tracking-[0.2em] text-white">
+        <div className="absolute top-3 left-3 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-[3px] text-[8px] uppercase tracking-[0.2em] text-white">
           ★ {(project as any).award}
         </div>
       )}
 
       {/* Tag badge */}
       {"tag" in project && (project as any).tag && !("award" in project && (project as any).award) && (
-        <div className="absolute top-3 left-3 bg-[#5b3fd6]/90 backdrop-blur-sm px-2 py-[3px] text-[8px] uppercase tracking-[0.2em] text-white">
+        <div className="absolute top-3 left-3 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-[3px] text-[8px] uppercase tracking-[0.2em] text-white">
           {(project as any).tag}
         </div>
       )}

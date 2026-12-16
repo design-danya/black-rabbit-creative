@@ -36,7 +36,7 @@ export default async function OpengraphImage() {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          background: '#060606',
+          background: '#0B0B0B',
           padding: '76px 80px',
           fontFamily: 'Poppins',
         }}

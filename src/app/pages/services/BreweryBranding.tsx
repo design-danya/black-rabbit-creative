@@ -91,7 +91,7 @@ export default function BreweryBranding() {
   });
 
   return (
-    <div className="bg-[#060606] text-white selection:bg-[#5b3fd6] selection:text-white">
+    <div className="bg-[#0B0B0B] text-white selection:bg-[#0B0B0B] selection:text-white">
       {/* ─── HERO ─── */}
       <section className="relative min-h-[85vh] flex items-center px-6 md:px-12 pt-28 pb-12 overflow-hidden">
         {/* Background rabbit */}
@@ -159,7 +159,7 @@ export default function BreweryBranding() {
           >
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-3 bg-[#5b3fd6] hover:bg-[#4a32b8] px-8 py-4 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
+              className="group inline-flex items-center gap-3 bg-[#0B0B0B] hover:bg-[#4A4844] px-8 py-4 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
             >
               Start Your Brewery Brand
               <ArrowRight
@@ -220,7 +220,7 @@ export default function BreweryBranding() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.5 }}
-                className="bg-[#060606] p-8 md:p-10"
+                className="bg-[#0B0B0B] p-8 md:p-10"
               >
                 <span className="block text-[10px] uppercase tracking-[0.3em] text-[#8869fd] mb-4">
                   0{i + 1}
@@ -303,7 +303,7 @@ export default function BreweryBranding() {
                     className="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-                  <div className="absolute top-4 left-4 bg-[#5b3fd6]/90 backdrop-blur-sm px-3 py-1 text-[9px] uppercase tracking-[0.2em] text-white">
+                  <div className="absolute top-4 left-4 bg-[#0B0B0B]/90 backdrop-blur-sm px-3 py-1 text-[9px] uppercase tracking-[0.2em] text-white">
                     {project.tag}
                   </div>
                   <div className="absolute bottom-0 left-0 right-0 px-6 py-6">
@@ -405,7 +405,7 @@ export default function BreweryBranding() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08, duration: 0.5 }}
-                className="bg-[#060606] p-8 md:p-10"
+                className="bg-[#0B0B0B] p-8 md:p-10"
               >
                 <h3 className="text-sm font-bold uppercase tracking-[0.1em] text-white mb-3">
                   {item.title}
@@ -474,7 +474,7 @@ export default function BreweryBranding() {
           >
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-3 bg-[#5b3fd6] hover:bg-[#4a32b8] px-10 py-5 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
+              className="group inline-flex items-center gap-3 bg-[#0B0B0B] hover:bg-[#4A4844] px-10 py-5 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
             >
               Get in Touch
               <ArrowRight

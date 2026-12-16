@@ -305,7 +305,7 @@ export default function Home() {
       <ClientLogoMarquee />
 
       {/* ─── SECTION 2: BRAND PHILOSOPHY ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 pt-16 pb-14 md:pt-[5.5rem] md:pb-20">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 pt-16 pb-14 md:pt-[5.5rem] md:pb-20">
         <div className="max-w-7xl mx-auto">
 
           {/* Eyebrow — visible on load; no scroll-gated fade so the section
@@ -329,7 +329,7 @@ export default function Home() {
               </h2>
               <Link
                 href="/contact"
-                className="group relative inline-flex items-center gap-3 bg-[#060606]/80 backdrop-blur-xl border border-black/10 text-white px-12 py-4 uppercase tracking-[0.3em] text-xs font-bold hover:bg-[#060606] hover:border-black/30 transition-all duration-500 overflow-hidden shadow-[0_0_20px_rgba(0,0,0,0.08)] hover:shadow-[0_0_30px_rgba(0,0,0,0.15)]"
+                className="group relative inline-flex items-center gap-3 bg-[#0B0B0B]/80 backdrop-blur-xl border border-black/10 text-white px-12 py-4 uppercase tracking-[0.3em] text-xs font-bold hover:bg-[#0B0B0B] hover:border-black/30 transition-all duration-500 overflow-hidden shadow-[0_0_20px_rgba(0,0,0,0.08)] hover:shadow-[0_0_30px_rgba(0,0,0,0.15)]"
               >
                 <span className="relative z-10">Enquire</span>
                 <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
@@ -340,7 +340,7 @@ export default function Home() {
             <div className="lg:col-span-7 space-y-6 text-gray-500 text-[0.95rem] leading-[1.9]">
               <p>
                 More businesses are competing for the same attention than ever. A good product isn't enough — if your brand doesn't register, it doesn't get remembered, and it{" "}
-                <span className="text-[#060606] font-semibold">doesn't get chosen.</span>
+                <span className="text-[#0B0B0B] font-semibold">doesn't get chosen.</span>
               </p>
               <p>
                 Distinctive brands aren't accidents. Like the black rabbit — curious, quick, impossible to miss — they stand out because every decision behind them was deliberate.
@@ -388,7 +388,7 @@ export default function Home() {
               >
                 <Link
                   href={item.to}
-                  className="group relative overflow-hidden flex flex-col justify-between bg-white hover:bg-[#060606] transition-colors duration-400 p-8 md:p-10 h-full min-h-[200px]"
+                  className="group relative overflow-hidden flex flex-col justify-between bg-white hover:bg-[#0B0B0B] transition-colors duration-400 p-8 md:p-10 h-full min-h-[200px]"
                 >
                   <picture>
                     <source srcSet={RABBIT_WEBP_SM} type="image/webp" />
@@ -413,7 +413,7 @@ export default function Home() {
                   </div>
                   <div>
                     <p
-                      className="font-black uppercase tracking-[0.07em] text-[#060606] group-hover:text-white transition-colors duration-300 mb-3"
+                      className="font-black uppercase tracking-[0.07em] text-[#0B0B0B] group-hover:text-white transition-colors duration-300 mb-3"
                       style={{ fontSize: "clamp(1rem, 1.4vw, 1.25rem)" }}
                     >
                       {item.label}
@@ -497,13 +497,13 @@ export default function Home() {
                   </div>
                   {/* Award badge */}
                   {"award" in project && (project as any).award && (
-                    <div className="absolute top-4 left-4 bg-[#5b3fd6]/90 backdrop-blur-sm px-2 py-1 text-[9px] uppercase tracking-[0.2em] text-white">
+                    <div className="absolute top-4 left-4 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-1 text-[9px] uppercase tracking-[0.2em] text-white">
                       ★ {(project as any).award}
                     </div>
                   )}
                   {/* Tag badge */}
                   {"tag" in project && (project as any).tag && (
-                    <div className="absolute top-4 left-4 bg-[#5b3fd6]/90 backdrop-blur-sm px-2 py-1 text-[9px] uppercase tracking-[0.2em] text-white">
+                    <div className="absolute top-4 left-4 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-1 text-[9px] uppercase tracking-[0.2em] text-white">
                       {(project as any).tag}
                     </div>
                   )}
@@ -524,7 +524,7 @@ export default function Home() {
       </section>
 
       {/* ─── REVIEWS ─── */}
-      <section className="bg-[#060606] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
         <div className="max-w-6xl mx-auto">
           <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
             What clients say

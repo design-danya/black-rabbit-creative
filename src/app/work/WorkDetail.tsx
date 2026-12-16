@@ -28,9 +28,9 @@ export function WorkDetail({
   const hasLayout = blocks.length > 0
 
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
       {draft && (
-        <div className="fixed top-0 left-0 right-0 z-[130] bg-[#5b3fd6] text-white text-center text-[11px] uppercase tracking-[0.25em] py-1.5">
+        <div className="fixed top-0 left-0 right-0 z-[130] bg-[#0B0B0B] text-white text-center text-[11px] uppercase tracking-[0.25em] py-1.5">
           Draft preview — not published
         </div>
       )}
@@ -49,7 +49,7 @@ export function WorkDetail({
             <span className="text-[11px] uppercase tracking-[0.25em] text-white/40">{item.year}</span>
           )}
           {item.badge && (
-            <span className="text-[10px] uppercase tracking-[0.2em] bg-[#5b3fd6] text-white px-2 py-1">{item.badge}</span>
+            <span className="text-[10px] uppercase tracking-[0.2em] bg-[#0B0B0B] text-white px-2 py-1">{item.badge}</span>
           )}
         </div>
 
@@ -113,7 +113,7 @@ export function WorkDetail({
       <section className="px-6 md:px-16 lg:px-24 max-w-6xl mx-auto pb-24 border-t border-white/5 pt-12">
         <Link
           href="/contact"
-          className="group inline-flex items-center gap-3 bg-[#5b3fd6] hover:bg-[#4a32b8] px-8 py-4 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
+          className="group inline-flex items-center gap-3 bg-[#0B0B0B] hover:bg-[#4A4844] px-8 py-4 text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300"
         >
           Start a project like this
         </Link>

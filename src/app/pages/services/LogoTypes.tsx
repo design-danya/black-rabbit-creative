@@ -142,7 +142,7 @@ export function LogoTypes() {
   }
 
   return (
-    <section className="bg-[#060606] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
+    <section className="bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
       <div className="max-w-7xl mx-auto">
         <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
           Nine ways to build a mark
@@ -183,7 +183,7 @@ export function LogoTypes() {
                   onClick={() => setActive(i)}
                   className={`group relative text-left px-5 py-4 transition-colors duration-300 ${
                     selected
-                      ? 'bg-[#5b3fd6] text-white'
+                      ? 'bg-[#0B0B0B] text-white'
                       : 'bg-white/[0.03] text-white/60 hover:bg-white/[0.07] hover:text-white'
                   }`}
                 >

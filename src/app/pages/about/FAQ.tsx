@@ -15,7 +15,7 @@ export default function FAQ() {
   });
 
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
       {/* ─── HERO ─── */}
       <section className="px-6 md:px-16 lg:px-24 pt-40 pb-16 md:pb-24 max-w-7xl mx-auto">
         <Link
@@ -59,7 +59,7 @@ export default function FAQ() {
         <section
           key={category.title}
           className={`px-6 md:px-16 lg:px-24 py-16 md:py-20 ${
-            catIdx % 2 === 0 ? "bg-[#060606]" : "bg-[#0a0a0a]"
+            catIdx % 2 === 0 ? "bg-[#0B0B0B]" : "bg-[#0B0B0B]"
           } border-t border-white/5`}
         >
           <div className="max-w-4xl mx-auto">
@@ -81,7 +81,7 @@ export default function FAQ() {
       ))}
 
       {/* ─── CTA ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2
             initial={{ opacity: 0, y: 24 }}
@@ -110,7 +110,7 @@ export default function FAQ() {
           >
             <Link
               href="/contact"
-              className="group relative inline-flex items-center gap-3 bg-[#5b3fd6] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-[#4a32b0] transition-all duration-500 overflow-hidden"
+              className="group relative inline-flex items-center gap-3 bg-[#0B0B0B] text-white px-10 py-4 uppercase tracking-[0.25em] text-xs font-bold hover:bg-[#4a32b0] transition-all duration-500 overflow-hidden"
             >
               <span className="relative z-10 flex items-center gap-3">
                 Get in Touch <ArrowRight size={14} />

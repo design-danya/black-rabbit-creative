@@ -42,7 +42,7 @@ export default function BadgerBalm() {
     canonical: "/work/badger-balm",
   });
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ── Back nav ── */}
       <div className="px-6 md:px-12 lg:px-20 pt-28 pb-6">
@@ -179,7 +179,7 @@ export default function BadgerBalm() {
       </section>
 
       {/* ═══ 2. DESIGN CONTEXT ═══ */}
-      <section className="bg-white text-[#060606] px-6 md:px-12 lg:px-20 py-14 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-20 py-14 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -205,7 +205,7 @@ export default function BadgerBalm() {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-[#060606]/5">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-[#0B0B0B]/5">
             {requirements.map((item, i) => (
               <motion.div
                 key={item.title}
@@ -218,8 +218,8 @@ export default function BadgerBalm() {
                 <span className="block text-[10px] font-bold mb-1.5" style={{ color: accent }}>
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <p className="text-sm font-semibold text-[#060606] mb-1">{item.title}</p>
-                <p className="text-xs text-[#060606]/45 leading-relaxed">{item.desc}</p>
+                <p className="text-sm font-semibold text-[#0B0B0B] mb-1">{item.title}</p>
+                <p className="text-xs text-[#0B0B0B]/45 leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -242,7 +242,7 @@ export default function BadgerBalm() {
                 className="w-full object-cover"
               />
             </div>
-            <div className="mt-3 pt-3 border-t border-[#060606]/8">
+            <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
               <p className="text-[10px] uppercase tracking-[0.3em] mb-1" style={{ color: accent }}>
                 Rose Body Oil
               </p>
@@ -330,7 +330,7 @@ export default function BadgerBalm() {
       </section>
 
       {/* ═══ 4. DESIGN OUTCOME ═══ */}
-      <section className="bg-white text-[#060606] px-6 md:px-12 lg:px-20 py-14 md:py-20">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-20 py-14 md:py-20">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -377,7 +377,7 @@ export default function BadgerBalm() {
                 className="w-full object-cover max-h-[55vh]"
               />
             </div>
-            <div className="mt-3 pt-3 border-t border-[#060606]/8">
+            <div className="mt-3 pt-3 border-t border-[#0B0B0B]/8">
               <p className="text-[10px] uppercase tracking-[0.3em] mb-1" style={{ color: accent }}>
                 Radiant Glow Beauty Oil
               </p>
@@ -432,7 +432,7 @@ export default function BadgerBalm() {
               {["Packaging Design", "Label Design", "Production Artwork", "Skincare", "Natural Products", "Brand Collaboration", "CPG"].map((tag) => (
                 <span
                   key={tag}
-                  className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#5b3fd6]/40 hover:text-[#8869fd] transition-colors duration-300"
+                  className="inline-block px-3 py-1.5 text-[10px] uppercase tracking-[0.12em] border border-white/10 text-white/40 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
                 >
                   {tag}
                 </span>
@@ -463,7 +463,7 @@ export default function BadgerBalm() {
       </section>
 
       {/* ═══ CTA ═══ */}
-      <section className="bg-[#060606] text-white px-6 md:px-12 lg:px-20 py-14 md:py-20 border-t border-white/5">
+      <section className="bg-[#0B0B0B] text-white px-6 md:px-12 lg:px-20 py-14 md:py-20 border-t border-white/5">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-end">
           <motion.div
             className="lg:col-span-6"
@@ -493,7 +493,7 @@ export default function BadgerBalm() {
           >
             <Link
               href="/contact"
-              className="group relative inline-flex items-center justify-center gap-3 bg-[#5b3fd6] text-white px-8 py-3.5 uppercase tracking-[0.25em] text-xs font-bold overflow-hidden transition-all duration-500"
+              className="group relative inline-flex items-center justify-center gap-3 bg-[#0B0B0B] text-white px-8 py-3.5 uppercase tracking-[0.25em] text-xs font-bold overflow-hidden transition-all duration-500"
             >
               <span className="relative z-10 flex items-center gap-3">
                 Start Your Project <ArrowRight size={14} />

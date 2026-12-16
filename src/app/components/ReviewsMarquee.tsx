@@ -28,7 +28,7 @@ function Stars({ count = 5 }: { count?: number }) {
 function ReviewCard({ review }: { review: Review }) {
   return (
     <figure
-      className="group relative flex w-[300px] shrink-0 snap-start flex-col justify-between border border-white/10 bg-[#0c0c0c] p-7 transition-colors duration-300 hover:border-[#5b3fd6]/60 sm:w-[380px]"
+      className="group relative flex w-[300px] shrink-0 snap-start flex-col justify-between border border-white/10 bg-[#0B0B0B] p-7 transition-colors duration-300 hover:border-[#0B0B0B]/60 sm:w-[380px]"
     >
       <div>
         <Stars count={review.rating} />

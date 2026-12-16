@@ -180,12 +180,12 @@ export default function BrandIdentity() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   return (
-    <div className="bg-[#060606] text-white min-h-screen">
+    <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ─── HERO ─── */}
       <section className="relative min-h-[90vh] overflow-hidden">
         {/* Clean dark background */}
-        <div className="absolute inset-0 z-0 bg-[#060606]" />
+        <div className="absolute inset-0 z-0 bg-[#0B0B0B]" />
 
         {/* Rabbit mascot — right side */}
         <motion.div
@@ -290,7 +290,7 @@ export default function BrandIdentity() {
       </section>
 
       {/* ─── WHAT IT IS ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-16 md:py-[90px]">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-16 md:py-[90px]">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-center">
           <motion.div
             className="lg:col-span-5"
@@ -388,7 +388,7 @@ export default function BrandIdentity() {
                 <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">
                   Lobster Lab 2025
                 </span>
-                <span className="text-[11px] uppercase tracking-[0.25em] text-[#060606]/30">
+                <span className="text-[11px] uppercase tracking-[0.25em] text-[#0B0B0B]/30">
                   Brand Identity
                 </span>
               </div>
@@ -398,7 +398,7 @@ export default function BrandIdentity() {
       </section>
 
       {/* ─── PROCESS / PACKAGES ─── */}
-      <section className="bg-white text-[#060606] px-6 md:px-16 lg:px-24 py-16 md:py-[90px] border-t border-[#060606]/10">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-16 md:py-[90px] border-t border-[#0B0B0B]/10">
         <div className="max-w-7xl mx-auto">
 
           {/* Header */}
@@ -430,11 +430,11 @@ export default function BrandIdentity() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: pi * 0.12, duration: 0.7 }}
-                className="relative flex flex-col bg-[#060606] text-white p-8 md:p-12"
+                className="relative flex flex-col bg-[#0B0B0B] text-white p-8 md:p-12"
               >
                 {/* Recommended badge */}
                 {pkg.recommended && (
-                  <span className="absolute top-8 right-8 md:top-12 md:right-12 text-[10px] uppercase tracking-[0.25em] text-[#8869fd] border border-[#5b3fd6]/40 px-3 py-1">
+                  <span className="absolute top-8 right-8 md:top-12 md:right-12 text-[10px] uppercase tracking-[0.25em] text-[#8869fd] border border-[#0B0B0B]/40 px-3 py-1">
                     Most Popular
                   </span>
                 )}
@@ -570,7 +570,7 @@ export default function BrandIdentity() {
       </section>
 
       {/* ─── FAQ ─── */}
-      <section className="bg-[#060606] px-6 md:px-16 lg:px-24 py-[4.32rem] md:py-[5.76rem] border-t border-white/5">
+      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-[4.32rem] md:py-[5.76rem] border-t border-white/5">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24">
           <motion.div
             className="lg:col-span-4"
@@ -608,7 +608,7 @@ export default function BrandIdentity() {
                   <span className="text-sm font-bold uppercase tracking-[0.07em] text-white group-hover:text-[#8869fd] transition-colors duration-300">
                     {faq.q}
                   </span>
-                  <span className="shrink-0 w-7 h-7 flex items-center justify-center border border-white/15 group-hover:border-[#5b3fd6]/50 transition-colors duration-300">
+                  <span className="shrink-0 w-7 h-7 flex items-center justify-center border border-white/15 group-hover:border-[#0B0B0B]/50 transition-colors duration-300">
                     {openFaq === i
                       ? <Minus size={12} className="text-[#8869fd]" />
                       : <Plus size={12} className="text-white/50 group-hover:text-[#8869fd]" />
@@ -644,7 +644,7 @@ export default function BrandIdentity() {
       <StateOfBrandChart />
 
       {/* ─── OTHER SERVICES ─── */}
-      <section className="bg-[#060606] text-white px-6 md:px-16 lg:px-24 pb-8">
+      <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 pb-8">
         <div className="max-w-7xl mx-auto">
           <motion.div
             className="mb-6"

@@ -24,7 +24,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <Navbar />
 
       <main className="flex-grow w-full relative z-0">
-        <Suspense fallback={<div className="min-h-screen bg-[#060606]" />}>
+        <Suspense fallback={<div className="min-h-screen bg-[#0B0B0B]" />}>
           {children}
         </Suspense>
       </main>

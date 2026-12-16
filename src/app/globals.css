@@ -16,48 +16,40 @@ body {
   height: 100%;
 }
 
-/* --- accent contrast, light and dark grounds ------------------------------
-   The brand violet is set in type on two very different grounds and no one
-   value clears WCAG AA on both. Measured on the live site: clearing 4.5:1 on
-   white needs relative luminance at or below 0.1833; clearing it on the
-   #060606 ground needs 0.1845 or above. Those windows do not overlap, so the
-   accent needs two values.
+/* --- the retired accent, remapped by ground -------------------------------
+   text-[#8869fd] was the violet accent and is used on ~280 eyebrows, numerals
+   and labels. The violet is retired, and yellow cannot take its place: the
+   guidelines cap Marker Yellow at ~5% and one yellow thing per frame, so
+   repainting 280 elements yellow would break the brand on every screen.
 
-     dark ground  -> #8869fd   5.29:1 on #060606
-     light ground -> #5b3fd6   6.96:1 on white
+   These labels become the structure colours instead, by ground:
+     on Paper -> Graphite #4A4844 (8.1:1)
+     on Ink   -> Concrete #D8D3C8
+   Graphite is never used on Ink (2.2:1) and Marker Yellow is never used as
+   text on Paper (1.3:1), so each ground gets the one that is legible on it.
 
-   Order matters here. The whole app is wrapped in a .bg-white element, so a
-   light-ground rule alone would match every accent on the site, including the
-   near-black sections and the footer - which is exactly the bug this replaces.
-   The light rule is therefore stated first as the default, and the dark-section
-   rule follows to win on source order at equal specificity.
-
-   This is a stopgap. The accent should become a real token with a light and a
-   dark value, set per section; when it does, delete this whole block.
+   Order matters: the app is wrapped in a .bg-white element, so the light rule
+   is the default and the dark-section rule follows to win on source order.
+   This should collapse into a real token when the accent becomes one.
    -------------------------------------------------------------------------- */
+.text-\[\#8869fd\] { color: #4A4844; }
 
-/* default: the accent sits on a light ground */
-.bg-white .text-\[\#8869fd\],
-.bg-\[\#fbfbf9\] .text-\[\#8869fd\],
-.bg-\[\#f5f3f0\] .text-\[\#8869fd\],
-.bg-\[\#f7f8fa\] .text-\[\#8869fd\],
-.bg-\[\#f7f5f8\] .text-\[\#8869fd\],
-.bg-\[\#f7f7f7\] .text-\[\#8869fd\],
-.bg-\[\#f7f7f5\] .text-\[\#8869fd\],
-.bg-\[\#f0f3fa\] .text-\[\#8869fd\],
-.bg-\[\#f0f2f5\] .text-\[\#8869fd\] {
-  color: #5b3fd6;
-}
-
-/* a dark section overrides it again */
 .bg-black .text-\[\#8869fd\],
-.bg-\[\#060606\] .text-\[\#8869fd\],
-.bg-\[\#0a0a0a\] .text-\[\#8869fd\],
-.bg-\[\#0c0c0c\] .text-\[\#8869fd\],
-.bg-\[\#0d0d0d\] .text-\[\#8869fd\],
+.bg-\[\#0B0B0B\] .text-\[\#8869fd\],
 .bg-\[\#111\] .text-\[\#8869fd\],
 .bg-\[\#0d2e1a\] .text-\[\#8869fd\],
 .bg-\[\#0a0f1a\] .text-\[\#8869fd\],
 .bg-\[\#0a0a14\] .text-\[\#8869fd\] {
-  color: #8869fd;
+  color: #D8D3C8;
+}
+
+/* Square corners and a focus ring that is never removed (Brand Guidelines p38:
+   44x44 tap targets, 2 px Rabbit Black outline). */
+:where(a, button, [role="button"], input, select, textarea):focus-visible {
+  outline: 2px solid #0B0B0B;
+  outline-offset: 2px;
+}
+.bg-black :where(a, button, [role="button"]):focus-visible,
+.bg-\[\#0B0B0B\] :where(a, button, [role="button"]):focus-visible {
+  outline-color: #F4F1EA;
 }

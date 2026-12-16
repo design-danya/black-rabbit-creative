@@ -80,7 +80,7 @@ export function SignsItsTime() {
   const [open, setOpen] = useState<number | null>(0)
 
   return (
-    <section className="bg-[#060606] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
+    <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
       <div className="max-w-4xl mx-auto">
         <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
           Not sure if you need this?
@@ -114,7 +114,7 @@ export function SignsItsTime() {
                   <span
                     className={`shrink-0 w-9 h-9 flex items-center justify-center border transition-colors duration-300 ${
                       isOpen
-                        ? 'bg-[#5b3fd6] border-[#5b3fd6] text-white'
+                        ? 'bg-[#0B0B0B] border-[#0B0B0B] text-white'
                         : 'border-white/20 text-white/60 group-hover:border-white/50'
                     }`}
                   >
@@ -139,7 +139,7 @@ export function SignsItsTime() {
                           <ul className="flex flex-col gap-3">
                             {s.signs.map((sign) => (
                               <li key={sign} className="flex gap-3 text-gray-300 text-sm md:text-base leading-relaxed">
-                                <span className="mt-2 h-1.5 w-1.5 rounded-full shrink-0 bg-[#5b3fd6]" />
+                                <span className="mt-2 h-1.5 w-1.5 rounded-full shrink-0 bg-[#0B0B0B]" />
                                 {sign}
                               </li>
                             ))}

@@ -188,7 +188,7 @@ export default function Contact() {
               href="https://g.page/r/CVgPQVm1INAxEAE/review"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center bg-[#5b3fd6] hover:bg-[#4a32b8] px-6 py-3 text-xs font-bold uppercase tracking-[0.18em] text-white transition-colors"
+              className="inline-flex items-center justify-center bg-[#0B0B0B] hover:bg-[#4A4844] px-6 py-3 text-xs font-bold uppercase tracking-[0.18em] text-white transition-colors"
             >
               Leave a Google Review
             </a>
