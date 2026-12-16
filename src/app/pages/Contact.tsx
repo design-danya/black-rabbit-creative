@@ -111,7 +111,7 @@ export default function Contact() {
         >
           <h1 className="text-4xl md:text-5xl font-bold uppercase tracking-[0.07em] mb-4">Let's Talk</h1>
           <p className="text-gray-500 max-w-xl">
-            Tell me about the project. Email or call me directly, or book a discovery call \u2014 whichever suits.
+            Tell me about the project. Email or call me directly, or book a discovery call — whichever suits.
           </p>
         </motion.div>
 
