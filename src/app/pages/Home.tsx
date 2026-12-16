@@ -238,15 +238,15 @@ export default function Home() {
 
           {/* ── Nola and the argument ── p36: one Nola per layout, Ink on Paper */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 mb-12 lg:mb-16 items-end">
-            <div className="lg:col-span-5 flex items-end gap-8 order-2 lg:order-1">
+            <div className="lg:col-span-5 flex items-end gap-5 sm:gap-8 order-2 lg:order-1">
               <img
                 src="/assets/brand/nola-121.webp"
                 alt="Nola, the studio's rabbit, wearing a white moustache"
-                className="h-[220px] md:h-[300px] w-auto"
+                className="h-[200px] md:h-[300px] w-auto"
                 loading="lazy"
                 decoding="async"
               />
-              <Link href="/contact" className="brc-btn">Start a project</Link>
+              <Link href="/contact" className="brc-btn whitespace-nowrap px-5! sm:px-7!">Start a project</Link>
             </div>
 
             <div className="lg:col-span-7 order-1 lg:order-2 space-y-5 text-lg leading-[1.5] max-w-[38em]">
@@ -299,22 +299,22 @@ export default function Home() {
               >
                 <Link
                   href={item.to}
-                  className="group relative overflow-hidden flex flex-col border-t-[3px] border-[#0B0B0B] hover:bg-[#0B0B0B] transition-all duration-300 pt-3 pb-6 pr-5 hover:pl-5 focus-visible:pl-5 h-full min-h-[220px]"
+                  className="group relative overflow-hidden flex flex-col border-t-[3px] border-[#0B0B0B] hover:bg-[#0B0B0B] transition-all duration-300 pt-3 pb-6 pr-5 hover:pl-5 focus-visible:pl-5 h-full sm:min-h-[220px]"
                 >
-                  <div className="flex justify-end mb-8">
+                  <div className="absolute right-0 top-4 group-hover:right-5 sm:static sm:flex sm:justify-end sm:mb-8">
                     <ArrowUpRight
                       size={16}
                       className="text-[#0B0B0B] group-hover:text-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-300"
                     />
                   </div>
-                  <div>
+                  <div className="pr-8 sm:pr-0">
                     <p
                       className="brc-h3 font-black uppercase leading-none text-[#0B0B0B] group-hover:text-white transition-colors duration-300 mb-3"
                       style={{ fontSize: "clamp(1.5rem, 2.2vw, 2rem)", fontFamily: "var(--font-display)" }}
                     >
                       {item.label}
                     </p>
-                    <p className="text-[0.8rem] text-[#0B0B0B] group-hover:text-white transition-colors duration-300">
+                    <p className="text-base leading-[1.5] text-[#0B0B0B] group-hover:text-white transition-colors duration-300">
                       {item.desc}
                     </p>
                   </div>
