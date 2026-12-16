@@ -371,7 +371,7 @@ export default function Home() {
                   href={item.to}
                   className="group relative overflow-hidden flex flex-col justify-between border-t-[3px] border-[#0B0B0B] hover:bg-[#0B0B0B] transition-all duration-300 pt-3 pb-6 pr-5 hover:pl-5 focus-visible:pl-5 h-full min-h-[220px]"
                 >
-                  <picture>
+                  <picture className="contents">
                     <source srcSet={RABBIT_WEBP_SM} type="image/webp" />
                     <img
                       src={rabbitEars}
@@ -573,8 +573,12 @@ export default function Home() {
           position="center 62%"
           className="h-[clamp(220px,32vw,460px)]"
         />
-        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 py-7">
-          <PageFoot n="03" />
+        {/* Its own Ink ground: the foot carries the ear mark, and Pattern D
+            never goes under a logo. */}
+        <div className="bg-[#0B0B0B]">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 py-7">
+            <PageFoot n="03" />
+          </div>
         </div>
       </section>
 

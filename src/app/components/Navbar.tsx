@@ -206,7 +206,7 @@ export function Navbar() {
         isOpen ? "" : "bg-white border-b border-black"
       }`}
     >
-      <div className="max-w-[1920px] mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 h-20 flex items-center justify-between">
         <Link href="/" className="flex items-center min-h-11 group" onClick={close}>
           <Image
             src={isDark ? darkLogo : lightLogo}
