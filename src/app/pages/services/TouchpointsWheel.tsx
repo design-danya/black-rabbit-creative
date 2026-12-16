@@ -31,29 +31,24 @@ export function TouchpointsWheel() {
   const [active, setActive] = useState<string | null>(null)
 
   return (
-    <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
-      <div className="max-w-6xl mx-auto">
+    <section className="px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+      <div className="max-w-[1312px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           <div className="lg:col-span-4 lg:sticky lg:top-28">
-            <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
-              Where a brand lives
-            </span>
-            <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-5">
+            <h2 className="font-black uppercase mb-5" style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}>
               A brand is more than a logo
             </h2>
-            <p className="text-gray-400 text-base md:text-lg font-light leading-relaxed">
+            <p className="text-lg leading-[1.5]">
               Every one of these is a place someone forms an opinion of you.
               A brand identity is the system that keeps them all saying the
               same thing. Hover to see how many there are.
             </p>
           </div>
 
-          <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-px bg-white/5">
+          <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-12">
             {GROUPS.map((g) => (
-              <div key={g.title} className="bg-[#0B0B0B] p-6 md:p-8">
-                <span className="block text-[10px] uppercase tracking-[0.3em] text-white/40 mb-5">
-                  {g.title}
-                </span>
+              <div key={g.title} className="border-t-[3px] border-[#F4F1EA] pt-4 pr-4">
+                <h3 className="text-[2rem] font-black uppercase mb-4">{g.title}</h3>
                 <div className="flex flex-wrap gap-2">
                   {g.items.map((item) => {
                     const on = active === item
@@ -66,10 +61,10 @@ export function TouchpointsWheel() {
                         onBlur={() => setActive(null)}
                         animate={{ scale: on ? 1.04 : 1 }}
                         transition={{ duration: 0.2 }}
-                        className={`px-3 min-h-11 min-w-11 text-[11px] md:text-xs uppercase tracking-[0.06em] border transition-colors duration-200 ${
+                        className={`px-3 min-h-11 min-w-11 text-base border transition-colors duration-200 ${
                           on
-                            ? 'bg-[#0B0B0B] border-[#0B0B0B] text-white'
-                            : 'bg-white/[0.03] border-white/10 text-white/70 hover:text-white'
+                            ? 'bg-[#F4F1EA] border-[#F4F1EA] text-[#0B0B0B]'
+                            : 'border-[#F4F1EA]/50 text-white'
                         }`}
                       >
                         {item}

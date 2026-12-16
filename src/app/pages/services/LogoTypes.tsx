@@ -142,15 +142,13 @@ export function LogoTypes() {
   }
 
   return (
-    <section className="bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
-      <div className="max-w-7xl mx-auto">
-        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
-          Nine ways to build a mark
-        </span>
-        <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-4 max-w-3xl">
+    <section className="px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+      <div className="max-w-[1312px] mx-auto">
+        <p className="text-lg mb-4">Nine ways to build a mark</p>
+        <h2 className="font-black uppercase mb-4 max-w-3xl" style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}>
           Not every logo works the same way
         </h2>
-        <p className="text-gray-400 text-base md:text-lg font-light leading-relaxed max-w-2xl mb-12">
+        <p className="text-lg leading-[1.5] max-w-2xl mb-12">
           A logo is a choice between a handful of forms, each with its own
           strengths. Tap through the families — part of our job is knowing
           which one your brand actually needs.
@@ -161,7 +159,7 @@ export function LogoTypes() {
           <div
             role="tablist"
             aria-label="Logo types"
-            className="lg:col-span-5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-px bg-white/5"
+            className="lg:col-span-5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1"
           >
             {TYPES.map((t, i) => {
               const selected = i === active
@@ -181,16 +179,13 @@ export function LogoTypes() {
                   ref={(el) => { tabRefs.current[i] = el }}
                   onKeyDown={(e) => onTabKeyDown(e, i)}
                   onClick={() => setActive(i)}
-                  className={`group relative text-left px-5 py-4 transition-colors duration-300 ${
+                  className={`group relative text-left min-h-11 border-t border-[#F4F1EA] px-4 py-3 transition-colors duration-300 ${
                     selected
-                      ? 'bg-[#0B0B0B] text-white'
-                      : 'bg-white/[0.03] text-white/60 hover:bg-white/[0.07] hover:text-white'
+                      ? 'bg-[#F4F1EA] text-[#0B0B0B]'
+                      : 'text-white hover:underline underline-offset-4'
                   }`}
                 >
-                  <span className="text-[9px] font-mono tracking-[0.3em] opacity-60 mr-2">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <span className="text-xs md:text-sm font-black uppercase tracking-[0.06em]">
+                  <span className="text-[1.5rem] lg:text-[1.75rem] font-black uppercase">
                     {t.name}
                   </span>
                 </button>
@@ -204,7 +199,7 @@ export function LogoTypes() {
             role="tabpanel"
             aria-labelledby={`logo-type-tab-${current.key}`}
             tabIndex={0}
-            className="lg:col-span-7 border border-white/10 rounded-sm bg-white/[0.02] p-8 md:p-12 min-h-[320px] flex flex-col"
+            className="lg:col-span-7 border-t-[3px] border-[#F4F1EA] pt-6 min-h-[320px] flex flex-col"
           >
             <AnimatePresence mode="wait">
               <motion.div
@@ -215,16 +210,16 @@ export function LogoTypes() {
                 transition={{ duration: 0.3, ease: 'easeOut' }}
                 className="flex flex-col h-full"
               >
-                <span className="text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-4">
+                <span className="text-base text-[#8869fd] mb-4">
                   {current.examples}
                 </span>
-                <h3 className="text-2xl md:text-4xl font-black uppercase tracking-[0.05em] mb-2">
+                <h3 className="text-[3rem] lg:text-[4rem] font-black uppercase mb-2">
                   {current.name}
                 </h3>
-                <p className="text-[#a894f0] text-lg md:text-xl font-light italic mb-8">
+                <p className="text-xl font-bold mb-6">
                   {current.tagline}
                 </p>
-                <p className="text-gray-300 text-base leading-relaxed mb-8 max-w-xl">
+                <p className="text-lg leading-[1.5] mb-8 max-w-xl">
                   {current.what}
                 </p>
 
@@ -241,13 +236,13 @@ export function LogoTypes() {
                         decoding="async"
                       />
                     </div>
-                    <figcaption className="mt-3 text-[10px] uppercase tracking-[0.3em] text-white/35">
+                    <figcaption className="mt-3 text-base">
                       From our work — {current.work.client}
                     </figcaption>
                   </figure>
                 )}
-                <div className="mt-auto pt-6 border-t border-white/8">
-                  <span className="block text-[10px] uppercase tracking-[0.3em] text-white/40 mb-2">
+                <div className="mt-auto pt-6 border-t border-[#F4F1EA]">
+                  <span className="block text-base mb-2">
                     Best for
                   </span>
                   <p className="text-white text-sm md:text-base font-medium max-w-xl">

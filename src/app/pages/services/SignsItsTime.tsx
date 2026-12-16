@@ -80,42 +80,40 @@ export function SignsItsTime() {
   const [open, setOpen] = useState<number | null>(0)
 
   return (
-    <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
-      <div className="max-w-4xl mx-auto">
-        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
-          Not sure if you need this?
-        </span>
-        <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-5">
+    <section className="px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+      <div className="max-w-[1312px] mx-auto">
+        <p className="text-lg mb-4">Not sure if you need this?</p>
+        <h2 className="font-black uppercase mb-5" style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}>
           Signs it&apos;s time
         </h2>
-        <p className="text-gray-400 text-base md:text-lg font-light leading-relaxed max-w-2xl mb-12">
+        <p className="text-lg leading-[1.5] max-w-2xl mb-12">
           Most branding projects start with a nagging feeling, not a brief. See
           which one sounds like you — and what we&apos;d reach for.
         </p>
 
-        <div className="border-t border-white/10">
+        <div className="border-t border-[#F4F1EA]">
           {SCENARIOS.map((s, i) => {
             const isOpen = open === i
             return (
-              <div key={s.title} className="border-b border-white/10">
+              <div key={s.title} className="border-b border-[#F4F1EA]">
                 <button
                   onClick={() => setOpen(isOpen ? null : i)}
                   aria-expanded={isOpen}
                   className="w-full flex items-center justify-between gap-4 py-6 text-left group"
                 >
                   <span className="flex flex-col gap-1">
-                    <span className="text-lg md:text-2xl font-black uppercase tracking-[0.04em]">
+                    <span className="text-[1.75rem] md:text-[2.25rem] font-black uppercase">
                       {s.title}
                     </span>
-                    <span className="text-xs md:text-sm text-white/45 tracking-[0.02em]">
+                    <span className="text-base">
                       {s.hint}
                     </span>
                   </span>
                   <span
                     className={`shrink-0 w-9 h-9 flex items-center justify-center border transition-colors duration-300 ${
                       isOpen
-                        ? 'bg-[#0B0B0B] border-[#0B0B0B] text-white'
-                        : 'border-white/20 text-white/60 group-hover:border-white/50'
+                        ? 'bg-[#F4F1EA] border-[#F4F1EA] text-[#0B0B0B]'
+                        : 'border-[#F4F1EA] text-white'
                     }`}
                   >
                     {isOpen ? <Minus size={16} /> : <Plus size={16} />}
@@ -133,25 +131,25 @@ export function SignsItsTime() {
                     >
                       <div className="pb-8 grid grid-cols-1 md:grid-cols-12 gap-6">
                         <div className="md:col-span-8">
-                          <span className="block text-[10px] uppercase tracking-[0.3em] text-white/40 mb-4">
+                          <span className="block text-base font-bold mb-3">
                             Sounds like you if
                           </span>
                           <ul className="flex flex-col gap-3">
                             {s.signs.map((sign) => (
-                              <li key={sign} className="flex gap-3 text-gray-300 text-sm md:text-base leading-relaxed">
-                                <span className="mt-2 h-1.5 w-1.5 rounded-full shrink-0 bg-[#0B0B0B]" />
+                              <li key={sign} className="flex gap-3 text-lg leading-[1.5]">
+                                <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#F4F1EA]" />
                                 {sign}
                               </li>
                             ))}
                           </ul>
                         </div>
                         <div className="md:col-span-4 md:border-l md:border-white/10 md:pl-6">
-                          <span className="block text-[10px] uppercase tracking-[0.3em] text-white/40 mb-3">
+                          <span className="block text-base font-bold mb-3">
                             What you&apos;d need
                           </span>
                           <Link
                             href={s.href}
-                            className="brc-hit group inline-flex items-center gap-2 text-[#a894f0] hover:text-white text-sm md:text-base font-bold uppercase tracking-[0.04em] transition-colors"
+                            className="brc-hit group inline-flex items-center gap-2 text-lg font-bold underline underline-offset-4 transition-colors"
                           >
                             {s.need}
                             <ArrowUpRight size={15} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />

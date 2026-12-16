@@ -25,15 +25,12 @@ export function StateOfBrandChart() {
   const [hover, setHover] = useState<number | null>(null)
 
   return (
-    <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 py-16 md:py-24 border-t border-white/5">
-      <div className="max-w-5xl mx-auto">
-        <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
-          What the industry says
-        </span>
-        <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-5 max-w-3xl">
+    <section className="px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+      <div className="max-w-[1312px] mx-auto">
+        <h2 className="font-black uppercase mb-5 max-w-3xl" style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}>
           Authenticity beats everything else
         </h2>
-        <p className="text-gray-400 text-base md:text-lg font-light leading-relaxed max-w-2xl mb-12">
+        <p className="text-lg leading-[1.5] max-w-2xl mb-12">
           Asked what matters most for the future of branding, professionals
           didn&apos;t pick trends or technology. They picked being real — by a
           wide margin. It&apos;s the whole reason we start with strategy, not
@@ -53,32 +50,30 @@ export function StateOfBrandChart() {
               >
                 <div className="flex items-baseline justify-between mb-2">
                   <span
-                    className={`text-xs md:text-sm uppercase tracking-[0.08em] transition-colors ${
-                      isHot ? 'text-white font-bold' : 'text-white/60'
+                    className={`text-lg transition-colors ${
+                      isHot ? 'text-white font-bold' : 'text-white'
                     }`}
                   >
                     {d.label}
                   </span>
                   <span
-                    className={`text-sm md:text-base font-black tabular-nums transition-colors ${
-                      isHot ? 'text-[#8869fd]' : active ? 'text-white' : 'text-white/40'
-                    }`}
+                    className={`text-[1.75rem] font-black tabular-nums transition-colors text-white`}
                   >
                     {d.value}%
                   </span>
                 </div>
-                <div className="h-3 md:h-3.5 w-full bg-white/[0.06] rounded-sm overflow-hidden">
+                <div className="h-5 md:h-7 w-full bg-white/[0.06] overflow-hidden">
                   <motion.div
                     initial={{ width: 0 }}
                     whileInView={{ width: `${(d.value / MAX) * 100}%` }}
                     viewport={{ once: true, margin: '-40px' }}
                     transition={{ duration: 1, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
-                    className={`h-full rounded-sm transition-colors duration-300 ${
+                    className={`h-full transition-colors duration-300 ${
                       isHot
-                        ? 'bg-[#0B0B0B]'
+                        ? 'bg-[#F4F1EA]'
                         : active
-                        ? 'bg-white/50'
-                        : 'bg-white/25'
+                        ? 'bg-white/60'
+                        : 'bg-white/40'
                     }`}
                   />
                 </div>
@@ -88,13 +83,13 @@ export function StateOfBrandChart() {
         </div>
 
         {/* axis ticks */}
-        <div className="flex justify-between mt-3 text-[10px] text-white/25 font-mono tabular-nums">
+        <div className="flex justify-between mt-3 text-base tabular-nums">
           {[0, 20, 40, 60, 80].map((t) => (
             <span key={t}>{t}%</span>
           ))}
         </div>
 
-        <p className="mt-8 text-[11px] text-white/35 leading-relaxed max-w-2xl">
+        <p className="mt-8 text-lg leading-[1.5] max-w-2xl">
           Source: State of Brand 2023, a survey of 250+ branding professionals by
           Jacob Cass / JUST Creative. Chart rebuilt by Black Rabbit Creative.
         </p>

@@ -124,7 +124,7 @@ export function Navbar() {
     label: string,
     overviewPath: string,
     overviewLabel: string,
-    subLinks: { num: string; name: string; path: string }[],
+    subLinks: { name: string; path: string }[],
     isActive: boolean
   ) => (
     <div>

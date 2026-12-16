@@ -2,16 +2,11 @@
 import { motion, AnimatePresence } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
+import { OtherServices, ServiceHero } from "../../components/ServiceParts";
+import { Scratch } from "../../components/GuidePage";
 import { LogoTypes } from "./LogoTypes";
-import { ArrowRight, ArrowUpRight, ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { useState, useEffect, useCallback } from "react";
-/**
- * Animated WebP is served where supported; the original GIF stays as the
- * <picture> fallback. Same loop, a fraction of the bytes — these animations
- * bypass next/image entirely, so the source file is what the visitor gets.
- */
-const seatedRabbit = "/assets/fd0fa931e00acfa6c15863207bc0a21f97710af2.png";
-const SEATED_RABBIT_WEBP = "/assets/logo-seated-rabbit.webp";
 const kapiloffLogo = "/assets/dac533663b508268f043b4fa54db52f02c04b87c.png";
 const hendricksLogo = "/assets/f1c91b1c74eea1db011e92c7ccbc33ab4d2367e3.png";
 const novaLogo = "/assets/e312a94d37336f32774b6a79ae7fe18a0aa10c91.png";
@@ -70,117 +65,33 @@ export default function LogoDesign() {
     <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ─── HERO ─── */}
-      <section className="relative min-h-[80vh] overflow-hidden bg-[#0B0B0B]">
-
-        {/* Text: aligned to same grid as content below */}
-        <div className="relative z-20 max-w-7xl mx-auto px-6 md:px-14 lg:px-20 min-h-[80vh] flex flex-col justify-between pt-28 pb-10">
-          <div>
-            <Link
-              href="/services"
-              className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
-            >
-              <ArrowLeft size={11} /> All Services
-            </Link>
-          </div>
-
-          <div className="lg:max-w-[45%]">
-            <motion.span
-              className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-6"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-            >
-              Logo Design
-            </motion.span>
-
-            <motion.h1
-              className="font-black uppercase tracking-[0.07em] leading-[0.9] mb-8"
-              style={{ fontSize: "clamp(2.8rem, 5vw, 5rem)" }}
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.9, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            >
-              Distinctive marks<br />
-              built with{" "}
-              <em className="not-italic text-[#8869fd]">purpose.</em>
-            </motion.h1>
-
-            <motion.p
-              className="text-gray-400 leading-[1.9] max-w-[400px] mb-10"
-              style={{ fontSize: "clamp(0.875rem, 1vw, 1rem)" }}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.7, delay: 0.45 }}
-            >
-              Simple, memorable, and built to last across every medium — from a business card to a billboard.
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6, delay: 0.6 }}
-            >
-              <Link
-                href="/contact"
-                className="group brc-btn"
-              >
-                <span className="relative z-10 flex items-center gap-3">
-                  Start a project <ArrowRight size={13} />
-                </span>
-              </Link>
-            </motion.div>
-          </div>
-
-          <div />
-        </div>
-
-        {/* Right: rabbit — desktop */}
-        <motion.div
-          className="hidden lg:block absolute right-0 top-0 w-[64%] h-full pointer-events-none select-none z-10"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: [0, 1, 1, 0] }}
-          transition={{ duration: 12, times: [0, 0.12, 0.88, 1], repeat: Infinity, ease: "easeInOut", delay: 0.3 }}
-        >
-          <div className="absolute inset-y-0 left-0 w-40 bg-gradient-to-r from-[#0B0B0B] to-transparent z-10" />
-          <picture>
-            <source srcSet={SEATED_RABBIT_WEBP} type="image/webp" />
-            <img
-              src={seatedRabbit}
-              alt="Black Rabbit Creative mascot — logo design studio"
-              className={`h-full w-full object-contain mix-blend-lighten`}
-            />
-          </picture>
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_50%,#0B0B0B_92%)] z-10" />
-        </motion.div>
-
-        {/* Rabbit — mobile only, bottom-right corner */}
-        <motion.div
-          className="lg:hidden absolute bottom-0 right-[-30px] w-[220px] sm:w-[280px] pointer-events-none select-none z-10 opacity-30"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: [0, 0.3, 0.3, 0] }}
-          transition={{ duration: 12, times: [0, 0.12, 0.88, 1], repeat: Infinity, ease: "easeInOut", delay: 0.3 }}
-        >
-          <picture>
-            <source srcSet={SEATED_RABBIT_WEBP} type="image/webp" />
-            <img
-              src={seatedRabbit}
-              alt="Black Rabbit Creative mascot — logo design services"
-              className="h-full w-full object-contain mix-blend-lighten"
-            />
-          </picture>
-        </motion.div>
-      </section>
+      <ServiceHero
+        title={<>Logo Design</>}
+        lead={
+          <>
+            <strong className="block text-2xl lg:text-3xl leading-tight mb-3">Distinctive marks built with purpose.</strong>
+            Simple, memorable, and built to last across every medium — from a business card to a billboard.
+          </>
+        }
+        actions={<><Link href="/contact" className="brc-btn">Start a project <ArrowRight size={14} /></Link></>}
+        layout="band"
+        photo="lights"
+        alt="Round metal sculptures lit from inside, against a black night"
+        position="center 48%"
+      >
+        <Scratch mark="06" className="w-[90px] lg:w-[150px] left-[7%] top-[14%]" style={{ transform: "rotate(8deg)" }} />
+      </ServiceHero>
 
       {/* ─── WHAT IT IS + SELECTED WORK ─── */}
       <section className="bg-white text-[#0B0B0B]">
-        <div className="px-6 md:px-14 lg:px-20 py-20 md:py-28 max-w-7xl mx-auto">
+        <div className="px-6 md:px-12 lg:px-16 py-20 md:py-28 max-w-[1312px] mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-start">
 
             {/* Left: copy */}
             <div>
               <motion.h3
                 className="font-black uppercase tracking-[0.07em] leading-[0.95] mb-12"
-                style={{ fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)" }}
+                style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -191,22 +102,22 @@ export default function LogoDesign() {
               </motion.h3>
 
               <motion.div
-                className="grid grid-cols-2 gap-x-10 gap-y-8"
+                className="grid sm:grid-cols-2 gap-x-6 gap-y-6"
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.7, delay: 0.1 }}
               >
-                <p className="text-gray-500">
+                <p className="text-base leading-[1.5]">
                   Not every business is ready for a full brand identity — but that doesn't mean you should settle for generic design. A professionally crafted logo is a smart place to begin.
                 </p>
-                <p className="text-gray-500">
+                <p className="text-base leading-[1.5]">
                   It establishes the tone for your future branding, marketing, and design work — which is why a thoughtful, strategic approach from the start makes a meaningful difference.
                 </p>
-                <p className="text-gray-500">
+                <p className="text-base leading-[1.5]">
                   Your logo is often the first visual touchpoint for your brand. Done well, it creates recognition, builds credibility, and sets the foundation for everything that follows.
                 </p>
-                <p className="text-gray-500">
+                <p className="text-base leading-[1.5]">
                   At Black Rabbit Creative, every logo is designed to be distinctive, versatile, and built to last — combining custom typography, considered color, and refined visual detail.
                 </p>
               </motion.div>
@@ -220,7 +131,7 @@ export default function LogoDesign() {
               >
                 <Link
                   href="/work/monadnock-berries"
-                  className="brc-hit group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#8869fd] hover:text-[#0B0B0B] transition-colors duration-300"
+                  className="brc-hit group inline-flex items-center gap-2 text-base text-[#8869fd] hover:text-[#0B0B0B] transition-colors duration-300"
                 >
                   See a Logo Case Study — Monadnock Berries
                   <ArrowRight size={12} className="group-hover:translate-x-1 transition-transform duration-300" />
@@ -236,9 +147,9 @@ export default function LogoDesign() {
               transition={{ duration: 0.7, delay: 0.15 }}
             >
               <div className="flex items-center justify-between mb-4">
-                <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">Selected Work</span>
-                <span className="text-[10px] uppercase tracking-[0.25em] text-[#0B0B0B]/25 font-mono">
-                  {String(activeSlide + 1).padStart(2, "0")} / {String(logos.length).padStart(2, "0")}
+                <span className="text-base text-[#8869fd]">Selected Work</span>
+                <span className="text-base">
+                  {activeSlide + 1} / {logos.length}
                 </span>
               </div>
 
@@ -272,14 +183,14 @@ export default function LogoDesign() {
                 {/* Prev / Next */}
                 <button
                   onClick={prev}
-                  className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B]/10 bg-white/80 backdrop-blur-sm hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
+                  className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B] bg-white hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
                   aria-label="Previous"
                 >
                   <ChevronLeft size={14} />
                 </button>
                 <button
                   onClick={next}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B]/10 bg-white/80 backdrop-blur-sm hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
+                  className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center border border-[#0B0B0B] bg-white hover:border-[#0B0B0B]/50 hover:text-[#8869fd] text-[#0B0B0B]/40 transition-all duration-300"
                   aria-label="Next"
                 >
                   <ChevronRight size={14} />
@@ -309,8 +220,8 @@ export default function LogoDesign() {
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <span className="text-[10px] uppercase tracking-[0.3em] text-white/55">{logos[activeSlide].name}</span>
-                  <span className="text-[10px] font-mono tracking-[0.15em] text-[#8869fd]">{logos[activeSlide].year}</span>
+                  <span className="text-base">{logos[activeSlide].name}</span>
+                  <span className="text-base text-[#8869fd]">{logos[activeSlide].year}</span>
                 </motion.div>
               </AnimatePresence>
 
@@ -332,7 +243,7 @@ export default function LogoDesign() {
                     aria-current={i === activeSlide ? "true" : undefined}
                   >
                     <span
-                      className={`block rounded-full transition-all duration-300 ${
+                      className={`block transition-all duration-300 ${
                         i === activeSlide
                           ? "w-5 h-1.5 bg-[#0B0B0B]"
                           : "w-1.5 h-1.5 bg-[#0B0B0B]/15 hover:bg-[#0B0B0B]/30"
@@ -348,8 +259,8 @@ export default function LogoDesign() {
       </section>
 
       {/* ─── LOGO PACKAGE ─── */}
-      <section className="bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
-        <div className="max-w-7xl mx-auto">
+      <section className="px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+        <div className="max-w-[1312px] mx-auto">
 
           {/* Section header */}
           <motion.div
@@ -360,12 +271,10 @@ export default function LogoDesign() {
             className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 mb-14 md:mb-20"
           >
             <div className="lg:col-span-5">
-              <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-4">
-                Logo Package
-              </span>
+              <p className="text-lg mb-4">Logo Package</p>
               <h2
                 className="font-black uppercase tracking-[0.07em] leading-[0.95]"
-                style={{ fontSize: "clamp(2.2rem, 4.5vw, 4rem)" }}
+                style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
               >
                 Your Brand's{" "}
                 <em className="not-italic text-[#8869fd]">Starting Point.</em>
@@ -376,7 +285,7 @@ export default function LogoDesign() {
                 A focused three-stage process to get you a strong, ownable logo — without a full brand
                 rebuild. Same thinking we bring to comprehensive projects, scoped to fit a logo.
               </p>
-              <div className="flex items-center gap-6 text-[11px] uppercase tracking-[0.3em] text-white/50">
+              <div className="flex items-center gap-6 text-base">
                 <span>
                   Total Timeframe:{" "}
                   <span className="text-white">4 – 6 weeks</span>
@@ -386,24 +295,21 @@ export default function LogoDesign() {
           </motion.div>
 
           {/* Three stages */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-white/5 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-3 gap-y-10 mb-16 lg:mb-20">
             {[
               {
-                num: "01",
                 title: "Mood Boards",
                 weeks: "2 weeks",
                 body:
                   "We explore 2–3 distinct strategic directions for your brand before any logo sketches happen. Each direction tells a different story about who you are.",
               },
               {
-                num: "02",
                 title: "Logo Design Presentation",
                 weeks: "2 weeks",
                 body:
                   "You'll receive 3 logo variations (full mark, icon, horizontal) in all file formats (AI, PNG, PDF), along with font pairings and color palette guidance. Each presentation includes 2 rounds of revisions.",
               },
               {
-                num: "03",
                 title: "Offboarding",
                 weeks: "1 week",
                 body:
@@ -411,25 +317,18 @@ export default function LogoDesign() {
               },
             ].map((stage, i) => (
               <motion.div
-                key={stage.num}
+                key={stage.title}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.6, delay: i * 0.1 }}
-                className="bg-[#0B0B0B] p-8 md:p-10 flex flex-col gap-4"
+                className="border-t-[3px] border-[#F4F1EA] pt-4 pr-5 flex flex-col gap-4"
               >
-                <div className="flex items-baseline justify-between">
-                  <span className="text-[10px] tracking-[0.3em] text-[#8869fd] font-mono">
-                    Stage {stage.num}
-                  </span>
-                  <span className="text-[10px] uppercase tracking-[0.25em] text-white/40">
-                    {stage.weeks}
-                  </span>
-                </div>
-                <h3 className="text-xl md:text-2xl font-black uppercase tracking-[0.05em] leading-tight">
+                <h3 className="text-[2rem] lg:text-[2.5rem] font-black uppercase">
                   {stage.title}
                 </h3>
-                <p className="text-sm md:text-[15px] leading-relaxed text-white/60">
+                <p className="text-lg font-bold">{stage.weeks}</p>
+                <p className="text-base leading-[1.5]">
                   {stage.body}
                 </p>
               </motion.div>
@@ -445,9 +344,7 @@ export default function LogoDesign() {
               transition={{ duration: 0.6 }}
               className="lg:col-span-7"
             >
-              <p className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
-                What You Get
-              </p>
+              <h3 className="font-black uppercase text-[2.5rem] mb-6">What you get</h3>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3">
                 {[
                   "3 logo variations (full, icon, horizontal)",
@@ -456,8 +353,8 @@ export default function LogoDesign() {
                   "2 revision rounds included",
                   "Ready-to-use brand assets",
                 ].map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm md:text-base text-white/75 leading-relaxed">
-                    <span className="mt-2 h-1.5 w-1.5 rounded-full shrink-0 bg-[#0B0B0B]" />
+                  <li key={item} className="flex items-start gap-3 text-sm md:text-base text-lg leading-[1.5]">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#F4F1EA]" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -469,9 +366,9 @@ export default function LogoDesign() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, delay: 0.15 }}
-              className="lg:col-span-5 border border-white/10 p-6 md:p-8 rounded-sm bg-white/[0.03] flex flex-col gap-5"
+              className="lg:col-span-5 border-t-[3px] border-[#F4F1EA] pt-5 flex flex-col gap-5"
             >
-              <p className="text-sm md:text-[15px] leading-relaxed text-white/70">
+              <p className="text-base leading-[1.5]">
                 This package is perfect if you already know your brand direction and just need a
                 strong, ownable mark. If you need deeper brand strategy first, consider our{" "}
                 <Link
@@ -498,40 +395,13 @@ export default function LogoDesign() {
       <LogoTypes />
 
       {/* ─── OTHER SERVICES ─── */}
-      <section className="bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 pb-10 border-t border-white/5">
-        <div className="max-w-7xl mx-auto">
-          <div className="py-10">
-            <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">Other Services</span>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-white/5">
-            {[
-              { num: "01", label: "Brand Identity Design", to: "/services/brand-identity" },
-              { num: "03", label: "Packaging Design",      to: "/services/packaging-design" },
-              { num: "04", label: "Graphic Design & Illustration", to: "/services/graphic-design" },
-            ].map((s, i) => (
-              <motion.div
-                key={s.num}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.07 }}
-                className="flex flex-col"
-              >
-                <Link
-                  href={s.to}
-                  className="group relative overflow-hidden flex flex-1 items-center justify-between bg-white/[0.04] hover:bg-white/[0.09] px-8 py-10 min-h-[100px] transition-all duration-300"
-                >
-                  <div className="flex items-center gap-5">
-                    <span className="text-[10px] tracking-[0.3em] text-[#8869fd] font-mono">{s.num}</span>
-                    <span className="text-sm font-black uppercase tracking-[0.07em] text-white">{s.label}</span>
-                  </div>
-                  <ArrowUpRight size={16} className="text-white/15 group-hover:text-[#8869fd] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
-                </Link>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <OtherServices
+        items={[
+          { label: "Brand Identity Design", to: "/services/brand-identity" },
+          { label: "Packaging Design", to: "/services/packaging-design" },
+          { label: "Graphic Design & Illustration", to: "/services/graphic-design" },
+        ]}
+      />
     </div>
   );
 }

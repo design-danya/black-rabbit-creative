@@ -1,22 +1,15 @@
 'use client'
-import { motion, AnimatePresence } from "motion/react";
+import { motion } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
+import { OtherServices, ServiceHero } from "../../components/ServiceParts";
 import { SignsItsTime } from "./SignsItsTime";
 import { BrandProcess } from "./BrandProcess";
 import { TouchpointsWheel } from "./TouchpointsWheel";
 import { StateOfBrandChart } from "./StateOfBrandChart";
-import { ArrowRight, ArrowUpRight, Check, ArrowLeft, Clock, DollarSign, Plus, Minus } from "lucide-react";
-import { useState } from "react";
-import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
+import { ArrowRight, Check, Clock, DollarSign } from "lucide-react";
+import { Accordion } from "../../components/Accordion";
 const sketchbookImg = "/assets/64f24a4d091804c95a77a759ece275d2b4458b22.png";
-/**
- * Animated WebP is served where supported; the original GIF stays as the
- * <picture> fallback. Same loop, a fraction of the bytes — these animations
- * bypass next/image entirely, so the source file is what the visitor gets.
- */
-const rabbitImg = "/assets/eed29b13bea1a52313221c289bafae04132dc381.png";
-const RABBIT_WEBP = "/assets/services-rabbit.webp";
 const senseImg = "/assets/eb19e6f509c3380dcf33a87840d5d7aad8341860.png";
 const lobsterMenuImg = "/assets/03f18bfe8e04d5774abf120d1f3fad955b9c299e.png";
 const lobsterHoodieImg = "/assets/3600427455a05045405b90350f411e3023b4f419.png";
@@ -177,120 +170,31 @@ export default function BrandIdentity() {
     canonical: "/services/brand-identity",
   });
 
-  const [openFaq, setOpenFaq] = useState<number | null>(null);
-
   return (
     <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ─── HERO ─── */}
-      <section className="relative min-h-[90vh] overflow-hidden">
-        {/* Clean dark background */}
-        <div className="absolute inset-0 z-0 bg-[#0B0B0B]" />
-
-        {/* Rabbit mascot — right side */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: [0, 0.88, 0.88, 0], y: 0 }}
-          transition={{
-            opacity: {
-              duration: 12,
-              times: [0, 0.12, 0.88, 1],
-              repeat: Infinity,
-              ease: "easeInOut",
-            },
-            y: { duration: 1.2, delay: 0.3, ease: "easeOut" },
-          }}
-          className="hidden md:block absolute top-1/2 -translate-y-1/2 md:right-[-160px] lg:right-[-180px] z-10 md:w-[800px] lg:w-[1000px] pointer-events-none select-none"
-        >
-          <div
-            style={{
-              maskImage: "radial-gradient(ellipse 70% 85% at 60% 50%, black 42%, transparent 75%)",
-              WebkitMaskImage: "radial-gradient(ellipse 70% 85% at 60% 50%, black 42%, transparent 75%)",
-            }}
-          >
-            <picture>
-              <source srcSet={RABBIT_WEBP} type="image/webp" />
-              <img
-                src={rabbitImg}
-                alt="Black Rabbit Creative mascot — brand identity design studio"
-                className="w-full h-auto object-contain"
-              />
-            </picture>
-          </div>
-        </motion.div>
-
-        {/* Content: aligned to same grid as sections below */}
-        <div className="relative z-20 max-w-7xl mx-auto px-6 md:px-16 lg:px-24 min-h-[90vh] flex flex-col justify-between pt-28 pb-20">
-
-          {/* Back link */}
-          <motion.div
-            initial={{ opacity: 0, x: -10 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            <Link
-              href="/services"
-              className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
-            >
-              <ArrowLeft size={12} /> All Services
-            </Link>
-          </motion.div>
-
-          {/* Hero copy — left half */}
-          <div className="lg:max-w-[44%]">
-            <motion.span
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-8"
-            >
-              Service — 01
-            </motion.span>
-
-            <motion.h1
-              initial={{ opacity: 0, y: 40 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.9, delay: 0.2, ease: "easeOut" }}
-              className="font-black uppercase tracking-[0.07em] leading-[0.9] mb-10"
-              style={{ fontSize: "clamp(2.6rem, 6vw, 6.5rem)" }}
-            >
-              Brand{" "}
-              <em className="not-italic text-[#8869fd]">Identity</em>
-              <br />
-              Design
-            </motion.h1>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.4 }}
-              className="flex flex-col gap-8"
-            >
-              <p className="text-gray-400 text-base leading-relaxed">
-                A complete brand system built from insight to execution — the
-                strategic foundation and visual language your business needs to
-                own its space.
-              </p>
-              <div>
-                <Link
-                  href="/contact"
-                  className="group brc-btn"
-                >
-                  <span className="relative z-10 flex items-center gap-3">
-                    Start a project <ArrowRight size={14} />
-                  </span>
-                </Link>
-              </div>
-            </motion.div>
-          </div>
-
-          <div />
-        </div>
-      </section>
+      <ServiceHero
+        title={<>Brand<br />Identity<br />Design</>}
+        lead="A complete brand system built from insight to execution — the strategic foundation and visual language your business needs to own its space."
+        actions={<><Link href="/contact" className="brc-btn">Start a project <ArrowRight size={14} /></Link></>}
+        photo="fountain"
+        alt="A granite sculpture on the waterfront at night, under a full moon"
+        position="62% 45%"
+      >
+        <img
+          src="/assets/brand/ear-tag-08-marker.webp"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          className="pointer-events-none absolute h-auto w-[clamp(100px,13vw,190px)] left-[7%] bottom-[8%]"
+          style={{ transform: "rotate(-8deg)" }}
+        />
+      </ServiceHero>
 
       {/* ─── WHAT IT IS ─── */}
-      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-16 md:py-[90px]">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-center">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+        <div className="max-w-[1312px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-center">
           <motion.div
             className="lg:col-span-5"
             initial={{ opacity: 0, y: 30 }}
@@ -298,24 +202,21 @@ export default function BrandIdentity() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-10">
-              What It Is
-            </span>
             <h2
               className="font-black uppercase tracking-[0.07em] leading-[1.0] mb-8"
-              style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)" }}
+              style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               More than a logo.
               <br />A complete{" "}
               <em className="not-italic text-[#8869fd]">system.</em>
             </h2>
-            <p className="text-gray-500 leading-[1.9] mb-6">
+            <p className="text-lg leading-[1.5] mb-6">
               Your brand identity is the sum of every visual and verbal signal
               your business sends to the world. Done well, it works quietly and
               powerfully — building recognition, trust, and desirability over
               time.
             </p>
-            <p className="text-gray-500 leading-[1.9]">
+            <p className="text-lg leading-[1.5]">
               We create brand identities that are not just beautiful, but
               strategically engineered — designed to communicate the right
               things to the right people, and to endure.
@@ -384,10 +285,10 @@ export default function BrandIdentity() {
 
               {/* Label */}
               <div className="flex items-center justify-between pt-1">
-                <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">
+                <span className="text-base text-[#8869fd]">
                   Lobster Lab 2025
                 </span>
-                <span className="text-[11px] uppercase tracking-[0.25em] text-[#0B0B0B]/30">
+                <span className="text-base">
                   Brand Identity
                 </span>
               </div>
@@ -397,8 +298,8 @@ export default function BrandIdentity() {
       </section>
 
       {/* ─── PROCESS / PACKAGES ─── */}
-      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-16 md:py-[90px] border-t border-[#0B0B0B]/10">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-16 py-20 lg:py-28 border-t border-[#0B0B0B]">
+        <div className="max-w-[1312px] mx-auto">
 
           {/* Header */}
           <motion.div
@@ -408,12 +309,9 @@ export default function BrandIdentity() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
-              The Process
-            </span>
             <h2
               className="font-black uppercase tracking-[0.07em] leading-[0.95] max-w-2xl"
-              style={{ fontSize: "clamp(2.2rem, 4vw, 3.5rem)" }}
+              style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               How we{" "}
               <em className="not-italic text-[#8869fd]">get there.</em>
@@ -433,7 +331,7 @@ export default function BrandIdentity() {
               >
                 {/* Recommended badge */}
                 {pkg.recommended && (
-                  <span className="absolute top-8 right-8 md:top-12 md:right-12 text-[10px] uppercase tracking-[0.25em] text-[#8869fd] border border-[#0B0B0B]/40 px-3 py-1">
+                  <span className="absolute top-8 right-8 md:top-12 md:right-12 text-[13px] uppercase border border-[#F4F1EA] px-3 py-1">
                     Most Popular
                   </span>
                 )}
@@ -442,21 +340,21 @@ export default function BrandIdentity() {
                 <div className="mb-8 pr-0 md:pr-28">
                   <h3
                     className="font-black uppercase tracking-[0.07em] leading-[1.0] mb-3"
-                    style={{ fontSize: "clamp(1.4rem, 2vw, 1.9rem)" }}
+                    style={{ fontSize: "clamp(2.25rem, 3.6vw, 3.25rem)", lineHeight: 0.95 }}
                   >
                     {pkg.label}
                   </h3>
-                  <p className="text-sm leading-relaxed text-gray-400">
+                  <p className="text-base leading-[1.5]">
                     {pkg.tagline}
                   </p>
                 </div>
 
                 {/* Meta: timeline + investment */}
-                <div className="flex gap-6 mb-10 pb-10 border-b border-white/10">
+                <div className="flex gap-6 mb-10 pb-10 border-b border-[#F4F1EA]">
                   <div className="flex items-center gap-2">
                     <Clock size={13} className="text-[#8869fd] shrink-0" />
                     <div>
-                      <p className="text-[10px] uppercase tracking-[0.2em] mb-0.5 text-gray-500">
+                      <p className="text-base mb-0.5">
                         Timeline
                       </p>
                       <p className="text-sm font-bold uppercase tracking-[0.04em] text-white">
@@ -467,7 +365,7 @@ export default function BrandIdentity() {
                   <div className="flex items-center gap-2">
                     <DollarSign size={13} className="text-[#8869fd] shrink-0" />
                     <div>
-                      <p className="text-[10px] uppercase tracking-[0.2em] mb-0.5 text-gray-500">
+                      <p className="text-base mb-0.5">
                         Investment
                       </p>
                       <p className="text-sm font-bold uppercase tracking-[0.04em] text-white">
@@ -479,58 +377,55 @@ export default function BrandIdentity() {
 
                 {/* Process steps */}
                 <div className="mb-10">
-                  <p className="text-[10px] uppercase tracking-[0.3em] mb-6 text-gray-500">
+                  <p className="text-base mb-6">
                     {pkg.processLabel}
                   </p>
                   <div className="space-y-0">
                     {pkg.process.map((step) => (
                       <div
                         key={step.num}
-                        className="flex gap-5 py-5 border-t border-white/10"
+                        className="flex gap-5 py-5 border-t border-[#F4F1EA]"
                       >
-                        <span className="text-[#8869fd] text-xs font-mono tracking-[0.2em] shrink-0 mt-0.5 w-4">
-                          {step.num}
-                        </span>
                         <div>
                           <p className="text-sm font-bold uppercase tracking-[0.06em] mb-1 text-white">
                             {step.title}
                             {step.when ? (
-                              <span className="ml-2 font-normal normal-case tracking-normal text-xs text-gray-500">
+                              <span className="ml-2 font-normal normal-case text-base">
                                 {step.when}
                               </span>
                             ) : null}
                           </p>
-                          <p className="text-xs leading-relaxed text-gray-500">
+                          <p className="text-base leading-[1.5]">
                             {step.desc}
                           </p>
                         </div>
                       </div>
                     ))}
-                    <div className="border-t border-white/10" />
+                    <div className="border-t border-[#F4F1EA]" />
                   </div>
-                  <p className="text-xs leading-relaxed text-gray-500 mt-5">
+                  <p className="text-base leading-[1.5] mt-5">
                     {pkg.scopeNote}
                   </p>
                 </div>
 
                 {/* Deliverables */}
                 <div className="mb-10 flex-grow">
-                  <p className="text-[10px] uppercase tracking-[0.3em] mb-6 text-gray-500">
+                  <p className="text-base mb-6">
                     What You Get
                   </p>
                   <ul className="space-y-3">
                     {pkg.deliverables.map((item) => (
                       <li key={item} className="flex items-start gap-3">
                         <Check size={13} className="text-[#8869fd] shrink-0 mt-0.5" />
-                        <span className="text-sm leading-snug text-gray-300">
+                        <span className="text-base leading-[1.5]">
                           {item}
                         </span>
                       </li>
                     ))}
                   </ul>
-                  <div className="mt-8 pt-6 border-t border-white/10 space-y-3">
+                  <div className="mt-8 pt-6 border-t border-[#F4F1EA] space-y-3">
                     {pkg.notes.map((note) => (
-                      <p key={note} className="text-xs leading-relaxed text-gray-500">
+                      <p key={note} className="text-base leading-[1.5]">
                         {note}
                       </p>
                     ))}
@@ -541,7 +436,7 @@ export default function BrandIdentity() {
                 {pkg.example && (
                   <Link
                     href={pkg.example.href}
-                    className="brc-hit group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[#8869fd] hover:text-white transition-colors duration-300 mb-4 mt-auto"
+                    className="brc-hit group inline-flex items-center gap-2 text-base text-[#8869fd] hover:text-white transition-colors duration-300 mb-4 mt-auto"
                   >
                     {pkg.example.label}
                     <ArrowRight
@@ -568,8 +463,8 @@ export default function BrandIdentity() {
       </section>
 
       {/* ─── FAQ ─── */}
-      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-[4.32rem] md:py-[5.76rem] border-t border-white/5">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24">
+      <section className="px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+        <div className="max-w-[1312px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24">
           <motion.div
             className="lg:col-span-4"
             initial={{ opacity: 0, y: 20 }}
@@ -577,60 +472,17 @@ export default function BrandIdentity() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-10">
-              FAQ
-            </span>
             <h2
               className="font-black uppercase tracking-[0.07em] leading-[1.0]"
-              style={{ fontSize: "clamp(2rem, 3vw, 2.8rem)" }}
+              style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Common{" "}
               <em className="not-italic text-[#8869fd]">questions.</em>
             </h2>
           </motion.div>
 
-          <div className="lg:col-span-8 space-y-0 border-t border-white/10">
-            {faqs.map((faq, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.07, duration: 0.5 }}
-                className="border-b border-white/10"
-              >
-                <button
-                  onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  className="w-full flex items-center justify-between gap-6 py-7 text-left group"
-                >
-                  <span className="text-sm font-bold uppercase tracking-[0.07em] text-white group-hover:text-[#8869fd] transition-colors duration-300">
-                    {faq.q}
-                  </span>
-                  <span className="shrink-0 w-7 h-7 flex items-center justify-center border border-white/15 group-hover:border-[#0B0B0B]/50 transition-colors duration-300">
-                    {openFaq === i
-                      ? <Minus size={12} className="text-[#8869fd]" />
-                      : <Plus size={12} className="text-white/50 group-hover:text-[#8869fd]" />
-                    }
-                  </span>
-                </button>
-                <AnimatePresence initial={false}>
-                  {openFaq === i && (
-                    <motion.div
-                      key="answer"
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.35, ease: "easeInOut" }}
-                      className="overflow-hidden"
-                    >
-                      <p className="text-gray-500 text-sm leading-[1.9] pb-7 pr-4 md:pr-12">
-                        {faq.a}
-                      </p>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </motion.div>
-            ))}
+          <div className="lg:col-span-8">
+            <Accordion items={faqs} idPrefix="brand-identity-faq" />
           </div>
         </div>
       </section>
@@ -642,58 +494,13 @@ export default function BrandIdentity() {
       <StateOfBrandChart />
 
       {/* ─── OTHER SERVICES ─── */}
-      <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 pb-8">
-        <div className="max-w-7xl mx-auto">
-          <motion.div
-            className="mb-6"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-          >
-            <h2
-              className="font-black uppercase tracking-[0.07em]"
-              style={{ fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)" }}
-            >
-              Other Services
-            </h2>
-          </motion.div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-white/5">
-            {[
-              { num: "02", label: "Logo Design", to: "/services/logo-design" },
-              { num: "03", label: "Packaging Design", to: "/services/packaging-design" },
-              { num: "04", label: "Graphic Design & Illustration", to: "/services/graphic-design" },
-            ].map((s, i) => (
-              <motion.div
-                key={s.num}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.07 }}
-                className="flex flex-col"
-              >
-                <Link
-                  href={s.to}
-                  className="group relative overflow-hidden flex flex-1 items-center justify-between bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 px-8 py-10 min-h-[100px] transition-all duration-300 shadow-[0_0_15px_rgba(255,255,255,0.05)]"
-                >
-                  <div className="relative z-10 flex items-center gap-5">
-                    <span className="text-[11px] tracking-[0.25em] text-[#8869fd] font-mono">
-                      {s.num}
-                    </span>
-                    <span className="text-base font-black uppercase tracking-[0.07em] text-white transition-colors duration-300">
-                      {s.label}
-                    </span>
-                  </div>
-                  <ArrowUpRight
-                    size={18}
-                    className="relative z-10 text-white/20 group-hover:text-[#8869fd] group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-300"
-                  />
-                </Link>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <OtherServices
+        items={[
+          { label: "Logo Design", to: "/services/logo-design" },
+          { label: "Packaging Design", to: "/services/packaging-design" },
+          { label: "Graphic Design & Illustration", to: "/services/graphic-design" },
+        ]}
+      />
     </div>
   );
 }

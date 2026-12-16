@@ -2,15 +2,8 @@
 import { motion, AnimatePresence } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Check, X, ZoomIn } from "lucide-react";
-const rabbitImg = "/assets/eed29b13bea1a52313221c289bafae04132dc381.png";
-/**
- * Animated WebP is served where supported; the original GIF stays as the
- * <picture> fallback. Same loop, a fraction of the bytes — these animations
- * bypass next/image entirely, so the source file is what the visitor gets.
- */
-const carrotRabbitImg = "/assets/199e77e547416bd57486c1a74cb2584cf537aa6f.png";
-const CARROT_RABBIT_WEBP = "/assets/packaging-carrot-rabbit.webp";
+import { OtherServices, ServiceHero } from "../../components/ServiceParts";
+import { ArrowLeft, ArrowRight, Check, X, ZoomIn } from "lucide-react";
 const canImg = "/assets/50e23837cf920f2e5faee0e0a19273c2909f747d.png";
 const sequoiaFlatImg = "/assets/b7de3e886507c7e33eb8252454dbcec51cdc2204.png";
 const sequoiaPeachBoxImg = "/assets/7cc4ef53f0c695cab640f42b7d8c6b0c3607ef03.png";
@@ -130,105 +123,27 @@ export default function PackagingDesign() {
     <div className="bg-[#0B0B0B] text-white min-h-screen">
 
       {/* ─── HERO ─── */}
-      <section className="relative min-h-[90vh] overflow-hidden">
-        <div className="absolute inset-0 z-0 bg-[#0B0B0B]" />
-
-        {/* Rabbit mascot — behind content */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: [0, 0.88, 0.88, 0] }}
-          transition={{
-            duration: 12,
-            times: [0, 0.12, 0.88, 1],
-            repeat: Infinity,
-            ease: "easeInOut",
-            delay: 0.4,
-          }}
-          className="hidden lg:block absolute top-1/2 -translate-y-1/2 right-[-220px] z-[1] w-[900px] pointer-events-none select-none"
-        >
-          <picture>
-            <source srcSet={CARROT_RABBIT_WEBP} type="image/webp" />
-            <img
-              src={carrotRabbitImg}
-              alt="Black Rabbit Creative mascot — packaging design studio"
-              className="w-full h-auto object-contain"
-            />
-          </picture>
-        </motion.div>
-
-        {/* Content */}
-        <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-16 lg:px-24 min-h-[90vh] flex flex-col justify-between pt-28 pb-20">
-
-          {/* Back link */}
-          <motion.div
-            initial={{ opacity: 0, x: -10 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            <Link
-              href="/services"
-              className="brc-hit inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/40 hover:text-[#8869fd] transition-colors duration-300"
-            >
-              <ArrowLeft size={12} /> All Services
-            </Link>
-          </motion.div>
-
-          {/* Hero — two columns */}
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
-            {/* Copy — left */}
-            <div className="w-full lg:max-w-[48%]">
-              <motion.span
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-8"
-              >
-                Service — 03
-              </motion.span>
-
-              <motion.h1
-                initial={{ opacity: 0, y: 40 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.9, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-                className="font-black uppercase tracking-[0.07em] leading-[0.9] mb-10"
-                style={{ fontSize: "clamp(2.6rem, 6vw, 6.5rem)" }}
-              >
-                Packaging{" "}
-                <em className="not-italic text-[#8869fd]">Design</em>
-              </motion.h1>
-
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.7, delay: 0.4 }}
-                className="flex flex-col gap-8"
-              >
-                <p className="text-gray-400 leading-relaxed" style={{ fontSize: "clamp(0.9rem, 1.1vw, 1.05rem)" }}>
-                  Packaging designed to stand out — and sell.
-                </p>
-                <div>
-                  <Link
-                    href="/contact"
-                    className="group brc-btn"
-                  >
-                    <span className="relative z-10 flex items-center gap-3">
-                      Start a project <ArrowRight size={14} />
-                    </span>
-                  </Link>
-                </div>
-              </motion.div>
-            </div>
-
-            {/* Rabbit — right, absolutely positioned */}
-          </div>
-
-          <div />
-        </div>
-      </section>
+      <ServiceHero
+        title={<>Packaging<br />Design</>}
+        lead="Packaging designed to stand out — and sell."
+        actions={<><Link href="/contact" className="brc-btn">Start a project <ArrowRight size={14} /></Link></>}
+        photo="pool"
+        alt="A lit fountain in an empty square at night"
+        position="center 52%"
+      >
+        <img
+          src="/assets/brand/ear-tag-11-marker.webp"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          className="pointer-events-none absolute h-auto w-[clamp(100px,13vw,190px)] right-[8%] bottom-[8%]"
+          style={{ transform: "rotate(7deg)" }}
+        />
+      </ServiceHero>
 
       {/* ─── INTRO ─── */}
-      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-center">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+        <div className="max-w-[1312px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-center">
 
           {/* Left: copy */}
           <motion.div
@@ -238,20 +153,17 @@ export default function PackagingDesign() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-10">
-              What It Is
-            </span>
             <h2
               className="font-black uppercase tracking-[0.07em] leading-[1.0] mb-8"
-              style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)" }}
+              style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Seconds to{" "}
               <em className="not-italic text-[#8869fd]">impress.</em>
             </h2>
-            <p className="text-gray-500 leading-[1.9] mb-6">
+            <p className="text-lg leading-[1.5] mb-6">
               In competitive retail environments, packaging has seconds to make an impression. Strong packaging doesn't just look good — it communicates clearly, builds trust, and helps your product stand apart on crowded shelves.
             </p>
-            <p className="text-gray-500 leading-[1.9]">
+            <p className="text-lg leading-[1.5]">
               At Black Rabbit Creative, packaging is approached strategically and thoughtfully. Every design balances visual impact with real-world functionality, ensuring your product not only catches attention but holds it.
             </p>
           </motion.div>
@@ -275,8 +187,8 @@ export default function PackagingDesign() {
                 </div>
                 {/* Caption */}
                 <div className="flex items-center justify-between bg-[#0B0B0B] px-5 py-3.5">
-                  <span className="text-[10px] uppercase tracking-[0.3em] text-white/55">Granite Roots Brewing</span>
-                  <span className="text-[10px] font-mono tracking-[0.15em] text-[#8869fd]">GDUSA 2025</span>
+                  <span className="text-base">Granite Roots Brewing</span>
+                  <span className="text-base text-[#8869fd]">GDUSA 2025</span>
                 </div>
               </div>
             </div>
@@ -285,8 +197,8 @@ export default function PackagingDesign() {
       </section>
 
       {/* ─── FOCUS + SERVICES INCLUDE ─── */}
-      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#0B0B0B]/8">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-16 py-20 lg:py-28 border-t border-[#0B0B0B]">
+        <div className="max-w-[1312px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
 
           {/* What We Focus On */}
           <motion.div
@@ -295,17 +207,14 @@ export default function PackagingDesign() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-10">
-              What We Focus On
-            </span>
             <h3
               className="font-black uppercase tracking-[0.07em] leading-[1.0] mb-10"
-              style={{ fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)" }}
+              style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Design that{" "}
               <em className="not-italic text-[#8869fd]">works.</em>
             </h3>
-            <p className="text-gray-500 leading-[1.9] mb-8">
+            <p className="text-lg leading-[1.5] mb-8">
               We design packaging that is:
             </p>
             <ul className="space-y-4 mb-8">
@@ -319,11 +228,11 @@ export default function PackagingDesign() {
                   transition={{ delay: i * 0.07, duration: 0.5 }}
                 >
                   <Check size={13} className="text-[#8869fd] shrink-0 mt-0.5" />
-                  <span className="text-[#0B0B0B] text-sm leading-snug">{point}</span>
+                  <span className="text-[#0B0B0B] text-base leading-[1.5]">{point}</span>
                 </motion.li>
               ))}
             </ul>
-            <p className="text-gray-500 leading-[1.9] text-sm">
+            <p className="text-lg leading-[1.5]">
               Whether you're launching a new product or refining an existing line, the goal is the same: packaging that works as hard as your product does.
             </p>
           </motion.div>
@@ -338,23 +247,18 @@ export default function PackagingDesign() {
               viewport={{ once: true }}
               transition={{ duration: 0.7, delay: 0.1 }}
             >
-              <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-8">
-                Services Include
-              </span>
-              <div className="space-y-0 border-t border-[#0B0B0B]/8">
+              <h3 className="font-black uppercase text-[2.5rem] mb-6">Services Include</h3>
+              <div className="space-y-0 border-t border-[#0B0B0B]">
                 {services.map((item, i) => (
                   <motion.div
                     key={i}
-                    className="flex items-center gap-4 py-4 border-b border-[#0B0B0B]/8"
+                    className="flex items-center gap-4 py-4 border-b border-[#0B0B0B]"
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     viewport={{ once: true }}
                     transition={{ delay: i * 0.05, duration: 0.4 }}
                   >
-                    <span className="text-[9px] font-mono text-[#8869fd] shrink-0">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <span className="text-sm text-[#0B0B0B]/80">{item}</span>
+                    <span className="text-lg leading-snug">{item}</span>
                   </motion.div>
                 ))}
               </div>
@@ -367,23 +271,12 @@ export default function PackagingDesign() {
               viewport={{ once: true }}
               transition={{ duration: 0.7, delay: 0.2 }}
             >
-              <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-8">
-                Best Fit Clients
-              </span>
-              <div className="flex flex-wrap gap-2">
-                {bestFit.map((item, i) => (
-                  <motion.span
-                    key={i}
-                    className="inline-block px-4 py-2 text-[11px] uppercase tracking-[0.12em] border border-[#0B0B0B]/12 text-[#0B0B0B]/60 hover:border-[#0B0B0B]/40 hover:text-[#8869fd] transition-colors duration-300"
-                    initial={{ opacity: 0, scale: 0.95 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: i * 0.06, duration: 0.4 }}
-                  >
-                    {item}
-                  </motion.span>
-                ))}
-              </div>
+              <h3 className="font-black uppercase text-[2.5rem] mb-6">Best Fit Clients</h3>
+              <ul className="">
+              {bestFit.map((item) => (
+                <li key={item} className="border-t border-[#0B0B0B] py-3 text-lg leading-snug">{item}</li>
+              ))}
+            </ul>
             </motion.div>
 
           </div>
@@ -391,8 +284,8 @@ export default function PackagingDesign() {
       </section>
 
       {/* ─── SELECTED WORK ─── */}
-      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-white/5">
-        <div className="max-w-7xl mx-auto">
+      <section className="px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+        <div className="max-w-[1312px] mx-auto">
 
           <motion.div
             className="mb-16"
@@ -401,12 +294,9 @@ export default function PackagingDesign() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
-              Selected Work
-            </span>
             <h2
               className="font-black uppercase tracking-[0.07em] leading-[0.95]"
-              style={{ fontSize: "clamp(2.2rem, 4vw, 3.5rem)" }}
+              style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Packaging in{" "}
               <em className="not-italic text-[#8869fd]">the wild.</em>
@@ -436,14 +326,14 @@ export default function PackagingDesign() {
                     <ZoomIn size={20} className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   </div>
                   {item.award && (
-                    <div className="absolute top-2 left-2 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-1 border border-[#0B0B0B]/50">
-                      <span className="text-[8px] uppercase tracking-[0.2em] text-[#8869fd]">GDUSA 2025</span>
+                    <div className="absolute top-2 left-2 bg-[#0B0B0B]/90  px-2 py-1 border border-[#0B0B0B]/50">
+                      <span className="text-base text-[#8869fd]">GDUSA 2025</span>
                     </div>
                   )}
                 </div>
-                <div className="flex items-center justify-between bg-[#0B0B0B] px-3 py-2.5 border-t border-white/5">
-                  <span className="text-[9px] uppercase tracking-[0.25em] text-white/50 truncate">{item.name}</span>
-                  <span className="text-[9px] font-mono tracking-[0.1em] text-[#8869fd] shrink-0 ml-1">{item.label}</span>
+                <div className="flex items-center justify-between bg-[#0B0B0B] px-3 py-2.5 border-t border-[#F4F1EA]">
+                  <span className="text-base truncate">{item.name}</span>
+                  <span className="text-base text-[#8869fd] shrink-0 ml-1">{item.label}</span>
                 </div>
               </motion.div>
             ))}
@@ -507,9 +397,9 @@ export default function PackagingDesign() {
                   className="max-h-[80vh] max-w-full object-contain"
                 />
               </div>
-              <div className="flex items-center justify-between w-full bg-[#0B0B0B] px-5 py-3 border-t border-white/5 mt-0">
-                <span className="text-[10px] uppercase tracking-[0.3em] text-white/55">{workItems[lightbox].name}</span>
-                <span className="text-[10px] font-mono tracking-[0.15em] text-[#8869fd]">{workItems[lightbox].label}</span>
+              <div className="flex items-center justify-between w-full bg-[#0B0B0B] px-5 py-3 border-t border-[#F4F1EA] mt-0">
+                <span className="text-base">{workItems[lightbox].name}</span>
+                <span className="text-base text-[#8869fd]">{workItems[lightbox].label}</span>
               </div>
               <div className="hidden lg:flex flex-wrap justify-center mt-2">
                 {workItems.map((_, i) => (
@@ -530,8 +420,8 @@ export default function PackagingDesign() {
       </AnimatePresence>
 
       {/* ─── OUR APPROACH ─── */}
-      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-[#0B0B0B]/8">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-start">
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-16 py-20 lg:py-28 border-t border-[#0B0B0B]">
+        <div className="max-w-[1312px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-start">
 
           <motion.div
             className="lg:col-span-5"
@@ -540,12 +430,9 @@ export default function PackagingDesign() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-10">
-              Our Approach
-            </span>
             <h2
               className="font-black uppercase tracking-[0.07em] leading-[1.0] mb-8"
-              style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)" }}
+              style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}
             >
               Strategy first,{" "}
               <em className="not-italic text-[#8869fd]">always.</em>
@@ -559,46 +446,41 @@ export default function PackagingDesign() {
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.15 }}
           >
-            <div className="space-y-0 border-t border-[#0B0B0B]/8 mt-2">
+            <div className="space-y-0 border-t border-[#0B0B0B] mt-2">
               {[
                 {
-                  num: "01",
                   title: "Understand",
                   desc: "Every packaging project begins with understanding your product, audience, and retail environment.",
                 },
                 {
-                  num: "02",
                   title: "Concept",
                   desc: "We develop design concepts that balance shelf impact with clarity and brand cohesion.",
                 },
                 {
-                  num: "03",
                   title: "Refine",
                   desc: "Iterative refinement ensures the design works at every scale — from thumbnail to shelf.",
                 },
                 {
-                  num: "04",
                   title: "Deliver",
                   desc: "Print-ready files, prepress checks, and production support — ready for the real world.",
                 },
               ].map((step, i) => (
                 <motion.div
-                  key={step.num}
-                  className="flex gap-8 py-8 border-b border-[#0B0B0B]/8"
+                  key={step.title}
+                  className="flex gap-8 py-8 border-b border-[#0B0B0B]"
                   initial={{ opacity: 0, x: 16 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.08, duration: 0.5 }}
                 >
-                  <span className="text-[10px] font-mono text-[#8869fd] shrink-0 pt-0.5 w-6">{step.num}</span>
                   <div>
-                    <p className="text-sm font-black uppercase tracking-[0.07em] mb-2 text-[#0B0B0B]">{step.title}</p>
-                    <p className="text-sm text-gray-500 leading-[1.8]">{step.desc}</p>
+                    <h3 className="text-[2rem] font-black uppercase mb-2">{step.title}</h3>
+                    <p className="text-sm text-lg leading-[1.5]">{step.desc}</p>
                   </div>
                 </motion.div>
               ))}
             </div>
-            <p className="text-gray-400 leading-[1.9] text-sm mt-8">
+            <p className="text-lg leading-[1.5] mt-8">
               The result is packaging that feels intentional, distinctive, and ready for the real world.
             </p>
           </motion.div>
@@ -606,8 +488,8 @@ export default function PackagingDesign() {
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="bg-[#0B0B0B] px-6 md:px-16 lg:px-24 py-24 md:py-32 border-t border-white/5">
-        <div className="max-w-7xl mx-auto">
+      <section className="px-6 md:px-12 lg:px-16 py-24 lg:py-32">
+        <div className="max-w-[1312px] mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -616,19 +498,17 @@ export default function PackagingDesign() {
             className="flex flex-col lg:flex-row lg:items-end justify-between gap-12"
           >
             <div>
-              <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-8">
-                Ready to begin?
-              </span>
+              <p className="text-lg mb-4">Ready to begin?</p>
               <h2
                 className="font-black uppercase tracking-[0.07em] leading-[0.92]"
-                style={{ fontSize: "clamp(2.6rem, 5.5vw, 5.5rem)" }}
+                style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}
               >
                 Elevate your<br />
                 <em className="not-italic text-[#8869fd]">packaging.</em>
               </h2>
             </div>
             <div className="flex flex-col items-start lg:items-end gap-4 shrink-0">
-              <p className="text-gray-500 text-sm leading-[1.8] max-w-sm lg:text-right">
+              <p className="text-lg leading-[1.5] max-w-sm lg:text-right">
                 Let's create something your customers can't ignore.
               </p>
               <Link
@@ -645,40 +525,13 @@ export default function PackagingDesign() {
       </section>
 
       {/* ─── OTHER SERVICES ─── */}
-      <section className="bg-[#0B0B0B] text-white px-6 md:px-16 lg:px-24 pb-10 border-t border-white/5">
-        <div className="max-w-7xl mx-auto">
-          <div className="py-10">
-            <span className="text-[11px] uppercase tracking-[0.35em] text-[#8869fd]">Other Services</span>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-white/5">
-            {[
-              { num: "01", label: "Brand Identity Design", to: "/services/brand-identity" },
-              { num: "02", label: "Logo Design", to: "/services/logo-design" },
-              { num: "04", label: "Graphic Design & Illustration", to: "/services/graphic-design" },
-            ].map((s, i) => (
-              <motion.div
-                key={s.num}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.07 }}
-                className="flex flex-col"
-              >
-                <Link
-                  href={s.to}
-                  className="group relative overflow-hidden flex flex-1 items-center justify-between bg-white/[0.04] hover:bg-white/[0.09] px-8 py-10 min-h-[100px] transition-all duration-300"
-                >
-                  <div className="flex items-center gap-5">
-                    <span className="text-[10px] tracking-[0.3em] text-[#8869fd] font-mono">{s.num}</span>
-                    <span className="text-sm font-black uppercase tracking-[0.07em] text-white">{s.label}</span>
-                  </div>
-                  <ArrowUpRight size={16} className="text-white/15 group-hover:text-[#8869fd] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
-                </Link>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <OtherServices
+        items={[
+          { label: "Brand Identity Design", to: "/services/brand-identity" },
+          { label: "Logo Design", to: "/services/logo-design" },
+          { label: "Graphic Design & Illustration", to: "/services/graphic-design" },
+        ]}
+      />
     </div>
   );
 }
