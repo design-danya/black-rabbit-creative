@@ -285,7 +285,17 @@ body {
    The overlay sits inside the same radial mask as the rabbit, so it fades
    out exactly where the rabbit does. The GIF itself is untouched.
    ======================================================================== */
-.brc-grained { position: relative; }
+.brc-grained {
+  position: relative;
+  /* The radial mask on this container makes it an isolated stacking context,
+     so the overlay below blends against a TRANSPARENT backdrop rather than
+     against the page. multiply against transparent returns the source, so the
+     light grain rendered as a near-white fill and threw bright elliptical
+     halos above and below the rabbit. Giving the container the Ink it sits on
+     gives the multiply something real to work against: Ink stays Ink, and only
+     the rabbit's light pixels take the grain. */
+  background-color: #0B0B0B;
+}
 .brc-grained::after {
   content: "";
   position: absolute;
