@@ -49,9 +49,9 @@ export default function Collaborators() {
               Boynton Waldron Doleac Woodman &amp; Scott, P.A.
             </p>
             <div className="border-t-[3px] border-[#0B0B0B] pt-4 mb-8">
-              <h3 className="font-black uppercase text-[2rem] leading-none mb-3">What Kristy does</h3>
+              <h3 className="font-black uppercase text-[2rem] leading-none mb-3">What she does</h3>
               <p className="text-lg leading-[1.5]">
-                Kristy&rsquo;s practice focuses on trademark, copyright and intellectual property: helping businesses, entrepreneurs and creators protect their names, logos and creative work.
+                Her practice focuses on trademark, copyright and intellectual property: helping businesses, entrepreneurs and creators protect their names, logos and creative work.
               </p>
             </div>
             <div className="border-t-[3px] border-[#0B0B0B] pt-4 mb-8">
@@ -63,7 +63,7 @@ export default function Collaborators() {
             <div className="border-t-[3px] border-[#0B0B0B] pt-4 mb-10">
               <h3 className="font-black uppercase text-[2rem] leading-none mb-3">How it works</h3>
               <p className="text-lg leading-[1.5]">
-                Tell me you&rsquo;d like to talk and I&rsquo;ll introduce you by email. Kristy works independently of my studio. You&rsquo;d hire and pay Kristy directly, no referral fee changes hands, and you&rsquo;re free to choose any attorney, or none.
+                Tell me you&rsquo;d like to talk and I&rsquo;ll introduce you by email. She works independently of my studio. You&rsquo;d hire and pay her directly, no referral fee changes hands, and you&rsquo;re free to choose any attorney, or none.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-x-10 gap-y-8">
