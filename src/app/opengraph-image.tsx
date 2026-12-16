@@ -7,25 +7,37 @@ import { join } from 'node:path'
  * LinkedIn, Slack, Facebook, etc. Applies site-wide via Next's file
  * convention; a page can still override it per route.
  *
- * Uses the real wordmark and real typeface rather than approximating them:
- * Satori has no access to the browser's fonts or to next/font, so Poppins is
- * read from src/assets/og and handed in explicitly, and the wordmark is
- * inlined as a data URI. Both are kept out of public/assets so they aren't
- * stored in Git LFS — this route reads them off disk at build time.
+ * On type: Satori rasterises this on the server, so it cannot reach the
+ * Adobe kit the live site uses, and Vinila and Forma are licensed for the
+ * studio, not for redistribution — "font files never leave the studio". So
+ * the card is set in the brand's own declared fallbacks instead of in a
+ * lookalike: Oswald for display (what fonts.css already falls back to for
+ * Vinila) and Arimo, which is metric-compatible with Arial, for body. Both
+ * are OFL, both ship with their licence beside them in src/assets/og. The
+ * card therefore matches what a visitor whose kit fails to load already
+ * sees, rather than introducing a third typeface.
+ *
+ * The name is never typeset - it is the real wordmark file, per the guide.
  */
 export const alt = 'Black Rabbit Creative — Branding & Packaging Design Studio'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
+const INK = '#0B0B0B'
+const PAPER = '#F4F1EA'
+const CONCRETE = '#D8D3C8'
+
 const asset = (name: string) => join(process.cwd(), 'src/assets/og', name)
 
 export default async function OpengraphImage() {
-  const [wordmark, extraBold, regular] = await Promise.all([
-    readFile(asset('wordmark.png')),
-    readFile(asset('Poppins-ExtraBold.ttf')),
-    readFile(asset('Poppins-Regular.ttf')),
+  const [wordmark, earTag, display, body] = await Promise.all([
+    readFile(asset('wordmark-paper.png')),
+    readFile(asset('ear-tag.png')),
+    readFile(asset('Oswald-Bold.woff')),
+    readFile(asset('Arimo-Regular.woff')),
   ])
   const wordmarkSrc = `data:image/png;base64,${wordmark.toString('base64')}`
+  const earTagSrc = `data:image/png;base64,${earTag.toString('base64')}`
 
   return new ImageResponse(
     (
@@ -36,33 +48,47 @@ export default async function OpengraphImage() {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          background: '#0B0B0B',
-          padding: '76px 80px',
-          fontFamily: 'Poppins',
+          background: INK,
+          padding: '72px 80px',
+          fontFamily: 'Arimo',
+          position: 'relative',
         }}
       >
+        {/* The one yellow thing, same as the hero: a single ear tag on open
+            Ink, crossing nothing but itself, well clear of the wordmark and
+            the headline. Satori has no blur, so there is no Ink haze here -
+            which is fine, the ground is already Ink. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={wordmarkSrc} alt="" width={330} height={84} />
+        <img
+          src={earTagSrc}
+          alt=""
+          width={237}
+          height={300}
+          style={{ position: 'absolute', top: 54, right: 86, transform: 'rotate(-6deg)' }}
+        />
+
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={wordmarkSrc} alt="" width={318} height={45} />
 
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           {/* Satori collapses &nbsp; between inline spans, so the words are
-              laid out as explicit flex children with a real gap. Two lines,
-              matching the hero on the site. */}
+              laid out as explicit flex children with a real gap. */}
           <div
             style={{
               display: 'flex',
               flexDirection: 'column',
-              fontSize: 112,
-              fontWeight: 800,
-              lineHeight: 1.04,
-              letterSpacing: '0.04em',
+              fontFamily: 'Oswald',
+              fontSize: 116,
+              fontWeight: 700,
+              lineHeight: 1.0,
+              letterSpacing: '0.01em',
               textTransform: 'uppercase',
-              color: '#ffffff',
+              color: PAPER,
             }}
           >
-            <div style={{ display: 'flex', gap: '30px' }}>
+            <div style={{ display: 'flex', gap: '26px' }}>
               <span>Distinct</span>
-              <span style={{ color: '#8869fd' }}>by</span>
+              <span style={{ color: CONCRETE }}>by</span>
             </div>
             <div style={{ display: 'flex' }}>
               <span>Design</span>
@@ -70,11 +96,12 @@ export default async function OpengraphImage() {
           </div>
           <div
             style={{
-              marginTop: 34,
-              fontSize: 28,
+              marginTop: 32,
+              fontSize: 27,
               fontWeight: 400,
               lineHeight: 1.5,
-              color: 'rgba(255,255,255,0.55)',
+              color: CONCRETE,
+              opacity: 0.78,
               maxWidth: 880,
             }}
           >
@@ -87,8 +114,8 @@ export default async function OpengraphImage() {
     {
       ...size,
       fonts: [
-        { name: 'Poppins', data: extraBold, weight: 800, style: 'normal' },
-        { name: 'Poppins', data: regular, weight: 400, style: 'normal' },
+        { name: 'Oswald', data: display, weight: 700, style: 'normal' },
+        { name: 'Arimo', data: body, weight: 400, style: 'normal' },
       ],
     },
   )

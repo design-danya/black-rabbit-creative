@@ -20,3 +20,9 @@ type-errors.txt
 actual-assets.txt
 figma-assets.txt
 historical-images.txt
+
+# Poppins is retired. The OG card is set in Oswald + Arimo now; these two
+# files stay on disk only so nothing breaks mid-checkout — safe to delete.
+src/assets/og/Poppins-ExtraBold.ttf
+src/assets/og/Poppins-Regular.ttf
+src/assets/og/wordmark.png
