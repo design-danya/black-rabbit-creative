@@ -209,11 +209,9 @@ export default function Home() {
         ref={heroRef}
         className="relative min-h-screen bg-black text-white flex flex-col justify-center items-center px-6 md:px-12 pt-40 md:pt-24 pb-12 overflow-visible"
       >
-        {/* Subtle background blob (optional, as per request to remove bubble but keep depth) */}
-        {/* Using a very subtle dark gradient to break the pure black flatness if needed, but keeping it minimal */}
-        <div className="absolute inset-0 pointer-events-none z-0">
-           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80vw] h-[80vw] rounded-full opacity-30 blur-3xl" style={{ background: "radial-gradient(circle, rgba(91,63,214,0.15) 0%, transparent 70%)" }} />
-        </div>
+        {/* The violet radial glow that used to sit here is gone: the violet is
+            retired, and the guidelines rule out gradients, glows and vignettes
+            outright. The hero gets its depth from the ink-static surface. */}
 
         {/* MAIN LAYOUT GRID */}
         {/* Reduced max-width and gap to bring elements closer together */}
@@ -250,6 +248,31 @@ export default function Home() {
                  </picture>
               </div>
             </motion.div>
+          </div>
+
+          {/* THE ONE YELLOW THING.
+              Guidelines p39 put a single ear tag on the hero, and p32 is the
+              rule it follows: Ink or a dark photo only, crossing type at a
+              corner or tail, backed by a soft Ink haze, never a hard shadow.
+              Never on or near a head - it sits over open Ink on the headline
+              side, clear of the rabbit. Decorative, so aria-hidden. */}
+          <div
+            aria-hidden
+            className="pointer-events-none absolute z-20 hidden lg:block"
+            style={{ top: "6%", right: "4%", width: "clamp(140px, 13vw, 230px)" }}
+          >
+            <div
+              className="absolute inset-0 -m-10 blur-2xl"
+              style={{ background: "radial-gradient(ellipse at center, rgba(11,11,11,0.85) 0%, rgba(11,11,11,0) 70%)" }}
+            />
+            <img
+              src="/assets/brand/ear-tag-03-marker.webp"
+              alt=""
+              className="relative w-full h-auto"
+              style={{ transform: "rotate(-6deg)" }}
+              loading="eager"
+              decoding="async"
+            />
           </div>
 
           {/* RIGHT: TEXT & CTA */}

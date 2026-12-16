@@ -149,3 +149,28 @@ body {
 .bg-black img, .bg-\[\#0B0B0B\] img, img, iframe, svg, video {
   background-image: none;
 }
+
+/* --- Pattern D · Graffiti Ears -------------------------------------------
+   "Pattern D at 10-20% behind a page reads as surface... Never under a logo
+   or copy." It sits on the section ground, under everything, at 14%, and only
+   on studio pages - [data-brand="work"] is excluded so the client work keeps
+   the type and colour system with nothing laid over it.
+   -------------------------------------------------------------------------- */
+[data-brand="studio"] .bg-black::before,
+[data-brand="studio"] .bg-\[\#0B0B0B\]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/assets/brand/pattern-d-paper.webp");
+  background-size: 760px;
+  background-repeat: repeat;
+  opacity: 0.14;
+  pointer-events: none;
+  z-index: 0;
+}
+[data-brand="studio"] .bg-black,
+[data-brand="studio"] .bg-\[\#0B0B0B\] { position: relative; }
+
+/* Never under a logo or copy: anything that carries content sits above it. */
+[data-brand="studio"] .bg-black > *,
+[data-brand="studio"] .bg-\[\#0B0B0B\] > * { position: relative; z-index: 1; }

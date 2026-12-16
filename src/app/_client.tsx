@@ -7,7 +7,6 @@ import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
 import { OnlynessPopup } from './components/OnlynessPopup'
 
-const NOISE_SVG = `data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='1'/%3E%3C/svg%3E`
 
 /**
  * Client-side shell component that wraps all pages.
@@ -28,12 +27,17 @@ export function ClientShell({ children }: { children: React.ReactNode }) {
        triggered reveals, which is a lot of movement for anyone with a
        vestibular disorder (WCAG 2.3.3). One wrapper covers all of them. */
     <MotionConfig reducedMotion="user">
-    <div className="min-h-screen bg-white text-black font-sans selection:bg-black selection:text-white flex flex-col relative">
-      {/* Global Noise Overlay */}
-      <div
-        className="fixed inset-0 pointer-events-none z-40 opacity-[0.08] mix-blend-overlay"
-        style={{ backgroundImage: `url("${NOISE_SVG}")` }}
-      />
+    <div
+      /* Pattern D and the tag layer are brand furniture, and the work pages are
+         the client's, not ours - they get the type and colour system and
+         nothing laid over it. This attribute is what scopes that. */
+      data-brand={pathname.startsWith('/work') ? 'work' : 'studio'}
+      className="min-h-screen bg-white text-black font-sans selection:bg-black selection:text-white flex flex-col relative"
+    >
+      {/* The generic SVG-turbulence noise that used to sit here was a digital
+          stand-in. The brand has its own two surfaces - ink-static and
+          paper-grain - and they are applied per ground in globals.css, so this
+          overlay is gone rather than layered on top of them. */}
 
       {/* First focusable element on every page, so keyboard users can jump the
           nav instead of tabbing through it on every navigation (WCAG 2.4.1). */}

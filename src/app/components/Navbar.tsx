@@ -15,8 +15,10 @@ import { useState, useEffect, useRef } from 'react'
  */
 const BLOG_URL = "https://danya87.wixsite.com/blackrabbitcreative"
 
-const darkLogo = "/assets/Black_Rabbitv3-16.png"
-const lightLogo = "/assets/Black_Rabbitv3-12.png"
+/* The real wordmark from the master, not a PNG export of an older cut.
+   Decision table: website header = wordmark. Paper on Ink, Ink on Paper. */
+const darkLogo = "/assets/brand/wordmark-paper.svg"
+const lightLogo = "/assets/brand/wordmark-ink.svg"
 
 const links = [
   { name: "Work", path: "/work" },
