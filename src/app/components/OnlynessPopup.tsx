@@ -62,26 +62,23 @@ export function OnlynessPopup() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 24 }}
           transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          className="fixed bottom-4 right-4 z-[120] w-[calc(100%-2rem)] max-w-[360px] bg-[#0B0B0B] text-white border border-white/12 shadow-[0_20px_60px_rgba(0,0,0,0.6)]"
+          className="fixed bottom-4 right-4 z-[120] w-[calc(100%-2rem)] max-w-[360px] bg-[#0B0B0B] text-white border border-[#F4F1EA]"
         >
           <button
             onClick={dismiss}
             aria-label="Dismiss"
-            className="absolute top-1.5 right-1.5 w-11 h-11 flex items-center justify-center text-white/40 hover:text-white transition-colors"
+            className="absolute top-1.5 right-1.5 w-11 h-11 flex items-center justify-center text-white hover:bg-[#F2D21B] hover:text-[#0B0B0B] transition-colors"
           >
             <X size={16} />
           </button>
 
           <div className="p-6 md:p-7">
-            <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-4">
-              Free positioning exercise
-            </span>
-            <h2 className="text-xl md:text-2xl font-black uppercase tracking-[0.04em] leading-[1.05] mb-3">
-              What can only <span className="text-[#8869fd]">you</span> say?
+            <p className="text-base mb-3">Free positioning exercise</p>
+            <h2 className="text-[2.25rem] font-black uppercase leading-[0.95] mb-4">
+              What can only <em className="not-italic brc-mark">you</em> say?
             </h2>
-            <p className="text-sm text-white/60 leading-relaxed mb-6">
-              Six quick questions surface your brand gap — the one thing a
-              competitor can&apos;t claim. Take the Onlyness Test and find it.
+            <p className="text-base leading-[1.5] mb-6">
+              Six plain questions build one sentence a competitor can&apos;t claim.
             </p>
             <a
               ref={ctaRef}

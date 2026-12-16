@@ -12,9 +12,7 @@ import { StateOfBrandChart } from "./StateOfBrandChart";
 import { ArrowRight, Check, Clock, DollarSign } from "lucide-react";
 import { Accordion } from "../../components/Accordion";
 const sketchbookImg = "/assets/64f24a4d091804c95a77a759ece275d2b4458b22.png";
-const senseImg = "/assets/eb19e6f509c3380dcf33a87840d5d7aad8341860.png";
-const lobsterMenuImg = "/assets/03f18bfe8e04d5774abf120d1f3fad955b9c299e.png";
-const lobsterHoodieImg = "/assets/3600427455a05045405b90350f411e3023b4f419.png";
+const FM = "/assets/fortified-motherhood";
 
 /**
  * Shared terms shown under both packages. Same words on each card on purpose —
@@ -253,11 +251,11 @@ export default function BrandIdentity() {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.15 }}
           >
-            {/* ── Lobster Lab editorial collage ── */}
+            {/* ── Fortified Motherhood collage ── */}
             <div className="w-full flex flex-col gap-3">
               {/* Top row: large packaging shot + portrait hoodie side by side */}
               <div className="grid grid-cols-5 gap-3">
-                {/* Packaging / menu spread — wide */}
+                {/* Packaging — wide */}
                 <motion.div
                   className="col-span-3 overflow-hidden"
                   initial={{ opacity: 0, y: 16 }}
@@ -266,14 +264,14 @@ export default function BrandIdentity() {
                   transition={{ duration: 0.7, delay: 0.2 }}
                 >
                   <img
-                    src={lobsterMenuImg}
-                    alt="Lobster Lab menu design — restaurant branding by Black Rabbit Creative"
+                    src={`${FM}/mock-supplement-jar.webp`}
+                    alt="Fortified Motherhood supplement jar with a hand-drawn milky oats label"
                     className="w-full h-full object-cover"
                     style={{ aspectRatio: "4/3" }}
                   />
                 </motion.div>
 
-                {/* Hoodie model — portrait */}
+                {/* Tote — portrait */}
                 <motion.div
                   className="col-span-2 overflow-hidden"
                   initial={{ opacity: 0, y: 16 }}
@@ -282,8 +280,8 @@ export default function BrandIdentity() {
                   transition={{ duration: 0.7, delay: 0.32 }}
                 >
                   <img
-                    src={lobsterHoodieImg}
-                    alt="Lobster Lab branded hoodie — merchandise design by Black Rabbit Creative"
+                    src={`${FM}/mock-tote.webp`}
+                    alt="Fortified Motherhood tote bag with the pomegranate logo"
                     className="w-full h-full object-cover object-top"
                     style={{ aspectRatio: "2/3" }}
                   />
@@ -299,8 +297,8 @@ export default function BrandIdentity() {
                 transition={{ duration: 0.7, delay: 0.44 }}
               >
                 <img
-                  src={senseImg}
-                  alt="Lobster Lab complete brand identity system — designed by Black Rabbit Creative"
+                  src={`${FM}/hero-flatlay.webp`}
+                  alt="Fortified Motherhood brand identity on a guide book, supplement jar, baby onesie, cup and patterned cloth"
                   className="w-full object-cover"
                   style={{ aspectRatio: "16/7" }}
                 />
@@ -308,9 +306,9 @@ export default function BrandIdentity() {
 
               {/* Label */}
               <div className="flex items-center justify-between pt-1">
-                <span className="text-base text-[#8869fd]">
-                  Lobster Lab 2025
-                </span>
+                <Link href="/work/fortified-motherhood" className="brc-hit text-base underline underline-offset-4">
+                  See Fortified Motherhood, 2026
+                </Link>
                 <span className="text-base">
                   Brand Identity
                 </span>

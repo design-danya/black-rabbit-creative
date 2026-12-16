@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>The Onlyness Test — Black Rabbit Creative</title>
+<title>The Onlyness Test: Free Brand Positioning Exercise | Black Rabbit Creative</title>
+<meta name="description" content="Answer six plain questions and get one sentence only your brand can say. A free positioning exercise from Black Rabbit Creative in Portsmouth, New Hampshire.">
+<link rel="canonical" href="https://www.blackrabbit-creative.com/onlyness-test">
 <link rel="preconnect" href="https://use.typekit.net" crossorigin>
 <link rel="stylesheet" href="https://use.typekit.net/thg2qim.css">
 <style>
@@ -16,6 +18,7 @@
   body{margin:0;color:var(--ink);background:var(--paper) url("/assets/brand/paper-grain.webp");
     font-family:var(--body);font-size:16px;line-height:1.5;}
   .wrap{max-width:1440px;margin:0 auto;padding:0 24px 120px;}
+  @media(min-width:1024px){.wrap,.bar>div{padding-left:64px!important;padding-right:64px!important;}}
   h1,h2,h3{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:0;margin:0;}
   b{font-weight:700;}
   a{color:inherit;}
@@ -25,9 +28,17 @@
   .bar div{max-width:1440px;margin:0 auto;padding:0 24px;height:80px;display:flex;align-items:center;justify-content:space-between;}
   .bar a{display:inline-flex;align-items:center;min-height:44px;}
   .bar img{height:44px;width:auto;display:block;}
+  .bar nav{display:none;gap:28px;}
+  .bar nav a{text-decoration:none;}
+  .bar nav span{padding:.15em .4em;margin:0 -.4em;background:linear-gradient(var(--marker),var(--marker)) left center/0% 100% no-repeat;transition:background-size .2s ease-out;}
+  .bar nav a:hover span,.bar nav a:focus-visible span{background-size:100% 100%;}
+  .bar nav a[aria-current] span{box-shadow:inset 0 -2px 0 var(--ink);}
+  @media(min-width:1024px){.bar nav{display:flex;}}
+  .bar .btn{text-decoration:none;}
 
   .hero{background:var(--ink) url("/assets/brand/ink-static.webp");color:var(--paper);
-    position:relative;overflow:hidden;margin:0 calc(50% - 50vw) 0;padding:64px max(24px,calc(50vw - 696px)) 72px;}
+    position:relative;overflow:hidden;margin:0 calc(50% - 50vw) 0;padding:80px max(24px,calc(50vw - 696px));}
+  @media(min-width:1024px){.hero{padding:112px max(64px,calc(50vw - 656px));}}
   .ears{position:absolute;right:max(24px,calc(50vw - 660px));top:50%;width:min(26vw,360px);height:auto;
     transform:translateY(-50%) rotate(7deg);pointer-events:none;display:none;}
   @media(min-width:940px){.ears{display:block;}}
@@ -36,13 +47,13 @@
   .hero h1 em{font-style:normal;}
   .hero .lede{max-width:600px;margin:28px 0 0;font-size:18px;}
 
-  .grid{display:grid;grid-template-columns:1fr;gap:48px;padding-top:56px;}
+  .grid{display:grid;grid-template-columns:1fr;gap:48px;padding-top:80px;}
   @media(min-width:940px){.grid{grid-template-columns:1.1fr 1fr;gap:72px;align-items:start;}}
 
   .q-intro{font-weight:700;font-size:18px;margin:0 0 24px;}
-  .card{border-top:1px solid var(--ink);padding:32px 0;}
+  .card{border-top:3px solid var(--ink);padding:16px 0 56px;}
   .card-head{display:flex;align-items:center;gap:12px;margin-bottom:8px;}
-  .card h2{font-size:32px;line-height:1;}
+  .card h2{font-size:clamp(36px,4vw,48px);line-height:.95;}
   .tag{display:none;font-weight:700;font-size:20px;line-height:1;}
   .card.filled .tag{display:inline;}
   .card .why{color:var(--graphite);margin:0 0 16px;max-width:52ch;}
@@ -76,7 +87,9 @@
   .rtag{display:none;font-weight:700;margin:0 0 12px;}
   .panel.is-refined .rtag{display:block;}
   .statement{font-size:clamp(21px,2.4vw,26px);line-height:1.4;margin:0;}
-  .statement .only{font-weight:700;}
+  .statement .only{font-weight:700;display:inline-block;position:relative;isolation:isolate;color:var(--ink);padding:0 .12em;}
+  .statement .only::before{content:"";position:absolute;inset:.1em -.06em .04em;background:var(--marker);z-index:-1;
+    border-radius:3px 9px 4px 10px/9px 4px 10px 3px;transform:rotate(-1.1deg) skewX(-7deg);}
   .slot{font-weight:700;}
   .slot.empty{font-weight:400;color:var(--concrete);border-bottom:1px dashed var(--concrete);}
   .ai-status,.audit .a-status{margin:14px 0 0;}
@@ -86,10 +99,10 @@
   .actions{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;}
   .btn{font-family:var(--body);font-size:16px;font-weight:700;cursor:pointer;min-height:48px;padding:12px 22px;
     border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;transition:background .15s,color .15s;}
-  .btn:hover,.btn.primary{background:var(--ink);color:var(--paper);}
-  .btn.primary:hover{background:var(--graphite);}
+  .btn.primary{background:var(--ink);color:var(--paper);}
   .panel .btn{border-color:var(--paper);color:var(--paper);}
-  .panel .btn:hover,.panel .btn.primary{background:var(--paper);color:var(--ink);}
+  .panel .btn.primary{background:var(--paper);color:var(--ink);}
+  .btn:not(:disabled):hover,.btn:not(:disabled):focus-visible,.panel .btn:not(:disabled):hover,.panel .btn:not(:disabled):focus-visible{background:var(--marker);border-color:var(--marker);color:var(--ink);}
   .btn:disabled{opacity:.55;cursor:not-allowed;}
   .stamp{display:none;}
   .panel.complete .stamp{display:block;font-weight:700;margin-bottom:12px;}
@@ -100,8 +113,8 @@
   @media(min-width:940px){.pill{display:none;}}
   .footer-note{margin-top:40px;padding-top:22px;border-top:1px solid var(--ink);color:var(--graphite);}
 
-  .audit{border:1px solid var(--ink);padding:28px;margin-top:24px;}
-  .audit h3{font-size:32px;line-height:1;margin:0 0 12px;}
+  .audit{border:3px solid var(--ink);padding:28px;margin-top:24px;}
+  .audit h3{font-size:clamp(36px,4vw,48px);line-height:.95;margin:0 0 12px;}
   .audit .a-sub{margin:0 0 20px;max-width:46ch;}
   .audit .a-field{margin-bottom:16px;}
   .audit .a-consent{color:var(--graphite);margin:2px 0 16px;}
@@ -118,14 +131,16 @@
 </style>
 </head>
 <body>
-<div class="bar"><div><a href="/"><img src="/assets/brand/wordmark-ink.svg" alt="Black Rabbit Creative home"></a></div></div>
+<div class="bar"><div><a href="/"><img src="/assets/brand/wordmark-ink.svg" alt="Black Rabbit Creative home"></a>
+  <nav aria-label="Main"><a href="/work"><span>Work</span></a><a href="/services"><span>Services</span></a><a href="/about"><span>About</span></a><a href="/about/faq"><span>FAQ</span></a><a href="/about/press-awards"><span>Press</span></a><a href="/onlyness-test/" aria-current="page"><span>Onlyness Test</span></a></nav>
+  <a class="btn primary" href="/contact">Start a project</a></div></div>
 <div class="wrap">
 
   <header class="hero">
     <img class="ears" src="/assets/brand/signature-ears-upright-marker.webp" alt="">
-    <p class="eyebrow">Positioning exercise</p>
+    <p class="eyebrow">Free positioning exercise</p>
     <h1>The <em>Onlyness</em><br>Test</h1>
-    <p class="lede">Six questions build one sentence — the thing only you can say. The rule is simple: <b>if a competitor could say it too, it isn't done yet.</b> Answer all six, then polish it into one clean statement.</p>
+    <p class="lede">Six questions build one sentence: the thing only you can say. <b>If a competitor could say it too, it isn't done yet.</b></p>
   </header>
 
   <div class="grid">
@@ -143,7 +158,7 @@
           <ul class="qlist">
             <li>If someone at a party asked "what do you do?", what's the plainest answer?</li>
             <li>What shelf or category would a customer look under to find you?</li>
-            <li>Strip away every adjective — what's the bare noun that's left?</li>
+            <li>Strip away every adjective. What's the bare noun that's left?</li>
           </ul>
           <p class="more">More examples: <b>a cold-brew coffee company</b> · <b>a running-shoe brand</b> · <b>a bookkeeping service</b></p>
         </details>
@@ -151,7 +166,7 @@
 
       <div class="card" data-key="how">
         <div class="card-head"><h2>How are you different?</h2><span class="tag" aria-label="Answered">✓</span></div>
-        <p class="why">The one thing rivals can't claim. Not a list — the single sharpest difference. This is where the test is won or lost.</p>
+        <p class="why">The one thing rivals can't claim. Not a list, just the single sharpest difference. This is where the test is won or lost.</p>
         <textarea rows="2" placeholder="refuses to make generic work…"></textarea>
         <p class="ex">e.g. <b>refuses to make generic work</b></p>
         <details class="help"><summary>Prompts to find your answer</summary>
@@ -171,7 +186,7 @@
         <p class="ex">e.g. <b>product founders ready to invest in brand</b></p>
         <details class="help"><summary>Prompts to find your answer</summary>
           <ul class="qlist">
-            <li>Picture one real customer — who are they, exactly?</li>
+            <li>Picture one real customer. Who are they, exactly?</li>
             <li>Who is this <em>not</em> for? Naming that sharpens the who.</li>
             <li>What do your best clients have in common with each other?</li>
           </ul>
@@ -181,13 +196,13 @@
 
       <div class="card" data-key="where">
         <div class="card-head"><h2>Where do you play?</h2><span class="tag" aria-label="Answered">✓</span></div>
-        <p class="why">Your market, place, or channel — the arena you compete in.</p>
+        <p class="why">The market, place or channel you compete in.</p>
         <textarea rows="2" placeholder="the U.S. craft & product space…"></textarea>
         <p class="ex">e.g. <b>the U.S. craft & product space</b></p>
         <details class="help"><summary>Prompts to find your answer</summary>
           <ul class="qlist">
             <li>What market, region, or channel is your home turf?</li>
-            <li>Online, in person, wholesale, retail — where do people meet you?</li>
+            <li>Online, in person, wholesale, retail: where do people meet you?</li>
             <li>Where do your competitors <em>not</em> operate?</li>
           </ul>
           <p class="more">More examples: <b>specialty grocery and direct-to-consumer</b> · <b>independent run shops nationwide</b></p>
@@ -196,7 +211,7 @@
 
       <div class="card" data-key="why">
         <div class="card-head"><h2>Why does it matter?</h2><span class="tag" aria-label="Answered">✓</span></div>
-        <p class="why">Why should they care — and what's at stake if they don't?</p>
+        <p class="why">Why should they care, and what's at stake if they don't?</p>
         <textarea rows="2" placeholder="they'd rather stand apart than blend in…"></textarea>
         <p class="ex">e.g. <b>they'd rather stand apart than blend in</b></p>
         <details class="help"><summary>Prompts to find your answer</summary>
@@ -238,12 +253,12 @@
           <input id="brand" type="text" placeholder="Your brand" autocomplete="off" />
         </div>
 
-        <div class="rtag" id="rtag">✦ Refined by AI</div>
+        <div class="rtag" id="rtag">Polished by AI</div>
         <p class="statement" id="statement"></p>
         <p class="ai-status" id="status"></p>
 
         <div class="swap">
-          <b>The swap test →</b> Drop a competitor's name into the sentence above. If it still reads true, your <b>how</b> isn't sharp enough yet.
+          <b>The swap test.</b> Drop a competitor's name into the sentence above. If it still reads true, your <b>how</b> isn't sharp enough yet.
         </div>
 
         <div class="actions">
@@ -255,16 +270,16 @@
 
       <div class="audit" id="audit">
         <h3>Does your brand live up to it?</h3>
-        <p class="a-sub">Get a free, instant read on where your current website falls short of your onlyness — and exactly how to close the gap.</p>
+        <p class="a-sub">Get a free read on where your website falls short of that sentence, and what to fix first.</p>
         <div class="a-field">
           <label for="auditSite">Your website</label>
           <input id="auditSite" type="url" inputmode="url" placeholder="yourbrand.com" autocomplete="url" />
         </div>
         <div class="a-field">
-          <label for="auditEmail">Email — we'll send your report</label>
+          <label for="auditEmail">Email, so I can send your report</label>
           <input id="auditEmail" type="email" placeholder="you@company.com" autocomplete="email" />
         </div>
-        <p class="a-consent">We'll use your email to send your brand gap report and the occasional brand tip from Black Rabbit Creative. No spam — unsubscribe anytime.</p>
+        <p class="a-consent">I'll use your email to send your brand gap report and the occasional brand tip from Black Rabbit Creative. No spam. Unsubscribe anytime.</p>
         <button class="btn primary" id="auditBtn" type="button" disabled>Get my free brand gap report</button>
         <p class="a-status" id="auditStatus"></p>
         <div class="a-results" id="auditResults"></div>
@@ -429,9 +444,9 @@
     setStatus("Refining your statement…");
     callRefine(rawAnswers()).then(function(text){
       if(text){ setRefined(text); setStatus("Refined. Edit any answer to return to the live draft."); }
-      else setStatus("No response — please try again.",true);
+      else setStatus("No response. Please try again.",true);
     }).catch(function(){
-      setStatus("Couldn't reach the polish service. It runs automatically in Claude's preview; on your own site set REFINE_ENDPOINT in the code.",true);
+      setStatus("That didn't go through. Your draft is still here, so try again in a minute.",true);
     }).then(function(){
       polishing=false; btnPolish.textContent=label; btnPolish.disabled=!ready();
     });
@@ -519,7 +534,7 @@
     var label=auditBtn.textContent;
     auditBtn.disabled=true; auditBtn.textContent="Analyzing…";
     auditStatus.classList.remove("err");
-    auditStatus.textContent="Reading your website and building your report — about 10 seconds…";
+    auditStatus.textContent="Reading your website and writing your report. About 10 seconds…";
     fetch(AUDIT_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},
       body:JSON.stringify({email:auditEmail.value.trim(),website:auditSite.value.trim(),
         statement:currentStatement(),brand:data.brand.trim()})})
@@ -527,14 +542,14 @@
       .then(function(res){
         if(res.ok&&res.d&&res.d.analysis){
           renderAudit(res.d.analysis);
-          auditStatus.textContent=res.d.readWebsite?"Here’s your report — scroll down for your next step.":"We couldn’t fully read your site, so this is based on your statement.";
+          auditStatus.textContent=res.d.readWebsite?"Here’s your report. Your next step is at the bottom.":"I couldn’t fully read your site, so this is based on your statement.";
         } else {
-          auditStatus.textContent=(res.d&&res.d.error)?res.d.error:"Something went wrong — please try again.";
+          auditStatus.textContent=(res.d&&res.d.error)?res.d.error:"Something went wrong. Please try again.";
           auditStatus.classList.add("err");
         }
       })
       .catch(function(){
-        auditStatus.textContent="Couldn’t reach the report service — please try again.";
+        auditStatus.textContent="Couldn’t reach the report service. Please try again.";
         auditStatus.classList.add("err");
       })
       .then(function(){ auditing=false; auditBtn.textContent=label; updateAudit(); });
