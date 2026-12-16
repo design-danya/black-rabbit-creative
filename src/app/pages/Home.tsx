@@ -15,14 +15,14 @@ const booksThumb = "/assets/d722827696a730f2c261adcfc080ff1dde43c556.png";
 const elmCityThumb = "/assets/dc05ed0777eabfe2a20f4c9e9b1782312618c371.png";
 const fortifiedMotherhoodThumb = "/assets/fortified-motherhood/thumb.webp";
 import monadnockBerriesThumb from "../../imports/Untitled-8.png";
-import { motion, useScroll, useTransform } from "motion/react";
-import { useRef, useState, useEffect } from "react";
+import { motion } from "motion/react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Link from 'next/link';
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ReviewsMarquee } from "../components/ReviewsMarquee";
 import { ClientLogoMarquee } from "../components/ClientLogoMarquee";
 import { TagWord } from "../components/TagWord";
+import { Numeral, PageFoot, Photo, RunningHead, Scratch } from "../components/GuidePage";
 import { useSEO } from "../components/useSEO";
 
 // Animated WebP is served to browsers that support it (~776KB); the original
@@ -180,27 +180,6 @@ export default function Home() {
   // useSEO is a no-op kept only so this component keeps compiling.
   useSEO({ canonical: "/" });
 
-  const heroRef = useRef<HTMLDivElement>(null);
-  const { scrollY } = useScroll();
-  const [heroHeight, setHeroHeight] = useState(1);
-
-  useEffect(() => {
-    const updateHeight = () => {
-      if (heroRef.current) {
-        setHeroHeight(heroRef.current.offsetHeight || 1);
-      }
-    };
-    updateHeight();
-    window.addEventListener("resize", updateHeight);
-    return () => window.removeEventListener("resize", updateHeight);
-  }, []);
-
-  const scrollYProgress = useTransform(scrollY, [0, heroHeight], [0, 1]);
-
-  // Ears for next section - connected to overall page scroll or hero visibility
-  const earsY = useTransform(scrollYProgress, [0.8, 1], [60, 0]);
-  const earsOpacity = useTransform(scrollYProgress, [0.8, 0.95], [0, 1]);
-
   return (
     <div className="relative bg-white selection:bg-white selection:text-black">
       {/* ─── HERO ─── */}
@@ -210,7 +189,6 @@ export default function Home() {
           words come from the same mock; TagWord leaves them out if the real
           Subway face is missing. */}
       <section
-        ref={heroRef}
         className="relative overflow-hidden bg-black text-white pt-20"
       >
         <TagWord
@@ -284,7 +262,7 @@ export default function Home() {
               repeat: Infinity,
               ease: "easeInOut",
             }}
-            className="mx-auto w-full max-w-[560px] will-change-opacity"
+            className="mx-auto w-full max-w-[560px] will-change-opacity mix-blend-lighten"
           >
             <div className="brc-grained relative w-full aspect-square flex items-center justify-center" style={{ maskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)", WebkitMaskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)" }}>
               <picture>
@@ -311,41 +289,39 @@ export default function Home() {
       <ClientLogoMarquee />
 
       {/* ─── SECTION 2: BRAND PHILOSOPHY ─── */}
-      <section className="bg-white text-[#0B0B0B] px-6 md:px-16 lg:px-24 pt-16 pb-14 md:pt-[5.5rem] md:pb-20">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-white text-[#0B0B0B] pt-7 pb-7">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
+          <RunningHead n="01" title="Studio Philosophy" />
 
-          {/* Eyebrow — visible on load; no scroll-gated fade so the section
-              never shows as a blank white block before it animates in. */}
-          <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-12">
-            Studio Philosophy
-          </span>
+          <div className="flex items-start justify-between gap-6 mt-5 mb-12 lg:mb-16">
+            <h2
+              className="font-black uppercase leading-[0.95] max-w-[13em]"
+              style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}
+            >
+              Blending in{" "}
+              <em className="not-italic brc-mark">costs more</em>{" "}
+              than branding does.
+            </h2>
+            <span className="hidden sm:block"><Numeral n="01" /></span>
+          </div>
 
-          {/* ── Two-column editorial block ── */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 mb-14 md:mb-20">
-
-            {/* LEFT — Headline */}
-            <div className="lg:col-span-5">
-              <h2
-                className="font-black uppercase tracking-[0.07em] leading-[1.05] mb-8"
-                style={{ fontSize: "clamp(1.6rem, 3.2vw, 2.8rem)" }}
-              >
-                Blending in{" "}
-                <em className="not-italic brc-mark">costs more</em>{" "}
-                than branding does.
-              </h2>
-              <Link
-                href="/contact"
-                className="group brc-btn"
-              >
-                <span className="relative z-10">Enquire</span>
-              </Link>
+          {/* ── Nola and the argument ── p36: one Nola per layout, Ink on Paper */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 mb-14 md:mb-20 items-end">
+            <div className="lg:col-span-5 flex items-end gap-8 order-2 lg:order-1">
+              <img
+                src="/assets/brand/nola-121.webp"
+                alt="Nola, the studio's rabbit, wearing a white moustache"
+                className="h-[220px] md:h-[300px] w-auto"
+                loading="lazy"
+                decoding="async"
+              />
+              <Link href="/contact" className="brc-btn">Enquire</Link>
             </div>
 
-            {/* RIGHT — Body copy */}
-            <div className="lg:col-span-7 space-y-6 text-gray-500 text-[0.95rem] leading-[1.9]">
+            <div className="lg:col-span-7 order-1 lg:order-2 space-y-5 text-lg leading-[1.5] max-w-[38em]">
               <p>
                 More businesses are competing for the same attention than ever. A good product isn't enough — if your brand doesn't register, it doesn't get remembered, and it{" "}
-                <span className="text-[#0B0B0B] font-semibold">doesn't get chosen.</span>
+                <strong className="font-bold">doesn't get chosen.</strong>
               </p>
               <p>
                 Distinctive brands aren't accidents. Like the black rabbit — curious, quick, impossible to miss — they stand out because every decision behind them was deliberate.
@@ -356,8 +332,8 @@ export default function Home() {
             </div>
           </div>
 
-          {/* ── Services grid ── */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-black/10 mb-14">
+          {/* ── Services, as the guide's ruled columns ── */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-12 lg:mb-14">
             {[
               {
                 num: "01",
@@ -393,7 +369,7 @@ export default function Home() {
               >
                 <Link
                   href={item.to}
-                  className="group relative overflow-hidden flex flex-col justify-between bg-white hover:bg-[#0B0B0B] transition-colors duration-400 p-8 md:p-10 h-full min-h-[200px]"
+                  className="group relative overflow-hidden flex flex-col justify-between border-t-[3px] border-[#0B0B0B] hover:bg-[#0B0B0B] transition-all duration-300 pt-3 pb-6 pr-5 hover:pl-5 focus-visible:pl-5 h-full min-h-[220px]"
                 >
                   <picture>
                     <source srcSet={RABBIT_WEBP_SM} type="image/webp" />
@@ -408,22 +384,22 @@ export default function Home() {
                     />
                   </picture>
                   <div className="flex items-start justify-between mb-8">
-                    <span className="text-[11px] uppercase tracking-[0.3em] text-[#8869fd] group-hover:text-[#8869fd] transition-colors">
+                    <span className="text-[11px] uppercase text-[#4A4844] group-hover:text-white transition-colors">
                       {item.num}
                     </span>
                     <ArrowUpRight
                       size={16}
-                      className="text-black/20 group-hover:text-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-300"
+                      className="text-[#0B0B0B] group-hover:text-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-all duration-300"
                     />
                   </div>
                   <div>
                     <p
-                      className="font-black uppercase tracking-[0.07em] text-[#0B0B0B] group-hover:text-white transition-colors duration-300 mb-3"
-                      style={{ fontSize: "clamp(1rem, 1.4vw, 1.25rem)" }}
+                      className="brc-h3 font-black uppercase leading-none text-[#0B0B0B] group-hover:text-white transition-colors duration-300 mb-3"
+                      style={{ fontSize: "clamp(1.5rem, 2.2vw, 2rem)", fontFamily: "var(--font-display)" }}
                     >
                       {item.label}
                     </p>
-                    <p className="text-[0.8rem] text-gray-400 group-hover:text-white/50 leading-relaxed transition-colors duration-300">
+                    <p className="text-[0.8rem] text-[#0B0B0B] group-hover:text-white transition-colors duration-300">
                       {item.desc}
                     </p>
                   </div>
@@ -431,36 +407,73 @@ export default function Home() {
               </motion.div>
             ))}
           </div>
+        </div>
 
+        <Photo
+          name="studio"
+          alt="The Black Rabbit studio in Portsmouth: a wall of framed art around a neon sign reading Distinct By Design"
+          position="center 24%"
+          className="h-[clamp(220px,32vw,460px)]"
+        />
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-7">
+          <PageFoot n="01" />
         </div>
       </section>
 
       {/* ─── SELECTED WORKS ─── */}
-      <section className="bg-neutral-950 text-white py-[5.5rem] md:py-28 px-6 md:px-12">
-        <div className="max-w-6xl mx-auto">
-          <div className="flex items-end justify-between mb-16">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-            >
-              <span className="text-xs uppercase tracking-[0.3em] text-[#8869fd] block mb-4">
-                Portfolio
-              </span>
-              <h2 className="text-3xl md:text-5xl lg:text-6xl font-black uppercase tracking-[0.07em]">
-                Selected Works
-              </h2>
-            </motion.div>
-            <Link
-              href="/work"
-              className="hidden md:inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#8869fd] hover:text-white transition-colors"
-            >
-              View All <ArrowRight size={12} />
-            </Link>
+      {/* The Ink is on a div so Pattern D, which goes on Ink sections, stays
+          out from behind client work. */}
+      <section>
+        <div className="bg-black text-white">
+          {/* The mock's divider: photo on the right, ear tag over it (p32), the
+              heading on open Ink. Upright pair, because p33 rotates the pairs
+              and the hero already has the flop. */}
+          <div className="relative overflow-hidden">
+            <div className="relative lg:absolute lg:inset-y-0 lg:right-0 lg:w-[58%]">
+              <Photo
+                name="skee-ball"
+                alt="Two skee-ball lanes lit up in a dark arcade"
+                position="center 60%"
+                sizes="(min-width: 1024px) 58vw, 100vw"
+                className="h-[300px] sm:h-[420px] lg:h-full"
+              />
+              <img
+                src="/assets/brand/signature-ears-upright-marker.webp"
+                alt=""
+                width={700}
+                height={958}
+                loading="lazy"
+                decoding="async"
+                className="pointer-events-none absolute h-auto w-[clamp(96px,12vw,180px)] right-[5%] bottom-[8%]"
+                style={{ transform: "rotate(7deg)" }}
+              />
+              <Scratch mark="06" className="w-[110px] lg:w-[170px] left-[5%] top-[9%]" style={{ transform: "rotate(8deg)" }} />
+              <Scratch mark="04" className="w-[52px] lg:w-[80px] left-[9%] bottom-[10%]" style={{ transform: "rotate(-14deg)" }} />
+            </div>
+            <div className="relative max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-7 pb-10 lg:pb-12 flex flex-col justify-between gap-10 lg:min-h-[min(680px,78vh)]">
+              <div className="lg:w-[38%]"><RunningHead n="02" title="Portfolio" /></div>
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                className="lg:w-[38%]"
+              >
+                <h2
+                  className="brc-display font-black uppercase"
+                  style={{ fontSize: "clamp(4rem, 9vw, 8.25rem)", lineHeight: 0.9 }}
+                >
+                  Selected Works
+                </h2>
+                <Link href="/work" className="brc-btn mt-8 hidden! md:inline-flex!">
+                  View All <ArrowRight size={16} />
+                </Link>
+              </motion.div>
+            </div>
           </div>
 
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-3 pb-7">
           {/* 4-square uniform grid */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/5">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-px">
             {projects.map((project, i) => (
               <motion.div
                 key={project.title}
@@ -517,41 +530,51 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="md:hidden mt-12 text-center">
-            <Link
-              href="/work"
-              className="brc-hit inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] border-b border-white pb-1"
-            >
-              View All Projects <ArrowRight size={12} />
+          <div className="md:hidden mt-8">
+            <Link href="/work" className="brc-btn">
+              View All Projects <ArrowRight size={16} />
             </Link>
+          </div>
+
+          <div className="mt-12 lg:mt-16"><PageFoot n="02" /></div>
           </div>
         </div>
       </section>
 
       {/* ─── REVIEWS ─── */}
-      <section className="relative bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
-        {/* THE TAG LAYER - one Subway Berlin word, Marker Yellow, on open Ink.
-            p29: "One Subway word per layout, on Ink or a dark photo. Full
-            strength... Used twice, it's decoration." So there is exactly one
-            on this page, and it sits in the open Ink to the right of the
-            heading rather than crossing it. Size is >= the H2 beside it, per
-            p26, and it is rotated 5 deg, inside the guide's 3-8 deg.
-            This is the one yellow thing in this frame: Pattern D behind the
-            section is Paper on Ink, not yellow. */}
-        <TagWord
-          word="Distinct"
-          rotate={-5}
-          className="absolute hidden lg:block"
-          style={{ top: "2.6rem", right: "4.5rem", fontSize: "clamp(3.5rem, 7vw, 7rem)" }}
+      <section className="relative overflow-hidden bg-[#0B0B0B] text-white pt-7 border-t border-white/15">
+        <div className="relative max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pb-14 lg:pb-20">
+          <RunningHead n="03" title="What clients say" />
+          <div className="flex items-start justify-between gap-6 mt-5 mb-12 lg:mb-16">
+            <h2
+              className="font-black uppercase leading-[0.95] max-w-[11em]"
+              style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}
+            >
+              Trusted by New England brands
+            </h2>
+            <span className="hidden sm:block"><Numeral n="03" /></span>
+          </div>
+          {/* THE TAG LAYER - one Subway Berlin word, Marker Yellow, on open Ink.
+              p29: "One Subway word per layout, on Ink or a dark photo. Full
+              strength." It sits in the empty right half of the rating row, so
+              it crosses no type. The scratch travels with it (p35). */}
+          <div className="relative">
+            <div aria-hidden className="absolute hidden lg:block right-[3%] top-[-0.5rem]">
+              <TagWord word="Distinct" rotate={-5} style={{ fontSize: "clamp(4.5rem, 8vw, 8rem)" }} />
+              <Scratch mark="00" className="w-[70px] -left-[90px] top-0" />
+            </div>
+            <ReviewsMarquee />
+          </div>
+        </div>
+
+        <Photo
+          name="street"
+          alt="A downtown street at night, its trees wrapped in lights"
+          position="center 62%"
+          className="h-[clamp(220px,32vw,460px)]"
         />
-        <div className="relative max-w-6xl mx-auto">
-          <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
-            What clients say
-          </span>
-          <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.07em] leading-[1.02] mb-12 max-w-3xl">
-            Trusted by New England brands
-          </h2>
-          <ReviewsMarquee />
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 py-7">
+          <PageFoot n="03" />
         </div>
       </section>
 

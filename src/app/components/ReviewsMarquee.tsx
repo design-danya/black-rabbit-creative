@@ -32,7 +32,7 @@ function ReviewCard({ review }: { review: Review }) {
     >
       <div>
         <Stars count={review.rating} />
-        <blockquote className="mt-5 text-[13.5px] leading-[1.65] text-white/75 transition-colors duration-300 group-hover:text-white/90">
+        <blockquote className="mt-5 text-base leading-[1.5] text-white">
           {review.quote}
         </blockquote>
       </div>
@@ -124,9 +124,10 @@ export function ReviewsMarquee() {
       `}</style>
 
       {/* Rating summary */}
-      <div className="mb-10 flex flex-wrap items-end gap-x-8 gap-y-4">
+      <div className="mb-12 flex flex-wrap items-end gap-x-8 gap-y-4">
         <div className="flex items-center gap-4">
-          <span className="text-5xl font-black leading-none tracking-[0.02em] text-white md:text-6xl">
+          <span className="font-black leading-[0.8] text-white"
+            style={{ fontFamily: "var(--font-display)", fontSize: "clamp(6rem, 11vw, 10rem)" }}>
             {averageRating.toFixed(1)}
           </span>
           <div className="pb-1">

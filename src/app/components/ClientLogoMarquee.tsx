@@ -90,7 +90,7 @@ export function ClientLogoMarquee() {
         }
       `}</style>
 
-      <p className="mb-7 px-6 text-center text-[10px] font-semibold uppercase tracking-[0.34em] text-black/35 md:px-14">
+      <p className="mb-7 px-6 text-center text-[10px] uppercase text-[#4A4844] md:px-14">
         Worked with
       </p>
 
