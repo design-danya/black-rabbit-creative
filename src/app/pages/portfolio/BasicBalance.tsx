@@ -203,7 +203,7 @@ export default function BasicBalance() {
       </section>
 
       {/* ── Overview + Challenge ── */}
-      <section className="bg-[#f7f5f8] px-6 md:px-16 lg:px-24 py-20 md:py-28">
+      <section className="bg-[#F4F1EA] px-6 md:px-16 lg:px-24 py-20 md:py-28">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
 
           <motion.div
@@ -547,7 +547,7 @@ export default function BasicBalance() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="bg-[#f7f5f8] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-black/6">
+      <section className="bg-[#F4F1EA] px-6 md:px-16 lg:px-24 py-20 md:py-28 border-t border-black/6">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-end justify-between gap-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

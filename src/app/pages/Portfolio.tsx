@@ -326,7 +326,7 @@ function ProjectCardInner({ project }: { project: Card }) {
     <>
       {/* Background */}
       {isLight ? (
-        <div className="absolute inset-0 bg-[#f0f3fa] transition-colors duration-700 group-hover:bg-[#e4eaf5]" />
+        <div className="absolute inset-0 bg-[#F4F1EA] transition-colors duration-700 group-hover:bg-[#e4eaf5]" />
       ) : null}
 
       {/* Image — greyscale → color */}

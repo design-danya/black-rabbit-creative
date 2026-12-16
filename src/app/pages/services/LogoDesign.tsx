@@ -245,7 +245,7 @@ export default function LogoDesign() {
 
               {/* Slideshow */}
               <div
-                className="relative overflow-hidden bg-[#f7f7f7] select-none"
+                className="relative overflow-hidden bg-[#F4F1EA] select-none"
                 onMouseEnter={() => setPaused(true)}
                 onMouseLeave={() => setPaused(false)}
               >

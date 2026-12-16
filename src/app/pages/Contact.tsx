@@ -171,7 +171,7 @@ export default function Contact() {
           <h3 className="text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-6">
             Reviews
           </h3>
-          <div className="border border-black/10 bg-[#f7f7f5] p-6 md:p-8">
+          <div className="border border-black/10 bg-[#F4F1EA] p-6 md:p-8">
             <div className="flex items-center gap-1 text-[#f4b400] text-xl mb-4" aria-label="5 star reviews">
               ★★★★★
             </div>

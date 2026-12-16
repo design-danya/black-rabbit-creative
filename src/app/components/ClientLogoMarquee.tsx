@@ -38,7 +38,7 @@ export function ClientLogoMarquee() {
   return (
     <section
       aria-label="Companies Black Rabbit Creative has worked with"
-      className="relative bg-[#fbfbf9] py-10 md:py-12"
+      className="relative bg-[#F4F1EA] py-10 md:py-12"
     >
       <style>{`
         .brc-clients,

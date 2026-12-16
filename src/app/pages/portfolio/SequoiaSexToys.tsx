@@ -396,7 +396,7 @@ export default function SequoiaSexToys() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <div className="overflow-hidden bg-[#f5f3f0]">
+            <div className="overflow-hidden bg-[#F4F1EA]">
               <Image src={letterheadImg} width={1440} height={1029} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys branded letterhead spread with botanical border illustrations | Stationery design by Black Rabbit Creative" className="w-full object-contain" />
             </div>
             <div className="mt-3 pt-3 border-t border-white/10">
@@ -775,7 +775,7 @@ export default function SequoiaSexToys() {
               viewport={{ once: true }}
               transition={{ duration: 0.7 }}
             >
-              <div className="overflow-hidden bg-[#f0f2f5] aspect-[4/3] flex items-center justify-center">
+              <div className="overflow-hidden bg-[#F4F1EA] aspect-[4/3] flex items-center justify-center">
                 <Image src={facebookImg} width={1440} height={1029} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px" alt="Sequoia Sex Toys Facebook business page with branded cover photo and curated posts | Social media by Black Rabbit Creative" className="w-full h-full object-cover" />
               </div>
               <div className="mt-3 pt-3 border-t border-white/10">

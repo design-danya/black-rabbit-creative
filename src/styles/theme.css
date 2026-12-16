@@ -22,6 +22,29 @@
      That is the whole point: the brand has no pure white, and this retires
      ~171 bg-white instances without touching a single component. */
   --color-white: #F4F1EA;
+
+  /* Tailwind's grey ramp is cool and blue-cast, and the site leans on it for
+     body copy and captions: text-gray-300 x17, -400 x7, -500 x5 on the home
+     page alone. The brand has exactly two neutrals and they are role-based,
+     so the ramp is folded onto them:
+       300/400 -> Concrete  #D8D3C8   the light neutral, for labels on Ink
+       500/600/700 -> Graphite #4A4844  the dark neutral, for captions on Paper
+     Graphite is never used on Ink (2.2:1) and Concrete is never used on Paper,
+     which is why the split falls where it does rather than by numeric value. */
+  --color-gray-200: #D8D3C8;
+  --color-gray-300: #D8D3C8;
+  --color-gray-400: #D8D3C8;
+  --color-gray-500: #4A4844;
+  --color-gray-600: #4A4844;
+  --color-gray-700: #4A4844;
+  --color-gray-800: #0B0B0B;
+  --color-gray-900: #0B0B0B;
+  --color-neutral-300: #D8D3C8;
+  --color-neutral-400: #D8D3C8;
+  --color-neutral-500: #4A4844;
+  --color-zinc-300: #D8D3C8;
+  --color-zinc-400: #D8D3C8;
+  --color-zinc-500: #4A4844;
   --color-black: #0B0B0B;
 
   --background: #F4F1EA;

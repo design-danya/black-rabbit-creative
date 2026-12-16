@@ -246,7 +246,7 @@ export default function PrintMaterials() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <div className="relative overflow-hidden bg-[#f5f3f0] aspect-[4/5]">
+              <div className="relative overflow-hidden bg-[#F4F1EA] aspect-[4/5]">
                 <Image
                   src={printSignageImg}
                   width={840}
@@ -268,7 +268,7 @@ export default function PrintMaterials() {
               viewport={{ once: true }}
               transition={{ delay: 0.1, duration: 0.6 }}
             >
-              <div className="relative overflow-hidden bg-[#f5f3f0] aspect-[4/5]">
+              <div className="relative overflow-hidden bg-[#F4F1EA] aspect-[4/5]">
                 <Image
                   src={labyrinthSignImg}
                   width={1800}
@@ -318,7 +318,7 @@ export default function PrintMaterials() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <div className="relative overflow-hidden bg-[#f5f3f0] aspect-[4/5] flex items-center justify-center p-6">
+              <div className="relative overflow-hidden bg-[#F4F1EA] aspect-[4/5] flex items-center justify-center p-6">
                 <Image
                   src={printBannerImg}
                   width={4032}
@@ -341,7 +341,7 @@ export default function PrintMaterials() {
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.1 }}
             >
-              <div className="relative overflow-hidden bg-[#f5f3f0] aspect-[4/5] flex items-center justify-center p-6">
+              <div className="relative overflow-hidden bg-[#F4F1EA] aspect-[4/5] flex items-center justify-center p-6">
                 <Image
                   src={shamrockTeeImg}
                   width={1620}
@@ -422,7 +422,7 @@ export default function PrintMaterials() {
                 transition={{ delay: i * 0.08, duration: 0.5 }}
                 className="group"
               >
-                <div className="relative aspect-square bg-[#f5f3f0] rounded-2xl overflow-hidden flex items-center justify-center p-4 group-hover:bg-[#eee9e4] transition-colors duration-500">
+                <div className="relative aspect-square bg-[#F4F1EA] rounded-2xl overflow-hidden flex items-center justify-center p-4 group-hover:bg-[#eee9e4] transition-colors duration-500">
                   <img
                     src={sticker.img}
                     alt={sticker.alt}
