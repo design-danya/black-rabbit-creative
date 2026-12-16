@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
 import { X, ArrowUpRight } from 'lucide-react'
 
@@ -15,7 +15,6 @@ const STORAGE_KEY = 'br_onlyness_popup_dismissed'
  */
 export function OnlynessPopup() {
   const [open, setOpen] = useState(false)
-  const ctaRef = useRef<HTMLAnchorElement>(null)
 
   useEffect(() => {
     let dismissed = false
@@ -31,7 +30,6 @@ export function OnlynessPopup() {
 
   useEffect(() => {
     if (!open) return
-    ctaRef.current?.focus()
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') dismiss()
     }
@@ -81,7 +79,6 @@ export function OnlynessPopup() {
               Six plain questions build one sentence a competitor can&apos;t claim.
             </p>
             <a
-              ref={ctaRef}
               href={TEST_URL}
               target="_blank"
               rel="noopener noreferrer"
