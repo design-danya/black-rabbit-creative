@@ -11,3 +11,12 @@ out/
 
 # Scratch dir used while building the illustration archive
 .brc-review/
+
+# Claude working files — review screenshots, audits, scratch output.
+# Not part of the site; they live on disk but stay out of the repo.
+Claude outputs/
+site-audit-*.md
+type-errors.txt
+actual-assets.txt
+figma-assets.txt
+historical-images.txt
