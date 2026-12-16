@@ -232,7 +232,7 @@ export default function Home() {
                }}
                className="relative w-full max-w-none will-change-opacity scale-[1.3] origin-center lg:translate-x-16"
             >
-              <div className="relative w-full aspect-square flex items-center justify-center" style={{ maskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)", WebkitMaskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)" }}>
+              <div className="brc-grained relative w-full aspect-square flex items-center justify-center" style={{ maskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)", WebkitMaskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)" }}>
                  <picture>
                    <source srcSet={RABBIT_WEBP} type="image/webp" />
                    <img

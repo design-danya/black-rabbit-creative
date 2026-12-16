@@ -97,7 +97,7 @@ export default function BreweryBranding() {
         {/* Background rabbit */}
         <div className="absolute inset-0 pointer-events-none z-0 flex items-center justify-end">
           <div
-            className="hidden lg:block w-[70vw] h-[70vw] max-w-[900px] max-h-[900px] scale-[1.3] opacity-30 translate-x-[25%]"
+            className="brc-grained relative hidden lg:block w-[70vw] h-[70vw] max-w-[900px] max-h-[900px] scale-[1.3] opacity-30 translate-x-[25%]"
             style={{
               maskImage:
                 "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)",

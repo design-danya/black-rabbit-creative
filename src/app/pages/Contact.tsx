@@ -100,7 +100,7 @@ export default function Contact() {
     canonical: "/contact",
   });
   return (
-    <div className="bg-white min-h-screen pt-28 pb-16 px-6">
+    <div className="bg-[#0B0B0B] text-[#F4F1EA] min-h-screen pt-28 pb-16 px-6">
       <div className="max-w-3xl w-full mx-auto">
 
         {/* Heading */}
@@ -120,7 +120,7 @@ export default function Contact() {
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.15 }}
-          className="flex flex-wrap gap-x-12 gap-y-4 mb-10 pb-10 border-b border-gray-100"
+          className="flex flex-wrap gap-x-12 gap-y-4 mb-10 pb-10 border-b border-white/15"
         >
           <div>
             <span className="block text-[11px] font-bold uppercase tracking-widest text-[#8869fd] mb-1">Email</span>
@@ -145,7 +145,7 @@ export default function Contact() {
         </motion.div>
 
         {/* Divider */}
-        <div className="border-t border-gray-100 mb-10" />
+        <div className="border-t border-white/15 mb-10" />
 
         {/* Moxie booking — full width */}
         <motion.div
@@ -160,7 +160,7 @@ export default function Contact() {
         </motion.div>
 
         {/* Divider */}
-        <div className="border-t border-gray-100 my-10" />
+        <div className="border-t border-white/15 my-10" />
 
         {/* Reviews Widget */}
         <motion.div
@@ -172,7 +172,7 @@ export default function Contact() {
             Reviews
           </h3>
           <div className="border border-black/10 bg-[#F4F1EA] p-6 md:p-8">
-            <div className="flex items-center gap-1 text-[#f4b400] text-xl mb-4" aria-label="5 star reviews">
+            <div className="flex items-center gap-1 text-[#0B0B0B] text-xl mb-4" aria-label="5 star reviews">
               ★★★★★
             </div>
 

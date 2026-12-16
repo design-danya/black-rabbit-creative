@@ -32,16 +32,7 @@ body {
    is the default and the dark-section rule follows to win on source order.
    This should collapse into a real token when the accent becomes one.
    -------------------------------------------------------------------------- */
-.text-\[\#8869fd\] { color: #4A4844; }
-
-.bg-black .text-\[\#8869fd\],
-.bg-\[\#0B0B0B\] .text-\[\#8869fd\],
-.bg-\[\#111\] .text-\[\#8869fd\],
-.bg-\[\#0d2e1a\] .text-\[\#8869fd\],
-.bg-\[\#0a0f1a\] .text-\[\#8869fd\],
-.bg-\[\#0a0a14\] .text-\[\#8869fd\] {
-  color: #D8D3C8;
-}
+/* (replaced by the inherited-custom-property block at the end of this file) */
 
 /* Square corners and a focus ring that is never removed (Brand Guidelines p38:
    44x44 tap targets, 2 px Rabbit Black outline). */
@@ -215,3 +206,90 @@ body {
    Basic Balance's own documented colours inside the case studies are left
    exactly as they are - those belong to the client.) */
 .bg-\[\#5a2d82\], .bg-\[\#3a2a52\], .bg-\[\#4a2060\] { background-color: #0B0B0B; }
+
+
+/* === Ground-aware colour, done properly ==================================
+   The first attempt matched on ancestor classes (`.bg-black .text-[...]`).
+   That silently missed every ground it did not list - bg-neutral-950 among
+   them - and left Graphite sitting on Ink at 2.17:1, which the guide forbids
+   outright ("Graphite: captions, labels on Paper. Never on Ink").
+
+   Custom properties inherit, so instead each ground declares what its quiet
+   text colour is, and every descendant picks it up at any depth. A Paper
+   panel nested inside an Ink section resets it on the way back down. Nothing
+   to keep in sync.
+   ======================================================================== */
+:root { --brc-quiet: #4A4844; }                 /* Graphite: Paper is default */
+
+.bg-black, .bg-\[\#0B0B0B\], .bg-\[\#111\],
+.bg-neutral-950, .bg-neutral-900, .bg-zinc-950, .bg-zinc-900,
+.bg-gray-950, .bg-gray-900, .bg-stone-950, .bg-stone-900,
+.bg-\[\#0d2e1a\], .bg-\[\#0a0f1a\], .bg-\[\#0a0a14\],
+.bg-\[\#1F2010\], .bg-\[\#1f2431\], .bg-\[\#1a2a1a\],
+.bg-\[\#2a1854\], .bg-\[\#4a2d7a\], .bg-\[\#3d2a5e\],
+.bg-\[\#3a1f5a\], .bg-\[\#3a1a5c\], .bg-\[\#4A4844\] {
+  --brc-quiet: #D8D3C8;                          /* Concrete: labels on Ink */
+}
+
+/* Paper panels put it back, however deeply they sit inside an Ink section. */
+.bg-white, .bg-\[\#F4F1EA\], .bg-\[\#E6E2D3\], .bg-\[\#EBE6DE\],
+.bg-\[\#eee9e4\], .bg-\[\#e4eaf5\] { --brc-quiet: #4A4844; }
+
+.text-\[\#8869fd\], .text-\[\#a894f0\] { color: var(--brc-quiet); }
+
+/* The Tailwind grey ramp folded onto the same two brand values. */
+.text-gray-300, .text-gray-400, .text-gray-500, .text-gray-600,
+.text-neutral-300, .text-neutral-400, .text-neutral-500, .text-neutral-600,
+.text-zinc-300, .text-zinc-400, .text-zinc-500, .text-zinc-600 {
+  color: var(--brc-quiet);
+}
+
+/* === Opacity floors =====================================================
+   Measured against the real grounds rather than guessed:
+     Paper on Ink  needs /50 to clear 4.5:1   (/40 is 3.48:1, /30 is 2.44:1)
+     Ink on Paper  needs /60 to clear 4.5:1   (/50 is 3.60:1, /30 is 2.01:1)
+   There were ~230 faded-white instances, most at /40 and /50. Everything
+   under the floor comes up to 72%, which is 9.1:1 on Ink and 7.5:1 on Paper
+   - clearly white to the eye, as asked, with /80 and up still reading as the
+   brighter tier so the hierarchy survives. Borders and hairlines are left
+   alone: they are allowed to be quiet.
+   ======================================================================== */
+.text-white\/15, .text-white\/20, .text-white\/25, .text-white\/30,
+.text-white\/35, .text-white\/40, .text-white\/45, .text-white\/50,
+.text-white\/55, .text-white\/60, .text-white\/65 {
+  color: rgb(244 241 234 / 0.72);
+}
+.text-black\/30, .text-black\/40, .text-black\/50,
+.text-black\/55, .text-black\/60, .text-black\/65 {
+  color: rgb(11 11 11 / 0.72);
+}
+
+
+/* === Grain over the rabbit ===============================================
+   The rabbit is a crisp illustration sitting on a ground that has texture,
+   so it read as pasted on rather than as part of the surface. This runs the
+   ground's own speckle across it.
+
+   Neither brand texture works straight here: ink-static averages 16/255, so
+   multiplying it over a white rabbit crushes it to black, and screening it
+   does nothing because screen(white, anything) is white. rabbit-grain.webp
+   is the *same speckle pattern* from ink-static, re-centred on 237/255 with
+   its variation amplified, so a multiply reads as film grain across the
+   light areas (255 drops to roughly 216-255) instead of as a dark wash.
+
+   The overlay sits inside the same radial mask as the rabbit, so it fades
+   out exactly where the rabbit does. The GIF itself is untouched.
+   ======================================================================== */
+.brc-grained { position: relative; }
+.brc-grained::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/assets/brand/rabbit-grain.webp");
+  background-size: 300px 300px;
+  background-repeat: repeat;
+  mix-blend-mode: multiply;
+  opacity: 0.9;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) { .brc-grained::after { opacity: 0.9; } }
