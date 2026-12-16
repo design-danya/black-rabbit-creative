@@ -217,7 +217,7 @@ export default function Services() {
             className="inline-block font-black uppercase underline-offset-[0.12em] decoration-[0.05em] hover:underline"
             style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}
           >
-            Let's talk about it
+            Start a project
           </Link>
         </motion.div>
       </div>

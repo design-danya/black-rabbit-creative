@@ -287,8 +287,8 @@ export default function PressAwards() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="font-black uppercase max-w-[9em] mt-8 mb-8"
-            style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}
+            className="font-black uppercase max-w-[9em] lg:max-w-[54%] mt-8 mb-8"
+            style={{ fontSize: "clamp(3rem, 6.4vw, 6.25rem)", lineHeight: 0.9 }}
           >
             Ready to build something{" "}
             <em className="not-italic text-[#8869fd]">award-winning?</em>

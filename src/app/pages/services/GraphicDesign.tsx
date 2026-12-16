@@ -382,7 +382,7 @@ export default function GraphicDesign() {
                 className="group brc-btn"
               >
                 <span className="relative z-10 flex items-center gap-3">
-                  Inquire <ArrowRight size={13} />
+                  Start a project <ArrowRight size={13} />
                 </span>
               </Link>
             </div>

@@ -44,6 +44,38 @@ const bestFit = [
 
 const workItems = [
   {
+    src: "/assets/work/elm-city-cans/peachy-keene-set.webp",
+    alt: "Elm City Brewing Peachy Keene peach kölsch cans, front and back, with illustrated peaches",
+    name: "Elm City Brewing",
+    label: "Peachy Keene Can Label",
+    bg: "bg-[#0B0B0B]",
+    award: false,
+  },
+  {
+    src: "/assets/work/elm-city-cans/keene-kolsch.webp",
+    alt: "Elm City Brewing Keene Kölsch can with hand-drawn lettering",
+    name: "Elm City Brewing",
+    label: "Keene Kölsch Can Label",
+    bg: "bg-[#0B0B0B]",
+    award: false,
+  },
+  {
+    src: "/assets/work/elm-city-cans/peachy-keene.webp",
+    alt: "Elm City Brewing Peachy Keene can, two illustrated peaches on a branch",
+    name: "Elm City Brewing",
+    label: "Peachy Keene, Front",
+    bg: "bg-[#0B0B0B]",
+    award: false,
+  },
+  {
+    src: "/assets/work/elm-city-cans/keene-kolsch-set.webp",
+    alt: "Elm City Brewing Keene Kölsch cans, front and back, with an illustrated squirrel",
+    name: "Elm City Brewing",
+    label: "Keene Kölsch, Front and Back",
+    bg: "bg-[#0B0B0B]",
+    award: false,
+  },
+  {
     src: sequoiaFlatImg,
     alt: "Sequoia Sex Toys – box flat design with floral pattern",
     name: "Sequoia Sex Toys",
@@ -339,6 +371,10 @@ export default function PackagingDesign() {
               </motion.div>
             ))}
           </div>
+          <div className="flex flex-wrap gap-3 mt-12">
+            <Link href="/work/granite-roots-brewing" className="brc-btn">See the award-winning label <ArrowRight size={14} /></Link>
+            <Link href="/work" className="brc-btn-2">See all work</Link>
+          </div>
         </div>
       </section>
 
@@ -517,7 +553,7 @@ export default function PackagingDesign() {
                 className="group brc-btn"
               >
                 <span className="relative z-10 flex items-center gap-3">
-                  Inquire <ArrowRight size={13} />
+                  Start a project <ArrowRight size={13} />
                 </span>
               </Link>
             </div>

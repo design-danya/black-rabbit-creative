@@ -246,7 +246,7 @@ export default function Home() {
                 loading="lazy"
                 decoding="async"
               />
-              <Link href="/contact" className="brc-btn">Inquire</Link>
+              <Link href="/contact" className="brc-btn">Start a project</Link>
             </div>
 
             <div className="lg:col-span-7 order-1 lg:order-2 space-y-5 text-lg leading-[1.5] max-w-[38em]">
