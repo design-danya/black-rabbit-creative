@@ -98,11 +98,10 @@ export default function GraphicDesign() {
 
       {/* ─── DESIGNED TO SUPPORT ─── */}
       <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-16 py-20 lg:py-28 border-t border-[#0B0B0B]">
-        <div className="max-w-[1312px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
+        <div className="max-w-[1312px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
 
           {/* Left: Capabilities */}
           <motion.div
-            className="lg:col-span-7"
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -128,7 +127,6 @@ export default function GraphicDesign() {
 
           {/* Right: Philosophy copy */}
           <motion.div
-            className="lg:col-span-5"
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
