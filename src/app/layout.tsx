@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: '%s | Black Rabbit Creative',
   },
   description:
-    'Brand identity, logo, and packaging design for product-based businesses. A Portsmouth, NH studio building brands that stand apart from their competition.',
+    'Brand identity, logo, and packaging design for businesses across New England. A Portsmouth, NH studio that draws brands by hand so they look like no one else.',
   authors: [{ name: 'Black Rabbit Creative' }],
   creator: 'Black Rabbit Creative',
   robots: {
@@ -31,14 +31,14 @@ export const metadata: Metadata = {
     siteName: 'Black Rabbit Creative',
     title: 'Black Rabbit Creative — Branding & Packaging Design',
     description:
-      'Brand identity, logo, and packaging design for product-based businesses across New England. Based in Portsmouth, NH.',
+      'Brand identity, logo, and packaging design for businesses across New England. Based in Portsmouth, NH.',
     // og image supplied by src/app/opengraph-image.tsx (file convention)
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Black Rabbit Creative — Branding & Packaging Design',
     description:
-      'Brand identity, logo, and packaging design for product-based businesses across New England.',
+      'Brand identity, logo, and packaging design for businesses across New England.',
     // twitter image supplied by src/app/opengraph-image.tsx (file convention)
   },
   alternates: {

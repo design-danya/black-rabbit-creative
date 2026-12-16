@@ -105,8 +105,7 @@ export default async function OpengraphImage() {
               maxWidth: 880,
             }}
           >
-            Brand identity, logo &amp; packaging design for product-based
-            businesses across New England — Portsmouth, NH.
+            Brand identity, logo &amp; packaging design for businesses across New England — Portsmouth, NH.
           </div>
         </div>
       </div>

@@ -14,7 +14,7 @@ export const organizationSchema = {
   '@id': `${SITE_URL}/#organization`,
   name: 'Black Rabbit Creative',
   description:
-    'Black Rabbit Creative is a brand identity and packaging design studio in Portsmouth, NH. Brand strategy, visual identity systems, logo design, and production-ready packaging for product-based businesses across New England.',
+    'Black Rabbit Creative is a brand identity and packaging design studio in Portsmouth, NH. Brand strategy, visual identity systems, logo design, and production-ready packaging for businesses across New England.',
   url: `${SITE_URL}/`,
   telephone: '+18024160905',
   image: `${SITE_URL}/assets/Black_Rabbitv3-16.png`,
@@ -139,7 +139,7 @@ export function serviceSchema(opts: {
     ],
     audience: {
       '@type': 'BusinessAudience',
-      name: 'Product-based businesses, breweries and founder-led brands',
+      name: 'Small businesses, product brands, breweries and founder-led companies',
     },
   }
 }

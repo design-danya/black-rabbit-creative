@@ -273,7 +273,7 @@ export default function About() {
       <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
           <h2 className="font-black uppercase max-w-[10em] mb-12 lg:mb-16" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.9 }}>
-            Get in touch
+            Start a project
           </h2>
 
           <motion.div

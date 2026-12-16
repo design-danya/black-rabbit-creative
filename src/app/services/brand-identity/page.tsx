@@ -5,7 +5,7 @@ import BrandIdentity from '../../pages/services/BrandIdentity'
 
 export const metadata: Metadata = {
   title: 'Brand Identity Design',
-  description: "Strategic brand identity design — positioning, voice, logo systems, and complete visual guidelines for product-based businesses in New Hampshire and New England.",
+  description: "Strategic brand identity design — positioning, voice, logo systems, and complete visual guidelines for businesses in New Hampshire and New England.",
   alternates: {
     canonical: '/services/brand-identity',
   },
@@ -18,7 +18,7 @@ export default function BrandIdentityPage() {
         schema={[
           serviceSchema({
             name: 'Brand Identity Design',
-            description: 'Strategic brand identity systems — positioning, voice, logo, typography, color and brand guidelines — for product-based businesses.',
+            description: 'Strategic brand identity systems — positioning, voice, logo, typography, color and brand guidelines — for businesses across New England.',
             path: '/services/brand-identity',
           }),
           breadcrumbSchema([

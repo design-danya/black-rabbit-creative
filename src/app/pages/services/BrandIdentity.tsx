@@ -232,15 +232,13 @@ export default function BrandIdentity() {
               <em className="not-italic brc-mark">system.</em>
             </h2>
             <p className="text-lg leading-[1.5] mb-6">
-              Your brand identity is the sum of every visual and verbal signal
-              your business sends to the world. Done well, it works quietly and
-              powerfully — building recognition, trust, and desirability over
-              time.
+              Your brand identity is everything people see and read from your
+              business: the logo, the colors, the type, the words. When it all
+              agrees, people recognize you faster and trust you sooner.
             </p>
             <p className="text-lg leading-[1.5]">
-              We create brand identities that are not just beautiful, but
-              strategically engineered — designed to communicate the right
-              things to the right people, and to endure.
+              I start with what only your business can say. Then I draw a brand
+              that says it, with rules simple enough for you to use on your own.
             </p>
           </motion.div>
 
@@ -494,7 +492,7 @@ export default function BrandIdentity() {
                   className="group brc-btn"
                 >
                   <span className="relative z-10 flex items-center gap-3">
-                    Inquire about this package <ArrowRight size={13} />
+                    Ask about this package <ArrowRight size={13} />
                   </span>
                 </Link>
               </motion.div>

@@ -380,7 +380,7 @@ export default function BreweryBranding() {
               href="/contact"
               className="group brc-btn"
             >
-              Get in touch
+              Start a project
               <ArrowRight
                 size={14}
                 className="group-hover:translate-x-1 transition-transform"

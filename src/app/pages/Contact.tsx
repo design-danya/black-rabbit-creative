@@ -116,7 +116,7 @@ export default function Contact() {
           </div>
           <h1 className="brc-display font-black uppercase mb-6" style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}>Let's Talk</h1>
           <p className="text-lg leading-[1.5] max-w-[34em]">
-            Ready to start your next project? Fill out the form below or reach us directly.
+            Tell me about your project in the form below. If you'd rather talk first, email me, call me, or book a discovery call.
           </p>
         </motion.div>
 
@@ -182,7 +182,7 @@ export default function Contact() {
             </p>
 
             <p className="text-sm md:text-base text-black/60 leading-relaxed mb-6 max-w-xl">
-              Your feedback helps future clients feel confident choosing a creative partner.
+              A few honest sentences help the next person decide.
             </p>
 
             <a

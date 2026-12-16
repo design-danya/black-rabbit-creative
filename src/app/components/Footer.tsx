@@ -152,9 +152,8 @@ export function Footer() {
             />
             <p className="text-sm text-gray-400 max-w-xs leading-relaxed">
               Brand identity, logo design, graphic design &amp; packaging
-              design studio in Portsmouth, NH — specializing in product-based
-              businesses and visual identity systems for bold brands
-              across New England.
+              design studio in Portsmouth, NH. I draw brands by hand for
+              businesses across New England.
             </p>
           </div>
 

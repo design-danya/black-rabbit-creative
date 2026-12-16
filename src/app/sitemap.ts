@@ -22,7 +22,7 @@ type Entry = {
 
 const PAGES: Entry[] = [
   { path: '/',                              lastModified: '2026-12-16', priority: 1,   changeFrequency: 'weekly'  },
-  { path: '/work',                          lastModified: '2026-09-10', priority: 0.9, changeFrequency: 'weekly'  },
+  { path: '/work',                          lastModified: '2026-12-16', priority: 0.9, changeFrequency: 'weekly'  },
   { path: '/services',                      lastModified: '2026-12-16', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/services/brand-identity',       lastModified: '2026-12-16', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/services/logo-design',          lastModified: '2026-12-16', priority: 0.8, changeFrequency: 'monthly' },

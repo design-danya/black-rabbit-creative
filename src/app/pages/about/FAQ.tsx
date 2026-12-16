@@ -111,7 +111,7 @@ export default function FAQ() {
               className="group brc-btn"
             >
               <span className="relative z-10 flex items-center gap-3">
-                Get in touch <ArrowRight size={14} />
+                Start a project <ArrowRight size={14} />
               </span>
             </Link>
           </motion.div>

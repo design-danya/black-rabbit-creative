@@ -33,9 +33,9 @@ interface PressRow {
 }
 
 const majorAwards: AwardRow[] = [
-  { year: "2024", award: "Advanced Achievement Award", org: "Full Sail University", desc: "Awarded for exceptional mastery and leadership; only one per cohort." },
+  { year: "2024", award: "Advanced Achievement Award", org: "Full Sail University", desc: "For mastery and leadership. One is given per cohort." },
   { year: "2024", award: "Course Director Award", org: "Full Sail University", desc: "Recognized for leadership and mastery in the Copywriting course." },
-  { year: "2021", award: "Goldman Sachs 10,000 Small Businesses", org: "Goldman Sachs", desc: "Participation in a prestigious business program to enhance strategic planning." },
+  { year: "2021", award: "Goldman Sachs 10,000 Small Businesses", org: "Goldman Sachs", desc: "A business education program for small business owners." },
 ];
 
 const professionalRecognition: AwardRow[] = [
@@ -54,7 +54,7 @@ const professionalRecognition: AwardRow[] = [
 
 const pressItems: PressRow[] = [
   { year: "2025", publication: "The Keene Sentinel", title: "Creative Can Beauty for the Eye of the Beer-holder", desc: "Feature on the award-winning beer label design." },
-  { year: "2024", publication: "My Keene Now Radio", title: "Monadtalk with Luca Paris, Black Rabbit Creative", desc: "Radio interview discussing design philosophy and business approach." },
+  { year: "2024", publication: "My Keene Now Radio", title: "Monadtalk with Luca Paris, Black Rabbit Creative", desc: "Radio interview on how I design and how I run the business." },
   { year: "2023", publication: "Only In Your State", title: "Dine In An Art Gallery At This Farm-To-Table Restaurant", desc: "Feature on restaurant design and branding." },
   { year: "2022", publication: "NH Business Review", title: "Local Entrepreneur Makes National Impact", desc: "Profile on business leadership and community development." },
   { year: "2021", publication: "New Hampshire Magazine", title: "Rising Stars in New Hampshire Business", desc: "Recognition as an emerging business leader." },
@@ -111,7 +111,7 @@ export default function PressAwards() {
           transition={{ duration: 0.7, delay: 0.25 }}
           className="text-lg leading-[1.5] max-w-[38em] mt-8"
         >
-          Black Rabbit Creative has consistently been recognized for excellence in design, business leadership, and community involvement across New Hampshire and beyond.
+          Two national design awards from Graphic Design USA, and the press and local recognition that came before them.
         </motion.p>
       </section>
 
@@ -162,7 +162,7 @@ export default function PressAwards() {
                   Fortified Motherhood won a 2026 Health+Wellness Design Award from Graphic Design USA, in the 25th annual edition of the program. The category spans traditional medicine, healthcare services, healthy lifestyles, self-care and public health, judged across design firms, agencies, corporations and institutions.
                 </p>
                 <p className="text-lg leading-[1.5] mt-4">
-                  It is the studio&rsquo;s second GDUSA award, after the 2025 American Package Design Award for the Granite Roots <em className="not-italic font-bold">Cheshire Czech</em> beer label &mdash; two wins in two different disciplines.
+                  It&rsquo;s my second GDUSA award. The first was the 2025 American Package Design Award for the Granite Roots <em className="not-italic font-bold">Cheshire Czech</em> beer label. One is for a can, the other for a whole brand.
                 </p>
               </div>
             </div>
@@ -300,7 +300,7 @@ export default function PressAwards() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-lg leading-[1.5] mb-8 max-w-[34em]"
           >
-            Let's create work that gets noticed — and gets results.
+            Tell me what you make, and who you don't want to be mistaken for.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 16 }}
