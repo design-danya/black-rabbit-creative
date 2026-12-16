@@ -540,7 +540,11 @@ body { overflow-x: clip; }
 .ctct-form-embed .ctct-form-footer-link { color: inherit !important; text-decoration: underline !important; }
 .ctct-form-embed .ctct-form-success { text-align: left !important; }
 .ctct-form-embed .ctct-form-success .ctct-form-header { color: #F4F1EA !important; font-size: 2.5rem !important; line-height: 1 !important; margin: 0 0 12px !important; }
+/* The footer already has this heading beside the form. */
+.ctct-form-embed .ctct-form-custom .ctct-form-header { display: none !important; }
+.ctct-form-embed .ctct-form-custom > .ctct-form-text { font-size: 16px !important; }
 @media (min-width: 640px) {
+  .ctct-form-embed .ctct-form-custom > .ctct-form-text { grid-column: 1 / -1; }
   .ctct-form-embed .ctct-form-custom { grid-template-columns: 1fr auto !important; }
   .ctct-form-embed #gdpr_text, .ctct-form-embed .ctct-form-error { grid-column: 1 / -1; }
   .ctct-form-embed #gdpr_text { order: 3; }

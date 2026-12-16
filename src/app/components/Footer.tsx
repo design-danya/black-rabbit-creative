@@ -31,7 +31,7 @@ const footerLinks = [
 // It also tries to open the account's old purple pop-up on every page;
 // globals.css keeps that hidden and restyles the form (search "ctct").
 const CC_ACCOUNT = "94ad48554a724fe816b6c1223098fdf6";
-const CC_FORM = "8db0066a-dc0e-4bc6-a521-c3848637b9fb";
+const CC_FORM = "c269bb56-fc35-45bd-afe8-06dae992c11d";
 const CC_SCRIPT = "https://static.ctctcdn.com/js/signup-form-widget/current/signup-form-widget.min.js";
 
 function NewsletterSignup() {
