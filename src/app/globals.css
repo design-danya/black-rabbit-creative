@@ -502,3 +502,45 @@ iframe[src*="jotform.com"] { filter: grayscale(1); }
 /* Entrance animations start a few pixels to the side. Without this a phone
    can be dragged sideways before they finish. clip keeps sticky working. */
 body { overflow-x: clip; }
+
+/* Constant Contact's footer form, in the site's own type and colors. Their
+   stylesheet loads late and is specific, hence the !important. */
+.ctct-popup-form, .grecaptcha-badge, .ctct-form-footer { display: none !important; }
+.ctct-form-embed, .ctct-form-embed .ctct-form-defaults {
+  background: none !important; color: #F4F1EA !important; padding: 0 !important; margin: 0 !important;
+  border-radius: 0 !important; font-family: inherit !important; max-width: none !important; width: 100% !important;
+}
+.ctct-form-embed .ctct-form-custom { display: grid !important; gap: 12px !important; grid-template-columns: 1fr !important; }
+.ctct-form-embed .ctct-form-field { margin: 0 !important; padding: 0 !important; }
+.ctct-form-embed .ctct-form-label {
+  position: absolute !important; width: 1px !important; height: 1px !important; overflow: hidden !important;
+  clip-path: inset(50%) !important; white-space: nowrap !important;
+}
+.ctct-form-embed input.ctct-form-element {
+  width: 100% !important; height: 48px !important; margin: 0 !important; padding: 0 1.25rem !important;
+  background: #F4F1EA !important; color: #0B0B0B !important; border: 1px solid #4A4844 !important;
+  border-radius: 0 !important; box-shadow: none !important; font: inherit !important; font-size: 16px !important;
+}
+.ctct-form-embed input.ctct-form-element::placeholder { color: #4A4844; opacity: 1; }
+.ctct-form-embed input.ctct-form-element:focus-visible { outline: 2px solid #F4F1EA !important; outline-offset: 2px !important; }
+.ctct-form-embed button.ctct-form-button {
+  width: auto !important; height: 48px !important; margin: 0 !important; padding: 0 1.75rem !important;
+  background: #F4F1EA !important; color: #0B0B0B !important; border: 0 !important; border-radius: 0 !important;
+  font-family: inherit !important; font-size: 16px !important; font-weight: 700 !important; cursor: pointer;
+}
+.ctct-form-embed button.ctct-form-button:hover,
+.ctct-form-embed button.ctct-form-button:focus-visible { background: #F2D21B !important; }
+.ctct-form-embed .ctct-gdpr-text, .ctct-form-embed .ctct-form-errorMessage, .ctct-form-embed .ctct-form-text {
+  color: #F4F1EA !important; font-family: inherit !important; font-size: 14px !important; line-height: 1.5 !important; margin: 0 !important;
+}
+.ctct-form-embed .ctct-form-errorMessage { font-size: 16px !important; font-weight: 700 !important; padding-bottom: 8px !important; }
+.ctct-form-embed .ctct-form-footer-link { color: inherit !important; text-decoration: underline !important; }
+.ctct-form-embed .ctct-form-success { text-align: left !important; }
+.ctct-form-embed .ctct-form-success .ctct-form-header { color: #F4F1EA !important; font-size: 2.5rem !important; line-height: 1 !important; margin: 0 0 12px !important; }
+@media (min-width: 640px) {
+  .ctct-form-embed .ctct-form-custom { grid-template-columns: 1fr auto !important; }
+  .ctct-form-embed #gdpr_text, .ctct-form-embed .ctct-form-error { grid-column: 1 / -1; }
+  .ctct-form-embed #gdpr_text { order: 3; }
+  .ctct-form-embed .ctct-form-field { grid-column: 1; }
+  .ctct-form-embed button.ctct-form-button { align-self: end; }
+}

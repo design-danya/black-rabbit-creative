@@ -1,6 +1,7 @@
 'use client'
 
 import { ArrowUpRight } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { Scratch } from './GuidePage'
@@ -25,30 +26,77 @@ const footerLinks = [
   { name: "Contact", path: "/contact" },
 ];
 
-// Constant Contact's embed widget was removed: it pulled in Google reCAPTCHA
-// and the account's pop-up form, which rendered as stray white bars and added
-// heavy third-party JS to every page. This is the clean, accessible markup;
-// wire its action to a hosted CC signup URL (or a route handler) to submit.
+// Constant Contact's own form, so sign-ups land in the account and keep its
+// spam check. Their script is heavy, so it loads only when the footer is near.
+// It also tries to open the account's old purple pop-up on every page;
+// globals.css keeps that hidden and restyles the form (search "ctct").
+const CC_ACCOUNT = "94ad48554a724fe816b6c1223098fdf6";
+const CC_FORM = "8db0066a-dc0e-4bc6-a521-c3848637b9fb";
+const CC_SCRIPT = "https://static.ctctcdn.com/js/signup-form-widget/current/signup-form-widget.min.js";
+
 function NewsletterSignup() {
+  const slot = useRef<HTMLDivElement>(null);
+  const [state, setState] = useState<"waiting" | "ready" | "failed">("waiting");
+
+  useEffect(() => {
+    const el = slot.current;
+    if (!el) return;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+
+    const filled = new MutationObserver(() => {
+      const button = el.querySelector<HTMLButtonElement>(".ctct-form-button");
+      if (!button) return;
+      button.textContent = "Subscribe";
+      el.querySelector("input[type=email]")?.setAttribute("placeholder", "you@company.com");
+      clearTimeout(timer);
+      filled.disconnect();
+      setState("ready");
+    });
+    filled.observe(el, { childList: true, subtree: true });
+
+    const near = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        near.disconnect();
+        timer = setTimeout(() => setState("failed"), 10000);
+        if (document.getElementById("ctct-widget")) return;
+        (window as unknown as { _ctct_m: string })._ctct_m = CC_ACCOUNT;
+        const s = document.createElement("script");
+        s.id = "ctct-widget";
+        s.async = true;
+        s.src = CC_SCRIPT;
+        s.onerror = () => setState("failed");
+        document.body.appendChild(s);
+      },
+      { rootMargin: "600px" }
+    );
+    near.observe(el);
+
+    return () => {
+      near.disconnect();
+      filled.disconnect();
+      clearTimeout(timer);
+    };
+  }, []);
+
   return (
-    <div className="flex flex-col sm:flex-row gap-3 max-w-xl">
-      {/* The placeholder is not an accessible name — it vanishes on input and
-          screen readers treat it inconsistently. Real label, visually hidden. */}
-      <label htmlFor="newsletter-email" className="sr-only">
-        Email address
-      </label>
-      <input
-        id="newsletter-email"
-        name="email"
-        type="email"
-        autoComplete="email"
-        placeholder="you@company.com"
-        className="brc-field flex-1"
-      />
-      <button className="group brc-btn whitespace-nowrap">
-        Subscribe
-        <ArrowUpRight size={13} className="group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
-      </button>
+    <div className="min-h-[190px]">
+      {/* Filled in by Constant Contact, so React never touches what is inside. */}
+      <div ref={slot}>
+        <div className="ctct-inline-form" data-form-id={CC_FORM} suppressHydrationWarning />
+      </div>
+      {state === "ready" && (
+        <p className="text-sm leading-[1.5] mt-2">
+          Protected by reCAPTCHA. Google&rsquo;s{" "}
+          <a className="underline" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and{" "}
+          <a className="underline" href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Terms</a> apply.
+        </p>
+      )}
+      {state === "failed" && (
+        <a href="mailto:hello@blackrabbit-creative.com?subject=Add%20me%20to%20the%20newsletter" className="brc-btn">
+          Email me to join the list
+        </a>
+      )}
     </div>
   );
 }
@@ -80,7 +128,7 @@ export function Footer() {
 
       {/* Constant Contact Inline Form */}
       <div className="border-b border-white/15 py-12">
-        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 grid md:grid-cols-12 gap-6 items-center">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 grid md:grid-cols-12 gap-6 items-start">
           <h3 className="text-xs uppercase tracking-[0.2em] text-[#8869fd] md:col-span-4">Stay in the Loop</h3>
           <div className="md:col-span-8 md:justify-self-end w-full max-w-xl">
             <NewsletterSignup />
