@@ -75,7 +75,7 @@ export default function Collaborators() {
                 alt="Boynton Waldron Doleac Woodman & Scott, P.A."
                 width={600}
                 height={400}
-                className="w-[150px] h-auto"
+                className="w-[174px] h-auto bg-[#FFFFFF] p-3"
                 loading="lazy"
               />
             </div>
