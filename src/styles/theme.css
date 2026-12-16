@@ -172,6 +172,11 @@
   --font-serif: "vinila-compressed", "Vinila Compressed", "Oswald", "Arial Narrow", sans-serif;
   --font-display: "vinila-compressed", "Vinila Compressed", "Oswald", "Arial Narrow", sans-serif;
   --font-mono: "galix-mono", "Galix Mono", "Courier New", monospace;
+  /* The tag layer. Deliberately no fallback: p30 says "No fallback. Never
+     fake the tag in another font. Use the file or leave it out." The
+     TagWord component enforces that - it renders nothing unless the real
+     face has loaded. */
+  --font-tag: "subway-berlin-sc";
 }
 
 @layer base {

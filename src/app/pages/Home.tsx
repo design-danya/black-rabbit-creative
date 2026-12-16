@@ -22,6 +22,7 @@ import Link from 'next/link';
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { ReviewsMarquee } from "../components/ReviewsMarquee";
 import { ClientLogoMarquee } from "../components/ClientLogoMarquee";
+import { TagWord } from "../components/TagWord";
 import { useSEO } from "../components/useSEO";
 
 // Animated WebP is served to browsers that support it (~776KB); the original
@@ -553,8 +554,22 @@ export default function Home() {
       </section>
 
       {/* ─── REVIEWS ─── */}
-      <section className="bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
-        <div className="max-w-6xl mx-auto">
+      <section className="relative bg-[#0B0B0B] text-white px-6 md:px-14 lg:px-20 py-20 md:py-28 border-t border-white/5">
+        {/* THE TAG LAYER - one Subway Berlin word, Marker Yellow, on open Ink.
+            p29: "One Subway word per layout, on Ink or a dark photo. Full
+            strength... Used twice, it's decoration." So there is exactly one
+            on this page, and it sits in the open Ink to the right of the
+            heading rather than crossing it. Size is >= the H2 beside it, per
+            p26, and it is rotated 5 deg, inside the guide's 3-8 deg.
+            This is the one yellow thing in this frame: Pattern D behind the
+            section is Paper on Ink, not yellow. */}
+        <TagWord
+          word="Distinct"
+          rotate={-5}
+          className="absolute hidden lg:block"
+          style={{ top: "2.6rem", right: "4.5rem", fontSize: "clamp(3.5rem, 7vw, 7rem)" }}
+        />
+        <div className="relative max-w-6xl mx-auto">
           <span className="block text-[10px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
             What clients say
           </span>
