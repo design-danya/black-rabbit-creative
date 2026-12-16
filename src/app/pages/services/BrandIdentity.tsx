@@ -20,8 +20,8 @@ const lobsterHoodieImg = "/assets/3600427455a05045405b90350f411e3023b4f419.png";
  * they are conditions of the engagement, not differentiators.
  */
 const packageNotes = [
-  "One concept, not a menu. Three marks get built so they can be judged at real size. One gets finished and presented.",
-  "Start dates are held by a signed agreement and a cleared deposit — a signature alone doesn\u2019t hold a slot.",
+  "You choose from three directions, each with its reasons. The one you pick gets drawn, tested and finished.",
+  "Start dates are held by a signed agreement and a cleared first payment — a signature alone doesn\u2019t hold a slot.",
 ];
 
 const SCOPE_NOTE =
@@ -59,24 +59,24 @@ const packages: Package[] = [
         num: "1",
         title: "Research, Strategy & Direction",
         when: "Weeks 1–3",
-        desc: "Audience, competitors, messaging, and an approved creative direction",
+        desc: "Audience, competitors, messaging, and three directions to choose from",
       },
       {
         num: "2",
         title: "Design Production",
-        when: "Weeks 4–7",
+        when: "Weeks 4–6",
         desc: "The full visual system, built and tested",
       },
       {
         num: "3",
         title: "Brand Presentation",
-        when: "Weeks 8–10",
+        when: "Weeks 7–8",
         desc: "One direction, fully realized",
       },
       {
         num: "4",
         title: "Guidelines & Delivery",
-        when: "Weeks 11–12",
+        when: "Weeks 9–12",
         desc: "Guidelines, final files, handover",
       },
     ],
@@ -84,12 +84,12 @@ const packages: Package[] = [
     deliverables: [
       "Brand strategy and presentation",
       "Complete logo system — primary, secondary, submarks",
-      "Custom illustrations and pattern",
+      "6–10 hand-drawn illustrations and a pattern",
       "Color and type systems",
       "22-page brand guidelines, plus a 4-page quick reference",
       "Final files in AI, PDF and PNG — EPS and SVG on request",
       "Handover call",
-      "8 rounds of revisions",
+      "8 rounds of revisions, two per stage",
     ],
     notes: packageNotes,
     example: {
@@ -109,7 +109,7 @@ const packages: Package[] = [
       {
         num: "1",
         title: "Mini Strategy & Mood Boards",
-        desc: "Positioning, competitors, and two directions to choose from",
+        desc: "Positioning, competitors, and three directions to choose from",
       },
       {
         num: "2",
@@ -119,7 +119,7 @@ const packages: Package[] = [
       {
         num: "3",
         title: "Guidelines & Wrap-Up",
-        desc: "4-page Brand Guide, final files, handover",
+        desc: "Brand Guide, final files, handover",
       },
     ],
     scopeNote: SCOPE_NOTE,
@@ -128,10 +128,10 @@ const packages: Package[] = [
       "Logo suite — primary, secondary, mark",
       "3–5 illustrations or one pattern set",
       "Color palette and font pairings",
-      "4-page Brand Guide",
+      "Brand Guide, 4 to 6 pages",
       "Final files in AI, PDF and PNG — EPS and SVG on request",
       "Handover call",
-      "6 rounds of revisions",
+      "6 rounds of revisions, two per stage",
     ],
     notes: packageNotes,
     example: {
@@ -141,26 +141,47 @@ const packages: Package[] = [
   },
 ];
 
+const starts = [
+  {
+    title: "From zero",
+    body: "You only launch once. Start with research, choose from three directions with reasons, and launch looking like you've been here for years.",
+    link: "See Fortified Motherhood",
+    href: "/work/fortified-motherhood",
+  },
+  {
+    title: "Grown past it",
+    body: "You don't need a new logo. You need the one you have to work everywhere. I keep what people know, fix what fails and write down the rules.",
+    link: "See Elm City Brewing",
+    href: "/work/elm-city-brewing",
+  },
+  {
+    title: "Outgrown it",
+    body: "Your business changed. Catch up without losing the people who got you here. First we reposition the brand, then we roll it out in steps.",
+    link: "See Monadnock Berries",
+    href: "/work/monadnock-berries",
+  },
+];
+
 const faqs = [
   {
     q: "What's the difference between Comprehensive and Streamlined?",
-    a: "Comprehensive Branding runs 12 weeks and builds the whole system — strategy, a full logo system, custom illustration and pattern, and 22 pages of guidelines. Streamlined Branding runs 6 weeks and delivers a complete, usable identity with a 4-page brand guide. Both are real identities; the difference is depth, not quality.",
+    a: "Comprehensive Branding runs 12 weeks and builds the whole system — strategy, a full logo system, custom illustration and pattern, and 22 pages of guidelines. Streamlined Branding runs 6 weeks and delivers a complete identity with a short brand guide. The question that decides it is who else will use the brand. If it's mostly you, choose Streamlined. If staff, printers and developers will use it too, choose Comprehensive.",
   },
   {
     q: "How long does each stage take?",
-    a: "Streamlined runs three stages of two weeks each. Comprehensive is weighted differently — three weeks on research and direction, four on design production, three on presentation and two on guidelines and delivery. Either way the pacing leaves you time to review properly rather than react.",
+    a: "Streamlined runs three stages of two weeks each. Comprehensive is weighted differently — three weeks on research and direction, three on design production, two on presentation and four on guidelines and delivery. Either way you have time to review it properly.",
   },
   {
     q: "How many revisions do I get?",
-    a: "Six rounds on Streamlined, eight on Comprehensive, spread across the project rather than saved for the end. Both work the same way: one concept is developed, not a menu of options. Three marks get built so they can be judged at real size, and one gets finished and presented.",
+    a: "Six rounds on Streamlined and eight on Comprehensive, two at each stage. You choose from three directions early on, then I develop the one you picked. If you need more rounds, I quote them first.",
   },
   {
     q: "How is pricing determined?",
-    a: "Both packages are quoted per project, based on scope and complexity. Reach out and you will get a proposal with the work and the price written down. Start dates are held by a signed agreement and a cleared deposit — a signature alone doesn't hold a slot.",
+    a: "Both packages are quoted per project, based on scope and complexity. Reach out and you will get a proposal with the work and the price written down. Payments are split by stage. A signed agreement and the first payment hold your start date.",
   },
   {
     q: "What do I need to prepare before we start?",
-    a: "Not much. A brief overview of your business, your goals, and any brands you admire is a great starting point. We guide you through everything in the Discovery or Mini Strategy session at the beginning of the project.",
+    a: "Not much. A brief overview of your business, your goals, and any brands you admire is a great starting point. I'll walk you through the rest at the start of the project.",
   },
 ];
 
@@ -295,6 +316,27 @@ export default function BrandIdentity() {
               </div>
             </div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* ─── WHERE ARE YOU STARTING ─── the guide's three audiences, so a
+          visitor can place themselves before comparing packages */}
+      <section className="bg-white text-[#0B0B0B] px-6 md:px-12 lg:px-16 py-20 lg:py-28 border-t border-[#0B0B0B]">
+        <div className="max-w-[1312px] mx-auto">
+          <h2 className="font-black uppercase mb-12 lg:mb-16" style={{ fontSize: "clamp(2.75rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}>
+            Where are you starting?
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-3 gap-y-12">
+            {starts.map((s) => (
+              <div key={s.title} className="border-t-[3px] border-[#0B0B0B] pt-4 pr-5 flex flex-col items-start gap-4">
+                <h3 className="font-black uppercase text-[2rem] lg:text-[2.5rem] leading-none">{s.title}</h3>
+                <p className="text-lg leading-[1.5]">{s.body}</p>
+                <Link href={s.href} className="brc-hit mt-auto inline-flex items-center gap-2 text-base font-bold underline underline-offset-4">
+                  {s.link} <ArrowRight size={14} />
+                </Link>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

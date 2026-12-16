@@ -290,7 +290,7 @@ export default function LogoDesign() {
               <div className="flex items-center gap-6 text-base">
                 <span>
                   Total Timeframe:{" "}
-                  <span className="text-white">4 – 6 weeks</span>
+                  <span className="text-white">5 weeks</span>
                 </span>
               </div>
             </div>
@@ -303,7 +303,7 @@ export default function LogoDesign() {
                 title: "Mood Boards",
                 weeks: "2 weeks",
                 body:
-                  "We explore 2–3 distinct strategic directions for your brand before any logo sketches happen. Each direction tells a different story about who you are.",
+                  "You choose from three directions before any logo sketches happen. Each one tells a different story about who you are, with the reasons behind it.",
               },
               {
                 title: "Logo Design Presentation",
@@ -315,7 +315,7 @@ export default function LogoDesign() {
                 title: "Offboarding",
                 weeks: "1 week",
                 body:
-                  "Final files, usage guidelines, and you're set to go.",
+                  "Final files, a usage sheet and a handover call.",
               },
             ].map((stage, i) => (
               <motion.div
@@ -352,8 +352,8 @@ export default function LogoDesign() {
                   "3 logo variations (full, icon, horizontal)",
                   "All file formats (AI, PNG, PDF)",
                   "Font pairings & color palette",
-                  "2 revision rounds included",
-                  "Ready-to-use brand assets",
+                  "2 rounds of revisions",
+                  "Usage sheet: clear space, smallest size, what not to do",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3 text-sm md:text-base text-lg leading-[1.5]">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[#F4F1EA]" />

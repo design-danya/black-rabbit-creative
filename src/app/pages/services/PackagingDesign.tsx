@@ -44,38 +44,6 @@ const bestFit = [
 
 const workItems = [
   {
-    src: "/assets/work/elm-city-cans/peachy-keene-set.webp",
-    alt: "Elm City Brewing Peachy Keene peach kölsch cans, front and back, with illustrated peaches",
-    name: "Elm City Brewing",
-    label: "Peachy Keene Can Label",
-    bg: "bg-[#0B0B0B]",
-    award: false,
-  },
-  {
-    src: "/assets/work/elm-city-cans/keene-kolsch.webp",
-    alt: "Elm City Brewing Keene Kölsch can with hand-drawn lettering",
-    name: "Elm City Brewing",
-    label: "Keene Kölsch Can Label",
-    bg: "bg-[#0B0B0B]",
-    award: false,
-  },
-  {
-    src: "/assets/work/elm-city-cans/peachy-keene.webp",
-    alt: "Elm City Brewing Peachy Keene can, two illustrated peaches on a branch",
-    name: "Elm City Brewing",
-    label: "Peachy Keene, Front",
-    bg: "bg-[#0B0B0B]",
-    award: false,
-  },
-  {
-    src: "/assets/work/elm-city-cans/keene-kolsch-set.webp",
-    alt: "Elm City Brewing Keene Kölsch cans, front and back, with an illustrated squirrel",
-    name: "Elm City Brewing",
-    label: "Keene Kölsch, Front and Back",
-    bg: "bg-[#0B0B0B]",
-    award: false,
-  },
-  {
     src: sequoiaFlatImg,
     alt: "Sequoia Sex Toys – box flat design with floral pattern",
     name: "Sequoia Sex Toys",

@@ -20,23 +20,23 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "What does Black Rabbit Creative do?",
-        a: "Black Rabbit Creative is a branding and packaging design studio that helps product-based businesses build distinctive, strategic brands. We specialize in brand identity design, packaging design, website design, SEO foundations, graphic design, and custom illustration.",
+        a: "Black Rabbit Creative is a brand identity, logo and packaging design studio in Portsmouth, New Hampshire, run by designer and illustrator Danya Pugliese. Every project is researched first, drawn by hand and built as a system, so the brand holds up everywhere it shows up.",
       },
       {
         q: "What services does Black Rabbit Creative offer?",
-        a: "Black Rabbit Creative offers brand identity design, logo design, branding strategy, rebranding, packaging design, website design, UX/UI design, SEO website optimization, brand guidelines, graphic design support, and custom illustration. We focus on strategic design services for businesses that want a strong, cohesive brand presence.",
+        a: "Brand identity design, logo design, brand strategy, rebranding, packaging design, illustration, brand guidelines and graphic design support. UX design and search basics (SEO) can be added to a brand project.",
       },
       {
         q: "Who does Black Rabbit Creative work with?",
-        a: "Black Rabbit Creative works with product-based businesses, small businesses, startups, retail brands, food and beverage brands, and growing companies that need professional branding, packaging, and design support. We especially love working with brands that want to stand out in a crowded market.",
+        a: "Small and mid-sized businesses that are ready to invest in standing apart. Most of them make a product: breweries, food and drink, wellness and retail brands. Service businesses and mission-driven organizations are welcome too.",
       },
       {
         q: "Where is Black Rabbit Creative located?",
-        a: "Black Rabbit Creative is based in New England and works with clients throughout New Hampshire, Vermont, Massachusetts, Maine, Rhode Island, and beyond.",
+        a: "The studio is in Portsmouth, New Hampshire. I work with clients across New Hampshire, Vermont, Massachusetts, Maine and Rhode Island, and remotely beyond New England.",
       },
       {
         q: "What makes Black Rabbit Creative different from other branding studios?",
-        a: "Black Rabbit Creative combines strategy, design expertise, and real business experience. We don't believe in generic branding. Every logo, package, website, and visual system is created to help your business look distinct, feel cohesive, and support long-term growth.",
+        a: "Three things. I research before I draw, and I show you what I found. I draw the work by hand. And I've owned the business on the other side of the table, so I know what a brand costs and what it has to earn.",
       },
     ],
   },
@@ -45,19 +45,19 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "Do you offer logo design?",
-        a: "Yes. Black Rabbit Creative offers logo design as part of a larger brand identity process. We create logos that are distinctive, versatile, and built to work across packaging, websites, social media, print materials, and more.",
+        a: "Yes. The logo package takes 5 weeks. You choose from three directions, then get a mark in three variations, a usage sheet, and font pairings and colors with their codes. Every mark is tested at 16 pixels, at 1 inch, in one color and reversed.",
       },
       {
         q: "Do you offer brand identity design?",
-        a: "Yes. Brand identity design is one of our core services. We create full visual identity systems that can include logos, typography, color palettes, supporting brand elements, illustration, and brand guidelines.",
+        a: "Yes, it's the core of the studio. An identity includes the strategy, a logo system, color, type, illustration or pattern, and a guide with the rules for using them. Streamlined Branding takes 6 weeks and Comprehensive Branding takes 12.",
       },
       {
         q: "Do you help with branding strategy?",
-        a: "Yes. We help businesses define brand strategy, positioning, and creative direction so the visual identity is aligned with the business goals, audience, and overall market presence.",
+        a: "Yes. Every project starts there. I look at your competitors, your customers and what you can claim that nobody else can, then build three directions from what I find.",
       },
       {
         q: "Can you help with rebranding?",
-        a: "Yes. We work with businesses that need a rebrand, brand refresh, or stronger visual direction. Whether your current branding feels outdated, inconsistent, or no longer reflects your business, we can help refine and reposition it.",
+        a: "Yes. If your brand mostly works, I keep what people already recognize, fix what fails and write down the rules. If your business has outgrown it, I start with the positioning and plan a rollout, so you don't lose the people who got you here.",
       },
     ],
   },
@@ -66,15 +66,15 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "Do you offer packaging design?",
-        a: "Yes. Packaging design is one of Black Rabbit Creative's specialties. We design product packaging that is visually strong, brand-aligned, and ready for real-world production.",
+        a: "Yes. I design labels, cans, boxes and full product lines, drawn for the brand and set up for your printer. The Granite Roots Brewing label won a 2025 GDUSA Package Design Award.",
       },
       {
         q: "What types of packaging do you design?",
-        a: "We design beer labels, food packaging, product boxes, cosmetic and wellness packaging, retail packaging systems, and packaging graphics and supporting brand elements.",
+        a: "Beer cans and labels, food packaging, product boxes, cosmetic and wellness packaging, inserts, and label systems that can grow as you add products.",
       },
       {
         q: "Can you design packaging for product-based businesses?",
-        a: "Yes. We specialize in packaging design for product-based businesses and understand how packaging affects shelf presence, customer perception, and brand recognition.",
+        a: "Yes, that's most of what I do. I ran a product business myself, so I think about the shelf, the print run and the next flavor, not only the front of the box.",
       },
     ],
   },
@@ -83,19 +83,19 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "Do you offer website design?",
-        a: "Yes. Black Rabbit Creative offers website design with a focus on user experience, strong visual branding, and conversion-driven layout. We design websites that are clear, polished, and aligned with your overall brand.",
+        a: "I design how a site should look and work as part of a brand project: the layout, the page order and how your brand behaves on screen. I don't build websites. I hand the design to your developer with the rules they need.",
       },
       {
         q: "Do you offer UX/UI design?",
-        a: "Yes. We design user-focused digital experiences that prioritize clarity, usability, and strong visual communication. Our UX/UI work supports websites that are easy to navigate and built to convert.",
+        a: "I offer UX design as an add-on to a brand project: how a page is organized, what a customer sees first and what they do next. I don't take on stand-alone UI design.",
       },
       {
         q: "Do you offer SEO services?",
-        a: "We offer SEO-focused website improvements and SEO foundations, especially as part of website projects. This can include page structure, keyword alignment, on-page optimization, and content recommendations to help your site perform better in search.",
+        a: "I offer search basics as an add-on to a brand project: page structure, titles and descriptions, and the words your customers search for. I don't run ads or monthly SEO campaigns.",
       },
       {
         q: "Can you improve an existing website?",
-        a: "Yes. We can refine and improve an existing website through design updates, homepage improvements, visual consistency, SEO recommendations, and user experience upgrades.",
+        a: "Yes, if the work is brand and UX. I can review your site, bring it in line with your brand, and give your developer a clear list of what to change and why.",
       },
     ],
   },
@@ -104,15 +104,15 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "Do you offer graphic design services?",
-        a: "Yes. We provide graphic design support for businesses that need cohesive visual materials across print and digital platforms.",
+        a: "Yes. I design print and digital pieces for businesses that need everything to look like it came from the same place.",
       },
       {
         q: "What kind of graphic design work do you do?",
-        a: "Graphic design services may include print collateral, marketing materials, product inserts, menus, flyers, social graphics, presentation design, and promotional design assets.",
+        a: "Menus, posters, flyers, stickers, product inserts, signs, presentations, social posts and event pieces.",
       },
       {
         q: "Do you offer ongoing design support?",
-        a: "Yes. We offer ongoing graphic design support for businesses that need a reliable creative partner for recurring design needs.",
+        a: "Yes. Once your brand is in place, I can keep designing for it as you need new pieces, so you don't have to explain it to someone new each time.",
       },
     ],
   },
@@ -121,11 +121,11 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "Do you offer custom illustration?",
-        a: "Yes. Black Rabbit Creative offers custom illustration for branding, packaging, and design projects. Illustration can help a brand feel more distinctive, memorable, and ownable.",
+        a: "Yes. I draw the illustrations myself, for brands, packaging and print. Nobody else has them, so nobody else looks like you.",
       },
       {
         q: "What types of illustration do you create?",
-        a: "We create custom illustrations for packaging, brand assets, icons, decorative visual elements, marketing materials, and product-focused artwork.",
+        a: "Characters, botanicals, icons, patterns, label art and posters. The GDUSA-winning Fortified Motherhood brand has eight hand-drawn botanicals, each chosen for what the plant does.",
       },
     ],
   },
@@ -134,19 +134,19 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "What is your design process?",
-        a: "Our design process typically includes discovery and strategy, creative direction, concept development, design refinement, and final file delivery. This process helps ensure the final work is both visually strong and strategically aligned.",
+        a: "Research first, then three directions with the reasons behind each one. You choose one. I draw and test it, present it in use, then hand over the files and a guide with the rules.",
       },
       {
         q: "How long does a branding project take?",
-        a: "Most branding projects take around 4 to 8 weeks depending on scope, feedback timing, and deliverables.",
+        a: "A logo takes 5 weeks. Streamlined Branding takes 6 weeks. Comprehensive Branding takes 12 weeks. Those dates hold when feedback comes back on time.",
       },
       {
         q: "How long does a website design project take?",
-        a: "Most website design projects take around 6 to 10 weeks depending on the number of pages, complexity, and content readiness.",
+        a: "UX design is added to a brand project, so it's scheduled with the rest of the work. You'll have the dates in writing before we start.",
       },
       {
         q: "How many revisions are included?",
-        a: "We typically include 2 rounds of revisions per stage so the project stays focused and efficient while still allowing room for collaboration.",
+        a: "Two rounds at each stage. That's 2 for a logo, 6 for Streamlined Branding and 8 for Comprehensive Branding. If you need more, I quote the cost before I start.",
       },
     ],
   },
@@ -155,19 +155,19 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "How much does branding cost?",
-        a: "Branding costs vary depending on the scope of the project, deliverables, and timeline. We provide custom proposals based on your specific needs.",
+        a: "It depends on how much your brand has to do and who has to use it. After we talk, you get the whole price in writing, split into payments by stage, before you sign anything.",
       },
       {
         q: "How much does packaging design cost?",
-        a: "Packaging design pricing depends on the type of product, number of SKUs, production needs, and overall project scope.",
+        a: "It depends on the product, how many versions you need and how much is drawn from scratch. You get the whole price up front.",
       },
       {
         q: "How much does website design cost?",
-        a: "Website pricing depends on the size of the site, functionality, SEO needs, and whether it is a new design or an existing site refresh.",
+        a: "UX design and search basics are priced as add-ons to a brand project, based on how many pages you have. I don't quote website builds, because I don't build them.",
       },
       {
         q: "Do you offer custom quotes?",
-        a: "Yes. Every project is scoped individually so you receive a proposal tailored to your business goals and design needs.",
+        a: "Yes. Every project gets its own proposal, with what's included, when it happens and what it costs.",
       },
     ],
   },
@@ -176,23 +176,23 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "Who is Black Rabbit Creative for?",
-        a: "Black Rabbit Creative is for businesses that want more than a generic logo or quick design fix. We work best with brands that value thoughtful strategy, strong visuals, and a distinct market presence.",
+        a: "Owners who are ready to invest in standing apart. If you're starting from zero, have grown past what you made yourself, or have outgrown your old brand, we should talk. If the lowest price matters most, a good template will serve you better.",
       },
       {
         q: "Do you work with small businesses?",
-        a: "Yes. We work with small businesses, founders, startups, and growing brands that need branding, packaging, website design, and graphic design support.",
+        a: "Yes, most of my clients are small businesses and founders. I owned two businesses in Keene, New Hampshire, before this, so I know the position you're in.",
       },
       {
         q: "Do you work with businesses outside New England?",
-        a: "Yes. While Black Rabbit Creative is based in New England, we work with clients in other locations as well.",
+        a: "Yes. Most of the work happens in files and video calls, so distance doesn't change much.",
       },
       {
         q: "Can you work with my existing team?",
-        a: "Yes. We can lead projects directly or collaborate with your in-house team, developers, marketing partners, or other creative collaborators.",
+        a: "Yes. I can work with your staff, printer, sign shop, developer or marketing person. The guide is written so someone who wasn't in the room can use the brand correctly.",
       },
       {
         q: "What if I do not have a clear vision yet?",
-        a: "That is completely normal. Part of our process is helping you clarify your direction, identify what makes your brand different, and turn that into a clear visual system.",
+        a: "That's fine, and it's common. The research and the three directions are there to help you decide. You don't need to know what you want it to look like before we talk.",
       },
     ],
   },
@@ -201,15 +201,15 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "What files do you provide?",
-        a: "We provide professional final files based on the project, which may include AI files, EPS files, PNG files, JPG files, PDF files, web-ready assets, and print-ready files.",
+        a: "AI, PDF and PNG files for print and screen, with transparent backgrounds. EPS and SVG are free if you ask.",
       },
       {
         q: "Do I get the source files?",
-        a: "Yes. Final deliverables include the appropriate source files so you can properly use your brand assets moving forward.",
+        a: "Yes. You get the working AI files along with everything else.",
       },
       {
         q: "Can you use assets I already have?",
-        a: "Yes. We can work with existing brand assets, photography, packaging files, or visual materials when appropriate.",
+        a: "Yes. If it still works, we keep it. I'll tell you what I'd carry forward, what I'd fix and why.",
       },
     ],
   },
@@ -218,19 +218,19 @@ export const faqData: FAQCategory[] = [
     items: [
       {
         q: "How do I get started with Black Rabbit Creative?",
-        a: "You can get started by reaching out through the website contact form or email. From there, we'll talk through your project, goals, and next steps.",
+        a: "Fill out the form on the contact page, or email me. We'll set up a call, and then you'll get a proposal with the work, the dates and the whole price.",
       },
       {
         q: "What should I include when I inquire?",
-        a: "Helpful information includes the type of project, your business or brand, your goals, your timeline, your budget range, and any current website or brand materials.",
+        a: "Tell me what your business makes or does, why you're doing this now, who else signs off, your budget and any date you have to hit. A link to your current site or packaging helps.",
       },
       {
         q: "Do you require a deposit?",
-        a: "Yes. A signed agreement and deposit are required before a project begins.",
+        a: "Yes. A signed agreement and the first payment hold your start date.",
       },
       {
         q: "Do you offer discovery calls?",
-        a: "Yes. Discovery calls help determine if the project is a good fit and allow us to better understand your goals before preparing a proposal.",
+        a: "Yes. It's how we both find out if this is a good fit. I'll ask about your business first and your logo second.",
       },
     ],
   },

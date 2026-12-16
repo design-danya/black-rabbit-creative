@@ -180,14 +180,6 @@ export default function BreweryBranding() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               {
-                title: "Keene Kölsch and Peachy Keene",
-                subtitle: "Can Labels for Elm City Brewing",
-                image: "/assets/work/elm-city-cans/keene-kolsch-back.webp",
-                href: "/work/elm-city-brewing",
-                tag: "New",
-                wide: true,
-              },
-              {
                 title: "Elm City Brewing",
                 subtitle: "Complete Brand Identity System",
                 image: elmCityThumb,
@@ -204,7 +196,6 @@ export default function BreweryBranding() {
             ].map((project, i) => (
               <motion.div
                 key={project.title}
-                className={"wide" in project ? "md:col-span-2" : undefined}
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -212,7 +203,7 @@ export default function BreweryBranding() {
               >
                 <Link
                   href={project.href}
-                  className={`group block relative overflow-hidden aspect-[4/3] ${"wide" in project ? "md:aspect-[2/1]" : ""}`}
+                  className="group block relative overflow-hidden aspect-[4/3]"
                 >
                   <ImageWithFallback
                     src={project.image}
