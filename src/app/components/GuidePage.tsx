@@ -6,6 +6,8 @@
  * back, and don't number sections.
  */
 
+import { TagWord } from './TagWord'
+
 /**
  * A B&W photograph from the studio library, uncoloured and unfiltered (p38).
  * Edges are cut hard: the guide rules out vignettes, so nothing fades out.
@@ -36,6 +38,33 @@ export function Photo({
       className={`block w-full object-cover ${className}`}
       style={{ objectPosition: position }}
     />
+  )
+}
+
+/** A full-width photo carrying one Subway word in its dark, quiet part. */
+export function TaggedPhoto({
+  word,
+  marks,
+  rotate = -5,
+  place,
+  ...photo
+}: {
+  word: string
+  marks?: React.ComponentProps<typeof TagWord>['marks']
+  rotate?: number
+  /** Position classes for the word. */
+  place: string
+  name: string
+  alt: string
+  position?: string
+}) {
+  return (
+    <div className="relative overflow-hidden">
+      <Photo {...photo} className="h-[clamp(260px,40vw,600px)]" />
+      <div className={`absolute ${place}`}>
+        <TagWord word={word} marks={marks} rotate={rotate} style={{ fontSize: 'clamp(3.25rem, 9vw, 8.5rem)' }} />
+      </div>
+    </div>
   )
 }
 

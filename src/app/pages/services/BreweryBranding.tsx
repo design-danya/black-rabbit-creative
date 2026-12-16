@@ -1,9 +1,9 @@
 'use client'
+import { TagWord } from "../../components/TagWord";
 import { motion } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
 import { ServiceHero } from "../../components/ServiceParts";
-import { Scratch } from "../../components/GuidePage";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import { ImageWithFallback } from "../../components/figma/ImageWithFallback";
 import { Accordion } from "../../components/Accordion";
@@ -98,9 +98,11 @@ export default function BreweryBranding() {
         layout="band"
         photo="harbor"
         alt="A wide evening sky over rooftops, trees and water"
-        position="center 30%"
+        position="center 78%"
       >
-        <Scratch mark="04" className="w-[80px] lg:w-[130px] right-[7%] top-[16%]" style={{ transform: "rotate(-10deg)" }} />
+        <div className="absolute right-[9%] bottom-[14%]">
+          <TagWord word="On tap" marks={["drips", "burst"]} rotate={-5} style={{ fontSize: "clamp(3.25rem, 9vw, 8.5rem)" }} />
+        </div>
       </ServiceHero>
 
       {/* ─── WHAT MAKES A LABEL WORK ─── */}

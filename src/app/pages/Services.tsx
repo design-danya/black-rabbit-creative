@@ -1,8 +1,9 @@
 'use client'
+import { TagWord } from "../components/TagWord";
 import { motion } from "motion/react";
 import Link from 'next/link';
 import { ArrowUpRight } from "lucide-react";
-import { Photo, Scratch } from "../components/GuidePage";
+import { Photo } from "../components/GuidePage";
 import { useSEO } from "../components/useSEO";
 
 const services = [
@@ -125,12 +126,14 @@ export default function Services() {
         {/* p38: a real place from the studio's own library, hard edges */}
         <div className="relative -mx-6 md:-mx-12 lg:-mx-16 mb-16 lg:mb-24">
           <Photo
-            name="studio"
-            alt="The Black Rabbit studio wall: framed art around a neon sign reading Distinct By Design"
-            position="center 40%"
+            name="candlelit"
+            alt="A table set for dinner in a dark, wood-paneled room, lit by one small lamp"
+            position="center 52%"
             className="h-[clamp(220px,34vw,480px)]"
           />
-          <Scratch mark="04" className="w-[80px] lg:w-[130px] right-[5%] bottom-[10%]" />
+          <div className="absolute left-[6%] bottom-[14%]">
+            <TagWord word="Drawn" marks={["burst"]} rotate={-5} style={{ fontSize: "clamp(3.25rem, 9vw, 8.5rem)" }} />
+          </div>
         </div>
 
         {/* Services list */}

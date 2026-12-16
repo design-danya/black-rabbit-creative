@@ -1,4 +1,5 @@
 'use client'
+import { TagWord } from "../components/TagWord";
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Link from 'next/link';
@@ -211,22 +212,22 @@ export default function Portfolio({ dbItems = [] }: { dbItems?: DbProject[] }) {
     <div className="bg-[#0B0B0B] text-white min-h-screen pt-28 pb-24">
 
       {/* ── Header ── */}
-      <div className="px-6 md:px-16 lg:px-24 mb-16">
+      <div className="relative px-6 md:px-12 lg:px-16 mb-16">
+        <div className="absolute hidden lg:block right-[9%] top-4">
+          <TagWord word="Proof" marks={["xstar", "swirl"]} rotate={-5} style={{ fontSize: "clamp(5rem, 9vw, 9rem)" }} />
+        </div>
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
         >
-          <span className="block text-[11px] uppercase tracking-[0.35em] text-[#8869fd] mb-6">
-            Selected Work
-          </span>
           <h1
-            className="font-black uppercase tracking-[0.07em] leading-[0.93] mb-10"
-            style={{ fontSize: "clamp(3rem, 7vw, 6.5rem)" }}
+            className="brc-display font-black uppercase"
+            style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}
           >
             Our Work
           </h1>
-          <p className="text-white/50 leading-[1.9] max-w-2xl mt-8">
+          <p className="text-lg leading-[1.5] max-w-[38em] mt-8">
             Brand identity, packaging and design work for breweries, food and
             beverage makers, retail and service businesses across New Hampshire,
             Vermont, Maine and Massachusetts. Each project below starts with
@@ -234,7 +235,7 @@ export default function Portfolio({ dbItems = [] }: { dbItems?: DbProject[] }) {
             can&rsquo;t — and carries that through to logo, typography, color,
             packaging and the everyday materials a business actually runs on.
           </p>
-          <p className="text-white/50 leading-[1.9] max-w-2xl mt-5">
+          <p className="text-lg leading-[1.5] max-w-[38em] mt-5">
             Case studies cover the brief, the strategy behind the direction, and
             the finished system. Filter by discipline below, or read the full
             write-ups for the projects that go deepest.
@@ -258,27 +259,22 @@ export default function Portfolio({ dbItems = [] }: { dbItems?: DbProject[] }) {
                  state used to be carried by colour alone, which WCAG 1.4.1
                  does not allow and which disappears in greyscale. */
               aria-pressed={active === cat}
-              className={`relative px-4 sm:px-6 py-2 text-[11px] uppercase tracking-[0.2em] border transition-all duration-300 overflow-hidden group ${
-                active === cat ? "font-bold" : "font-medium"
+              className={`relative px-4 sm:px-5 min-h-11 text-base font-bold border transition-colors duration-200 ${
+                active === cat ? "underline underline-offset-4" : "hover:bg-[#F4F1EA] hover:text-[#0B0B0B]"
               }`}
               style={{
-                borderColor: active === cat ? "#0B0B0B" : "rgba(255,255,255,0.15)",
-                borderWidth: active === cat ? 2 : 1,
-                backgroundColor: active === cat ? "#0B0B0B" : "transparent",
-                color: active === cat ? "#fff" : "rgba(255,255,255,0.45)",
+                borderColor: "#F4F1EA",
+                ...(active === cat && { backgroundColor: "#F4F1EA", color: "#0B0B0B" }),
               }}
             >
               <span className="relative z-10">{cat}</span>
-              {active !== cat && (
-                <span className="absolute inset-0 bg-white/5 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
-              )}
             </button>
           ))}
         </motion.div>
       </div>
 
       {/* ── Square Grid ── */}
-      <div className="px-6 md:px-16 lg:px-24">
+      <div className="px-6 md:px-12 lg:px-16">
         <motion.div layout className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-px bg-white/[0.04]">
           <AnimatePresence mode="popLayout">
             {filtered.map((project, i) => (
@@ -309,7 +305,7 @@ export default function Portfolio({ dbItems = [] }: { dbItems?: DbProject[] }) {
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            className="text-center py-32 text-white/20 uppercase tracking-[0.25em] text-sm"
+            className="text-center py-32 text-lg"
           >
             No projects in this category yet.
           </motion.div>
@@ -357,19 +353,19 @@ function ProjectCardInner({ project }: { project: Card }) {
         }`}
       >
         <span
-          className="block text-[9px] uppercase tracking-[0.3em] mb-1"
-          style={{ color: isLight ? "#1058CF" : "#0B0B0B" }}
+          className="block text-[13px] leading-tight mb-1"
+          style={{ color: isLight ? "#0B0B0B" : "#F4F1EA" }}
         >
           {project.category}
         </span>
         <div className="flex items-end justify-between gap-2">
           <h3
-            className="uppercase tracking-[0.06em] leading-tight text-[0.7rem] sm:text-[0.8rem] lg:text-[0.95rem]"
+            className="font-black uppercase leading-none text-[1.5rem]"
             style={{ color: isLight ? "#111" : "white" }}
           >
             {project.title}
           </h3>
-          <span className={`text-[9px] flex-shrink-0 ${isLight ? "text-black/30" : "text-white/30"}`}>
+          <span className={`text-[13px] flex-shrink-0 ${isLight ? "text-[#0B0B0B]" : "text-white"}`}>
             {project.year}
           </span>
         </div>
@@ -377,19 +373,19 @@ function ProjectCardInner({ project }: { project: Card }) {
 
       {/* Corner arrow */}
       <div className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-        <ArrowUpRight size={15} className={isLight ? "text-[#1058CF]" : "text-white"} />
+        <ArrowUpRight size={15} className={isLight ? "text-[#0B0B0B]" : "text-white"} />
       </div>
 
       {/* Award badge */}
       {"award" in project && (project as any).award && (
-        <div className="absolute top-3 left-3 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-[3px] text-[8px] uppercase tracking-[0.2em] text-white">
+        <div className="absolute top-3 left-3 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-1 text-[13px] leading-tight text-white">
           ★ {(project as any).award}
         </div>
       )}
 
       {/* Tag badge */}
       {"tag" in project && (project as any).tag && !("award" in project && (project as any).award) && (
-        <div className="absolute top-3 left-3 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-[3px] text-[8px] uppercase tracking-[0.2em] text-white">
+        <div className="absolute top-3 left-3 bg-[#0B0B0B]/90 backdrop-blur-sm px-2 py-1 text-[13px] leading-tight text-white">
           {(project as any).tag}
         </div>
       )}

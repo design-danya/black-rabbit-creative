@@ -1,4 +1,5 @@
 'use client'
+import { TaggedPhoto } from "../../components/GuidePage";
 import { motion } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
@@ -53,6 +54,8 @@ export default function FAQ() {
           Everything you need to know about working with Black Rabbit Creative — from our process and pricing to getting started on your next project.
         </motion.p>
       </section>
+
+      <TaggedPhoto name="pleasant-st" alt="A lit street sign for Pleasant Street against a black night sky" position="center 50%" word="Ask away" marks={["burst"]} rotate={-6} place="left-[5%] bottom-[12%]" />
 
       {/* ─── FAQ CATEGORIES ─── */}
       {faqData.map((category, catIdx) => (

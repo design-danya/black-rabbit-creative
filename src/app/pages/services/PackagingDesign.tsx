@@ -1,4 +1,5 @@
 'use client'
+import { TaggedPhoto } from "../../components/GuidePage";
 import { motion, AnimatePresence } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
@@ -523,6 +524,8 @@ export default function PackagingDesign() {
           </motion.div>
         </div>
       </section>
+
+      <TaggedPhoto name="sunset" alt="Low sun over a quiet path, with long shadows" position="center 70%" word="Pick me" marks={["burst", "dots"]} rotate={-6} place="left-[9%] bottom-[14%]" />
 
       {/* ─── OTHER SERVICES ─── */}
       <OtherServices

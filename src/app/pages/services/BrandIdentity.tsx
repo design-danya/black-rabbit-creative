@@ -1,4 +1,5 @@
 'use client'
+import { TaggedPhoto } from "../../components/GuidePage";
 import { motion } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
@@ -492,6 +493,8 @@ export default function BrandIdentity() {
       <BrandProcess />
       <TouchpointsWheel />
       <StateOfBrandChart />
+
+      <TaggedPhoto name="music-hall" alt="A full concert hall seen from the balcony, the stage lit in the distance" position="center 70%" word="Stand apart" marks={["swirl"]} rotate={-4} place="left-[6%] bottom-[16%]" />
 
       {/* ─── OTHER SERVICES ─── */}
       <OtherServices

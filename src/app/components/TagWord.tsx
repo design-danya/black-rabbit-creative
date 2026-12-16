@@ -2,6 +2,17 @@
 
 import { useEffect, useState } from 'react'
 
+type TagMark = 'burst' | 'dots' | 'swirl' | 'drips' | 'xstar'
+
+/* Where a writer would put each one, sized off the word so they scale with it. */
+const MARK_STYLE: Record<TagMark, React.CSSProperties> = {
+  burst: { width: '0.5em', right: '-0.42em', top: '-0.28em', transform: 'rotate(38deg)' },
+  dots: { width: '0.42em', left: '-0.56em', top: '0.46em' },
+  swirl: { width: '86%', left: '8%', top: '0.98em' },
+  drips: { width: '0.6em', left: '12%', top: '0.96em' },
+  xstar: { width: '0.34em', right: '-0.44em', top: '0.42em' },
+}
+
 /**
  * The tag layer: one Subway Berlin SC word, Marker Yellow, on Ink.
  *
@@ -33,11 +44,15 @@ export function TagWord({
   className = '',
   style,
   rotate = -5,
+  marks = [],
 }: {
   word: string
   className?: string
   style?: React.CSSProperties
   rotate?: number
+  /** Guide, Tag Marks: "Marks travel with a Subway word or an ear tag, never
+      alone. Three marks per word at most." */
+  marks?: TagMark[]
 }) {
   const [hasFace, setHasFace] = useState(false)
 
@@ -73,7 +88,12 @@ export function TagWord({
         ...style,
       }}
     >
-      {word}
+      <span className="relative inline-block whitespace-nowrap">
+        {word}
+        {marks.slice(0, 3).map((m) => (
+          <img key={m} src={`/assets/brand/tag-${m}-marker.webp`} alt="" loading="lazy" decoding="async" className="absolute max-w-none h-auto" style={MARK_STYLE[m]} />
+        ))}
+      </span>
     </span>
   )
 }

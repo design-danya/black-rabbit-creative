@@ -1,4 +1,5 @@
 'use client'
+import { TaggedPhoto } from "../../components/GuidePage";
 import Link from 'next/link';
 // build-cache-bust-v2
 import { useSEO } from "../../components/useSEO";
@@ -388,6 +389,8 @@ export default function GraphicDesign() {
           </motion.div>
         </div>
       </section>
+
+      <TaggedPhoto name="scooters" alt="Four scooters parked under a blank billboard at dusk" position="center 85%" word="Make a mark" marks={["drips"]} rotate={-4} place="left-[6%] bottom-[14%]" />
 
       {/* ─── OTHER SERVICES ─── */}
       <OtherServices

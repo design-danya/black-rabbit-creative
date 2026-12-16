@@ -1,9 +1,9 @@
 'use client'
+import { TagWord } from "../../components/TagWord";
 import { motion, AnimatePresence } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
 import { OtherServices, ServiceHero } from "../../components/ServiceParts";
-import { Scratch } from "../../components/GuidePage";
 import { LogoTypes } from "./LogoTypes";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { useState, useEffect, useCallback } from "react";
@@ -79,7 +79,9 @@ export default function LogoDesign() {
         alt="Round metal sculptures lit from inside, against a black night"
         position="center 48%"
       >
-        <Scratch mark="06" className="w-[90px] lg:w-[150px] left-[7%] top-[14%]" style={{ transform: "rotate(8deg)" }} />
+        <div className="absolute left-[6%] bottom-[14%]">
+          <TagWord word="by hand" marks={["swirl"]} rotate={-5} style={{ fontSize: "clamp(3.25rem, 9vw, 8.5rem)" }} />
+        </div>
       </ServiceHero>
 
       {/* ─── WHAT IT IS + SELECTED WORK ─── */}

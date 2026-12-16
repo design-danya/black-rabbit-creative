@@ -1,4 +1,5 @@
 'use client'
+import { TagWord } from "../../components/TagWord";
 import Link from 'next/link';
 import { motion } from "motion/react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -73,7 +74,10 @@ export default function PressAwards() {
   return (
     <div className="bg-[#0B0B0B] text-white min-h-screen">
       {/* ─── HERO ─── */}
-      <section className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-28 lg:pt-32 pb-14 lg:pb-20">
+      <section className="relative max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-28 lg:pt-32 pb-14 lg:pb-20">
+        <div className="absolute hidden lg:block right-[7%] top-[8.5rem]">
+          <TagWord word="Winner" marks={["burst"]} rotate={-5} style={{ fontSize: "clamp(4.5rem, 7.5vw, 7.5rem)" }} />
+        </div>
         <Link
           href="/about"
           className="brc-hit inline-flex items-center gap-2 text-base hover:text-[#8869fd] transition-colors mb-10"
@@ -267,7 +271,16 @@ export default function PressAwards() {
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="py-20 lg:py-28">
+      <section className="relative py-20 lg:py-28">
+        <img
+          src="/assets/brand/photo/gdusa-magazine.webp"
+          alt="The GDUSA 2026 Health + Wellness annual, held open by hand in the studio"
+          width={768}
+          height={1024}
+          loading="lazy"
+          decoding="async"
+          className="hidden lg:block absolute right-0 top-0 h-full w-[38%] object-cover"
+        />
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
           <motion.h2
             initial={{ opacity: 0, y: 24 }}

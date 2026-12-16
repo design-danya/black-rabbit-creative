@@ -1,5 +1,7 @@
 'use client'
 
+import { TagWord } from "../components/TagWord";
+import { Photo } from "../components/GuidePage";
 import { useEffect, useRef } from "react";
 import { motion } from "motion/react";
 import { useSEO } from "../components/useSEO";
@@ -107,8 +109,11 @@ export default function Contact() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="mb-10"
+          className="relative mb-10"
         >
+          <div className="absolute hidden lg:block right-[5%] top-2">
+            <TagWord word="Say hello" marks={["burst", "swirl"]} rotate={-5} style={{ fontSize: "clamp(4.5rem, 7.5vw, 7.5rem)" }} />
+          </div>
           <h1 className="brc-display font-black uppercase mb-6" style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}>Let's Talk</h1>
           <p className="text-lg leading-[1.5] max-w-[34em]">
             Ready to start your next project? Fill out the form below or reach us directly.
@@ -144,6 +149,10 @@ export default function Contact() {
           <h2 className="font-black uppercase mb-8" style={{ fontSize: "clamp(2.5rem, 5.8vw, 5.25rem)", lineHeight: 0.92 }}>Start a project</h2>
           <JotForm />
         </motion.div>
+
+        <div className="-mx-6 md:-mx-12 lg:-mx-16 mb-20 lg:mb-28">
+          <Photo name="tugboats" alt="Tugboats and the bridge on the Portsmouth waterfront at dusk" position="center 55%" className="h-[clamp(240px,36vw,520px)]" />
+        </div>
 
         {/* Moxie booking — full width */}
         <motion.div
