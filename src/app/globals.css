@@ -454,8 +454,20 @@ iframe[src*="jotform.com"] { filter: grayscale(1); }
 }
 .brc-btn   { background: var(--brc-figure); color: var(--brc-ground); }
 .brc-btn-2 { background: transparent;       color: var(--brc-figure); }
-.brc-btn:hover   { background: var(--brc-quiet-fill, #4A4844); border-color: var(--brc-quiet-fill, #4A4844); }
-.brc-btn-2:hover { background: var(--brc-figure); color: var(--brc-ground); }
+/* Danya, 2026-12-16: hovers are marker yellow. Buttons stay Ink or Paper at
+   rest; Ink on Marker is 13:1. */
+.brc-btn:hover, .brc-btn-2:hover,
+.brc-btn:focus-visible, .brc-btn-2:focus-visible { background: #F2D21B; border-color: #F2D21B; color: #0B0B0B; }
+
+/* Menu words get a swipe of the marker behind them */
+.brc-nav > span {
+  padding: 0.15em 0.4em;
+  margin: 0 -0.4em;
+  background: linear-gradient(#F2D21B, #F2D21B) left center / 0% 100% no-repeat;
+  transition: background-size 0.2s ease-out;
+}
+.brc-nav:hover > span, .brc-nav:focus-visible > span { background-size: 100% 100%; }
+@media (prefers-reduced-motion: reduce) { .brc-nav > span { transition: none; } }
 .bg-black, .bg-\[\#0B0B0B\] { --brc-quiet-fill: #D8D3C8; }
 .bg-white, .bg-\[\#F4F1EA\] { --brc-quiet-fill: #4A4844; }
 

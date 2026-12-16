@@ -75,7 +75,7 @@ function ServicesMenu({ className, pathname }: { className: string; pathname: st
       }}
     >
       <Link href="/services" aria-current={pathname === '/services' ? 'page' : undefined} className={className}>
-        Services
+        <span>Services</span>
       </Link>
       <button
         ref={toggle}
@@ -97,7 +97,7 @@ function ServicesMenu({ className, pathname }: { className: string; pathname: st
                 href={s.path}
                 onClick={() => setOpen(false)}
                 aria-current={pathname === s.path ? 'page' : undefined}
-                className={`flex items-center min-h-14 px-6 py-3 font-black uppercase transition-colors duration-150 hover:bg-[#0B0B0B] hover:text-[#F4F1EA] focus-visible:bg-[#0B0B0B] focus-visible:text-[#F4F1EA] ${pathname === s.path ? 'bg-[#0B0B0B] text-[#F4F1EA]' : ''}`}
+                className={`flex items-center min-h-14 px-6 py-3 font-black uppercase transition-colors duration-150 hover:bg-[#F2D21B] hover:text-[#0B0B0B] focus-visible:bg-[#F2D21B] focus-visible:text-[#0B0B0B] ${pathname === s.path ? 'bg-[#0B0B0B] text-[#F4F1EA]' : ''}`}
                 style={{ fontSize: '1.625rem', lineHeight: 1 }}
               >
                 {s.name}
@@ -278,7 +278,7 @@ export function Navbar() {
               : pathname === link.path ||
                 (link.path === "/services" && pathname.startsWith("/services/")) ||
                 (link.path === "/work" && pathname.startsWith("/work/"));
-            const cls = `flex items-center min-h-11 min-w-11 justify-center text-base text-black underline-offset-[6px] decoration-2 hover:underline ${current ? "underline" : ""}`;
+            const cls = `flex items-center min-h-11 min-w-11 justify-center text-base text-black underline-offset-[6px] decoration-2 brc-nav ${current ? "underline" : ""}`;
             if (link.path === "/services") {
               return <ServicesMenu key={link.name} className={cls} pathname={pathname} />;
             }
@@ -286,11 +286,11 @@ export function Navbar() {
               <li key={link.name}>
                 {link.external ? (
                   <a href={link.path} target="_blank" rel="noopener noreferrer" className={cls}>
-                    {link.name}
+                    <span>{link.name}</span>
                   </a>
                 ) : (
                   <Link href={link.path} aria-current={pathname === link.path ? "page" : undefined} className={cls}>
-                    {link.name}
+                    <span>{link.name}</span>
                   </Link>
                 )}
               </li>
