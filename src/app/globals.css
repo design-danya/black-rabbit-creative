@@ -53,3 +53,31 @@ body {
 .bg-\[\#0B0B0B\] :where(a, button, [role="button"]):focus-visible {
   outline-color: #F4F1EA;
 }
+
+/* --- display type ---------------------------------------------------------
+   The site marks all display type with font-black, including the hero, which
+   is a div of spans rather than a heading and so never matched the h1-h4 rule.
+   This gives every one of them Vinila, and children inherit it.
+
+   Weights are clamped to what the kit actually serves, so nothing is faux-bold:
+     vinila-compressed  800 only   (font-black asked for 900)
+     forma-djr-text     400/500/700 (the site asked for 300 and 900 in places)
+   -------------------------------------------------------------------------- */
+.font-black {
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.95;
+}
+.font-black :where(span, em, i, b, strong) { font-family: inherit; font-weight: inherit; }
+
+/* Forma has no 300 and no 900. Round to the cuts that exist. */
+.font-light, .font-extralight, .font-thin { font-weight: 400; }
+:where(p, li, td, dd, figcaption).font-black { font-weight: 700; } /* body copy never takes the display face */
+
+/* Labels: Galix Mono, caps, +5% tracking, per the type hierarchy. */
+.font-mono {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}

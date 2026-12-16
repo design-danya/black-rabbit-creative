@@ -149,9 +149,11 @@
 }
 
 @layer base {
+  /* The font-family that used to live here hit EVERY element, so a <span> or
+     <em> inside an h1 was reset to the body face instead of inheriting the
+     display face. Setting it on body only lets inheritance do its job. */
   * {
     @apply border-border outline-ring/50;
-    font-family: var(--font-sans);
   }
 
   body {
