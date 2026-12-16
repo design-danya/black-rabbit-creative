@@ -204,132 +204,108 @@ export default function Home() {
   return (
     <div className="relative bg-white selection:bg-white selection:text-black">
       {/* ─── HERO ─── */}
-      {/* Removed sticky container and complex scroll transforms.
-          Now a standard flex column layout with simple entrance animations. */}
+      {/* Guide p42, built from the mock it pictures: "Paper top bar, ears as the
+          only hero image." Sizes and offsets are the mock's own. The ears are
+          the one yellow thing here, and they sit behind the type. The ghosted
+          words come from the same mock; TagWord leaves them out if the real
+          Subway face is missing. */}
       <section
         ref={heroRef}
-        className="relative min-h-screen bg-black text-white flex flex-col justify-center items-center px-6 md:px-12 pt-40 md:pt-24 pb-12 overflow-visible"
+        className="relative overflow-hidden bg-black text-white pt-20"
       >
-        {/* The violet radial glow that used to sit here is gone: the violet is
-            retired, and the guidelines rule out gradients, glows and vignettes
-            outright. The hero gets its depth from the ink-static surface. */}
+        <TagWord
+          word="Black"
+          rotate={-8}
+          className="absolute hidden lg:block whitespace-nowrap"
+          style={{ color: "#1d1c1a", fontSize: "240px", left: "52%", top: "50px" }}
+        />
+        <TagWord
+          word="by hand"
+          rotate={-6}
+          className="absolute hidden lg:block whitespace-nowrap"
+          style={{ color: "#1d1c1a", fontSize: "150px", right: "-40px", top: "330px" }}
+        />
+        <div className="relative max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 pt-7 sm:pt-10 lg:pt-16 pb-10 flex flex-col justify-between min-h-0 sm:min-h-[min(820px,calc(92vh-5rem))]">
+          <img
+            src="/assets/brand/signature-ears-flop-marker.webp"
+            alt=""
+            width={900}
+            height={879}
+            className="pointer-events-none absolute z-0 h-auto w-[190px] -right-2.5 top-2 sm:w-[clamp(260px,29vw,420px)] sm:right-12 lg:right-[74px] sm:top-[clamp(80px,9vw,140px)]"
+            style={{ transform: "rotate(-6deg)" }}
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
+          />
 
-        {/* MAIN LAYOUT GRID */}
-        {/* Reduced max-width and gap to bring elements closer together */}
-        <div className="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-0 lg:gap-8 items-center h-full">
-          
-          {/* LEFT: RABBIT */}
-          <div className="flex justify-center lg:justify-end order-2 lg:order-1 pr-0 lg:-mr-16 z-0">
-            <motion.div
-               initial={{ opacity: 0 }}
-               animate={{ 
-                 opacity: [0, 1, 1, 0.3, 0] 
-               }}
-               transition={{ 
-                 duration: 12, 
-                 times: [0, 0.1, 0.75, 0.9, 1],
-                 repeat: Infinity,
-                 ease: "easeInOut" 
-               }}
-               className="relative w-full max-w-none will-change-opacity scale-[1.3] origin-center lg:translate-x-16"
-            >
-              <div className="brc-grained relative w-full aspect-square flex items-center justify-center" style={{ maskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)", WebkitMaskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)" }}>
-                 <picture>
-                   <source srcSet={RABBIT_WEBP} type="image/webp" />
-                   <img
-                     src={RABBIT_IMG}
-                     alt="Animated black rabbit mascot illustration"
-                     className="w-full h-full object-contain mix-blend-lighten"
-                     loading="eager"
-                     fetchPriority="high"
-                     width={800}
-                     height={800}
-                     decoding="async"
-                   />
-                 </picture>
-              </div>
-            </motion.div>
+          <div className="relative z-[2] hidden sm:flex justify-between gap-4 font-mono text-[13px]">
+            <span>Black Rabbit Creative</span>
+            <span>Portsmouth, NH</span>
           </div>
 
-          {/* RIGHT: TEXT & CTA */}
-          {/* Left aligned text as requested, items-start to align block left */}
-          <div className="flex flex-col items-center lg:items-start text-center lg:text-left order-1 lg:order-2 pl-0 lg:pl-0 z-10 relative">
-            <motion.h1
-              initial={{ opacity: 1, x: 0 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0 }}
-              className="brc-display relative flex flex-col text-4xl md:text-6xl lg:text-7xl xl:text-[6rem] uppercase tracking-[0.07em] font-black leading-[0.95] mb-8 pt-[0.15em]"
+          <div className="relative z-[2]">
+            <h1
+              className="brc-display font-black uppercase mt-[110px] sm:mt-10"
+              style={{ fontSize: "clamp(3.5rem, max(13.4vw, min(19.2vw, 75px)), 12.5rem)", lineHeight: 0.9 }}
             >
-              {/* THE ONE YELLOW THING.
-                  Lives inside the h1 on purpose. Every number below is in em,
-                  so it is a multiple of the headline's own size and holds its
-                  position and proportion at every breakpoint - the previous
-                  version was pinned to the grid corner in % and vw, which is
-                  why it drifted and read as randomly placed.
-
-                  It sits BEHIND the type (z-0 against the lines' z-[1]) and
-                  crosses the tail of DISTINCT rather than stopping a pixel
-                  short of it: the guide asks for a tag "crossing only at a
-                  corner or tail, with a soft blurred Ink haze", and a
-                  deliberate overlap reads as intent where a near-miss reads
-                  as an accident. Decorative, so aria-hidden. */}
-              <span
-                aria-hidden
-                className="pointer-events-none absolute z-0 hidden lg:block"
-                style={{ top: "-0.42em", left: "2.55em", width: "3.35em" }}
-              >
-                <span
-                  className="absolute inset-0 -m-[0.35em] blur-2xl block"
-                  style={{ background: "radial-gradient(ellipse at center, rgba(11,11,11,0.9) 0%, rgba(11,11,11,0) 70%)" }}
-                />
-                <img
-                  src="/assets/brand/ear-tag-03-marker.webp"
-                  alt=""
-                  className="relative w-full h-auto block"
-                  style={{ transform: "rotate(-5deg)" }}
-                  loading="eager"
-                  decoding="async"
-                />
-              </span>
-              <span className="sr-only">Branding and packaging for products that refuse to blend in.</span>
-              <span className="relative z-[1] text-white" aria-hidden="true">Distinct</span>
-              <span className="relative z-[1] text-white" aria-hidden="true">By</span>
-              <span className="relative z-[1] text-white" aria-hidden="true">Design</span>
-            </motion.h1>
-
-            <motion.div
-              initial={{ opacity: 1, y: 0 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0 }}
-              className="flex flex-col items-center lg:items-start gap-10 max-w-lg ml-2"
-            >
-              <p className="text-gray-300 text-lg md:text-xl font-light leading-relaxed">
-                Black Rabbit Creative is a brand identity, logo, and packaging design studio in Portsmouth, NH — building visual identity systems for product-based businesses across New England.
+              Distinct by <br />design.
+            </h1>
+            <div className="mt-10 sm:mt-12 grid gap-8 lg:grid-cols-2 lg:gap-6 items-end">
+              <p className="text-xl sm:text-2xl leading-[1.35] max-w-[24em]">
+                Branding and packaging for products that refuse to blend in. Researched first, drawn by hand, built as a system.
               </p>
-              
-              <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
-                <Link
-                  href="/work"
-                  className="group relative w-full sm:w-auto bg-white/5 backdrop-blur-xl border border-white/10 text-white px-8 py-4 uppercase tracking-[0.2em] text-xs font-bold hover:bg-white/10 hover:border-white/30 transition-all duration-500 flex items-center justify-center gap-3 overflow-hidden shadow-[0_0_20px_rgba(255,255,255,0.05)] hover:shadow-[0_0_30px_rgba(255,255,255,0.1)]"
-                >
-                  <span className="relative z-10 flex items-center gap-3">
-                    View Work
-                    <ArrowRight size={14} />
-                  </span>
-                  {/* Liquid shine effect */}
-                  <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/20 to-transparent" />
-                </Link>
-                <Link
-                  href="/contact"
-                  className="group relative w-full sm:w-auto bg-white/5 backdrop-blur-md border border-white/10 text-gray-300 px-8 py-4 uppercase tracking-[0.2em] text-xs font-bold hover:bg-white/10 hover:text-white hover:border-white/20 transition-all duration-300 flex items-center justify-center gap-2"
-                >
-                  Get in Touch <ArrowUpRight size={12} />
-                </Link>
+              <div className="flex flex-wrap gap-3 lg:justify-end">
+                <Link href="/work" className="brc-btn">See the work</Link>
+                <Link href="/contact" className="brc-btn-2">Start a project</Link>
               </div>
-            </motion.div>
+            </div>
+          </div>
+
+          <div className="relative z-[2] mt-12 flex flex-col sm:flex-row sm:flex-wrap justify-between gap-x-4 gap-y-2 border-t border-white/15 pt-3.5 font-mono text-[13px]">
+            <span>Brand identity / Packaging / Illustration</span>
+            <span>GDUSA 2025 / GDUSA 2026</span>
+            <span>5.0 from 9 Google reviews</span>
           </div>
         </div>
       </section>
+
+      {/* ─── THE RABBIT ─── */}
+      {/* Moved down from the hero so the ears can be the only image up there,
+          with the paragraph that sat beside it. A div, not a section: Pattern D
+          goes on Ink sections and would put ears behind the rabbit. */}
+      <div className="bg-black text-white overflow-hidden border-t border-white/15 px-6 md:px-12 lg:px-16">
+        <div className="max-w-[1440px] mx-auto grid lg:grid-cols-2 gap-x-16 items-center pb-14 lg:pb-0">
+          <motion.div
+            animate={{ opacity: [0, 1, 1, 0.3, 0] }}
+            initial={{ opacity: 0 }}
+            transition={{
+              duration: 12,
+              times: [0, 0.1, 0.75, 0.9, 1],
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+            className="mx-auto w-full max-w-[560px] will-change-opacity"
+          >
+            <div className="brc-grained relative w-full aspect-square flex items-center justify-center" style={{ maskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)", WebkitMaskImage: "radial-gradient(ellipse 60% 60% at center, black 35%, transparent 65%)" }}>
+              <picture>
+                <source srcSet={RABBIT_WEBP} type="image/webp" />
+                <img
+                  src={RABBIT_IMG}
+                  alt="Animated black rabbit mascot illustration"
+                  className="w-full h-full object-contain mix-blend-lighten"
+                  loading="lazy"
+                  width={800}
+                  height={800}
+                  decoding="async"
+                />
+              </picture>
+            </div>
+          </motion.div>
+          <p className="text-xl md:text-2xl leading-[1.35] max-w-[24em]">
+            Black Rabbit Creative is a brand identity, logo, and packaging design studio in Portsmouth, NH — building visual identity systems for product-based businesses across New England.
+          </p>
+        </div>
+      </div>
 
       {/* ─── CLIENT LOGOS ─── */}
       <ClientLogoMarquee />

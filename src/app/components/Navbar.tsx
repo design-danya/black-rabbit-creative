@@ -3,8 +3,8 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
-import { motion, AnimatePresence, useScroll, useMotionValueEvent } from 'motion/react'
-import { Menu, X, ChevronDown } from 'lucide-react'
+import { motion, AnimatePresence } from 'motion/react'
+import { ChevronDown } from 'lucide-react'
 import { useState, useEffect, useRef } from 'react'
 /**
  * The blog is published to by Marblism, which only targets WordPress, Wix,
@@ -42,20 +42,27 @@ const aboutLinks = [
   { num: "02", name: "Press & Awards", path: "/about/press-awards" },
 ];
 
+/* The Paper bar on desktop (p41, p42): wordmark, Forma nav, one Ink button.
+   Contact is the button. The drawer stays for phones and tablets, where it
+   still carries the full list with its sub-pages. */
+const barLinks = [
+  { name: "Work", path: "/work" },
+  { name: "Services", path: "/services" },
+  { name: "About", path: "/about" },
+  { name: "FAQ", path: "/about/faq" },
+  { name: "Press", path: "/about/press-awards" },
+  { name: "Onlyness Test", path: "/onlyness-test/", external: true },
+  { name: "Blog", path: BLOG_URL, external: true },
+];
+
 export function Navbar() {
   const pathname = usePathname()
   const [isOpen, setIsOpen] = useState(false)
   const [servicesExpanded, setServicesExpanded] = useState(false)
   const [aboutExpanded, setAboutExpanded] = useState(false)
-  const [scrolled, setScrolled] = useState(false)
-  const isHome = pathname === '/'
-  const { scrollY } = useScroll();
-
-  useMotionValueEvent(scrollY, "change", (latest) => {
-    setScrolled(latest > 50);
-  });
-
-  const isDark = (isHome && !scrolled) || isOpen;
+  /* The bar is Paper on every page now, the homepage included. It only goes
+     light-on-dark while the Ink drawer is open over it. */
+  const isDark = isOpen;
 
   const panelRef = useRef<HTMLDivElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
@@ -196,11 +203,7 @@ export function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 w-full z-[100] transition-all duration-300 ${
-        isDark && !isOpen
-          ? "bg-black"
-          : !isDark
-          ? "bg-white/95 backdrop-blur-sm border-b border-black/5"
-          : ""
+        isOpen ? "" : "bg-white border-b border-black"
       }`}
     >
       <div className="max-w-[1920px] mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
@@ -216,20 +219,44 @@ export function Navbar() {
           />
         </Link>
 
-        {/* Hamburger toggle */}
+        <ul className="hidden lg:flex items-center gap-6">
+          {barLinks.map((link) => {
+            const current = link.external
+              ? false
+              : pathname === link.path ||
+                (link.path === "/services" && pathname.startsWith("/services/")) ||
+                (link.path === "/work" && pathname.startsWith("/work/"));
+            const cls = `flex items-center min-h-11 min-w-11 justify-center text-base text-black underline-offset-[6px] decoration-2 hover:underline ${current ? "underline" : ""}`;
+            return (
+              <li key={link.name}>
+                {link.external ? (
+                  <a href={link.path} target="_blank" rel="noopener noreferrer" className={cls}>
+                    {link.name}
+                  </a>
+                ) : (
+                  <Link href={link.path} aria-current={pathname === link.path ? "page" : undefined} className={cls}>
+                    {link.name}
+                  </Link>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+        <Link href="/contact" className="brc-btn hidden! lg:inline-flex!">
+          Start a project
+        </Link>
+
+        {/* Drawer toggle: the word, as on the p42 phone. */}
         <button
-          className={`relative z-[110] p-2 transition-all duration-300 backdrop-blur-md border ${
-            isDark
-              ? "text-white bg-white/10 border-white/10 hover:bg-white/20"
-              : "text-black bg-black/5 border-black/5 hover:bg-black/10"
+          className={`lg:hidden relative z-[110] min-h-11 min-w-11 font-mono text-[13px] ${
+            isDark ? "text-white" : "text-black"
           }`}
           ref={toggleRef}
           onClick={() => setIsOpen(!isOpen)}
-          aria-label={isOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={isOpen}
           aria-controls="site-menu"
         >
-          {isOpen ? <X size={28} /> : <Menu size={28} />}
+          {isOpen ? 'Close' : 'Menu'}
         </button>
       </div>
 
