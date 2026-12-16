@@ -308,3 +308,61 @@ body {
   pointer-events: none;
 }
 @media (prefers-reduced-motion: reduce) { .brc-grained::after { opacity: 0.9; } }
+
+
+/* === The label layer: Galix Mono ========================================
+   This is what "the type is still not changed" was. Vinila and Forma were
+   loading correctly from the kit, but a check of the live page found
+   `elementsRequestingGalix: 0` - nothing on the site ever asked for Galix,
+   so the Adobe kit never even fetched it (it reported `unloaded`), and all
+   77 small-caps labels were still sitting in Forma at 13px. The display and
+   body changed; the label layer never did.
+
+   The guide: "Labels: Galix Mono Regular, caps, +5% tracking, 7.5 pt."
+   A label here is small + uppercase, so that is what the selector says.
+   Tracking comes down from the 0.25-0.35em the site was using to the
+   guide's 0.05em - Galix is monospaced and already carries its own width,
+   so the wide tracking was doubling up.
+   ======================================================================== */
+.uppercase.text-\[8px\],  .uppercase.text-\[9px\],   .uppercase.text-\[9\.5px\],
+.uppercase.text-\[10px\], .uppercase.text-\[11px\],  .uppercase.text-\[12px\],
+.uppercase.text-\[13px\], .uppercase.text-xs,
+.uppercase.text-\[0\.7rem\], .uppercase.text-\[0\.75rem\], .uppercase.text-\[0\.8rem\] {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+/* Guide: "Body never below 9 pt in print or 16 px on screen", Small = 13.
+   8px and 9px labels were under the brand's own floor. */
+.text-\[8px\], .text-\[9px\], .text-\[9\.5px\] { font-size: 13px; line-height: 1.35; }
+
+/* === Marker highlight ====================================================
+   There is no yellow that works as text on Paper - Marker Yellow is 1.3:1
+   and the guide marks that pairing FAIL, "tags only, never text". Going
+   dark enough to pass (luminance <= 0.157) stops it being yellow at all.
+
+   The way through is the one the guide already allows: yellow as a graphic,
+   with the type staying Ink on top of it. Ink on Marker Yellow is 13.1:1,
+   AAA, and the guide's own contrast matrix lists it. So this is a marker
+   swipe behind the word, not coloured text - uneven ends and a slight
+   rotation so it reads as a hand pass with a marker rather than a box.
+
+   It counts as the one yellow thing in its frame.
+   ======================================================================== */
+.brc-mark {
+  position: relative;
+  isolation: isolate;
+  color: #0B0B0B;
+  padding: 0 0.06em;
+}
+.brc-mark::before {
+  content: "";
+  position: absolute;
+  left: -0.1em; right: -0.12em;
+  top: 0.1em; bottom: 0.04em;
+  background: #F2D21B;
+  border-radius: 3px 9px 4px 10px / 9px 4px 10px 3px;
+  transform: rotate(-1.1deg) skewX(-7deg);
+  z-index: -1;
+}

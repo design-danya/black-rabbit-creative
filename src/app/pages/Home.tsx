@@ -250,31 +250,6 @@ export default function Home() {
             </motion.div>
           </div>
 
-          {/* THE ONE YELLOW THING.
-              Guidelines p39 put a single ear tag on the hero, and p32 is the
-              rule it follows: Ink or a dark photo only, crossing type at a
-              corner or tail, backed by a soft Ink haze, never a hard shadow.
-              Never on or near a head - it sits over open Ink on the headline
-              side, clear of the rabbit. Decorative, so aria-hidden. */}
-          <div
-            aria-hidden
-            className="pointer-events-none absolute z-20 hidden lg:block"
-            style={{ top: "6%", right: "4%", width: "clamp(140px, 13vw, 230px)" }}
-          >
-            <div
-              className="absolute inset-0 -m-10 blur-2xl"
-              style={{ background: "radial-gradient(ellipse at center, rgba(11,11,11,0.85) 0%, rgba(11,11,11,0) 70%)" }}
-            />
-            <img
-              src="/assets/brand/ear-tag-03-marker.webp"
-              alt=""
-              className="relative w-full h-auto"
-              style={{ transform: "rotate(-6deg)" }}
-              loading="eager"
-              decoding="async"
-            />
-          </div>
-
           {/* RIGHT: TEXT & CTA */}
           {/* Left aligned text as requested, items-start to align block left */}
           <div className="flex flex-col items-center lg:items-start text-center lg:text-left order-1 lg:order-2 pl-0 lg:pl-0 z-10 relative">
@@ -282,12 +257,43 @@ export default function Home() {
               initial={{ opacity: 1, x: 0 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0 }}
-              className="flex flex-col text-4xl md:text-6xl lg:text-7xl xl:text-[6rem] uppercase tracking-[0.07em] font-black leading-[0.95] mb-8 pt-[0.15em]"
+              className="relative flex flex-col text-4xl md:text-6xl lg:text-7xl xl:text-[6rem] uppercase tracking-[0.07em] font-black leading-[0.95] mb-8 pt-[0.15em]"
             >
+              {/* THE ONE YELLOW THING.
+                  Lives inside the h1 on purpose. Every number below is in em,
+                  so it is a multiple of the headline's own size and holds its
+                  position and proportion at every breakpoint - the previous
+                  version was pinned to the grid corner in % and vw, which is
+                  why it drifted and read as randomly placed.
+
+                  It sits BEHIND the type (z-0 against the lines' z-[1]) and
+                  crosses the tail of DISTINCT rather than stopping a pixel
+                  short of it: the guide asks for a tag "crossing only at a
+                  corner or tail, with a soft blurred Ink haze", and a
+                  deliberate overlap reads as intent where a near-miss reads
+                  as an accident. Decorative, so aria-hidden. */}
+              <span
+                aria-hidden
+                className="pointer-events-none absolute z-0 hidden lg:block"
+                style={{ top: "-0.42em", left: "2.55em", width: "3.35em" }}
+              >
+                <span
+                  className="absolute inset-0 -m-[0.35em] blur-2xl block"
+                  style={{ background: "radial-gradient(ellipse at center, rgba(11,11,11,0.9) 0%, rgba(11,11,11,0) 70%)" }}
+                />
+                <img
+                  src="/assets/brand/ear-tag-03-marker.webp"
+                  alt=""
+                  className="relative w-full h-auto block"
+                  style={{ transform: "rotate(-5deg)" }}
+                  loading="eager"
+                  decoding="async"
+                />
+              </span>
               <span className="sr-only">Branding and packaging for products that refuse to blend in.</span>
-              <span className="text-white" aria-hidden="true">Distinct</span>
-              <span className="text-[#8869fd]" aria-hidden="true">By</span>
-              <span className="text-white" aria-hidden="true">Design</span>
+              <span className="relative z-[1] text-white" aria-hidden="true">Distinct</span>
+              <span className="relative z-[1] text-white" aria-hidden="true">By</span>
+              <span className="relative z-[1] text-white" aria-hidden="true">Design</span>
             </motion.h1>
 
             <motion.div
@@ -347,7 +353,7 @@ export default function Home() {
                 style={{ fontSize: "clamp(1.6rem, 3.2vw, 2.8rem)" }}
               >
                 Blending in{" "}
-                <em className="not-italic text-[#8869fd]">costs more</em>{" "}
+                <em className="not-italic brc-mark">costs more</em>{" "}
                 than branding does.
               </h2>
               <Link
