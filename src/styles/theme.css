@@ -31,19 +31,22 @@
        500/600/700 -> Graphite #4A4844  the dark neutral, for captions on Paper
      Graphite is never used on Ink (2.2:1) and Concrete is never used on Paper,
      which is why the split falls where it does rather than by numeric value. */
-  --color-gray-200: #D8D3C8;
-  --color-gray-300: #D8D3C8;
-  --color-gray-400: #D8D3C8;
+  /* Graphite is the DEFAULT because Paper is the default ground: Concrete on
+     Paper measures 1.32:1, which is invisible. Dark sections override these
+     back to Concrete in globals.css, where Graphite would be 2.2:1 instead. */
+  --color-gray-200: #4A4844;
+  --color-gray-300: #4A4844;
+  --color-gray-400: #4A4844;
   --color-gray-500: #4A4844;
   --color-gray-600: #4A4844;
   --color-gray-700: #4A4844;
   --color-gray-800: #0B0B0B;
   --color-gray-900: #0B0B0B;
-  --color-neutral-300: #D8D3C8;
-  --color-neutral-400: #D8D3C8;
+  --color-neutral-300: #4A4844;
+  --color-neutral-400: #4A4844;
   --color-neutral-500: #4A4844;
-  --color-zinc-300: #D8D3C8;
-  --color-zinc-400: #D8D3C8;
+  --color-zinc-300: #4A4844;
+  --color-zinc-400: #4A4844;
   --color-zinc-500: #4A4844;
   --color-black: #0B0B0B;
 

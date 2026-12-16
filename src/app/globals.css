@@ -81,3 +81,35 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
+
+/* --- the light neutral, by ground -----------------------------------------
+   Concrete on Paper is 1.32:1. I shipped it that way and the service-card
+   descriptions became unreadable. Graphite is now the default, because Paper
+   is the default ground, and dark sections put Concrete back - Graphite on
+   Ink is 2.2:1 and no better the other way round.
+   -------------------------------------------------------------------------- */
+.bg-black .text-gray-200, .bg-black .text-gray-300, .bg-black .text-gray-400, .bg-black .text-neutral-300, .bg-black .text-neutral-400, .bg-black .text-zinc-300, .bg-black .text-zinc-400, .bg-\[\#0B0B0B\] .text-gray-200, .bg-\[\#0B0B0B\] .text-gray-300, .bg-\[\#0B0B0B\] .text-gray-400, .bg-\[\#0B0B0B\] .text-neutral-300, .bg-\[\#0B0B0B\] .text-neutral-400, .bg-\[\#0B0B0B\] .text-zinc-300, .bg-\[\#0B0B0B\] .text-zinc-400, .bg-\[\#111\] .text-gray-200, .bg-\[\#111\] .text-gray-300, .bg-\[\#111\] .text-gray-400, .bg-\[\#111\] .text-neutral-300, .bg-\[\#111\] .text-neutral-400, .bg-\[\#111\] .text-zinc-300, .bg-\[\#111\] .text-zinc-400, .bg-\[\#0d2e1a\] .text-gray-200, .bg-\[\#0d2e1a\] .text-gray-300, .bg-\[\#0d2e1a\] .text-gray-400, .bg-\[\#0d2e1a\] .text-neutral-300, .bg-\[\#0d2e1a\] .text-neutral-400, .bg-\[\#0d2e1a\] .text-zinc-300, .bg-\[\#0d2e1a\] .text-zinc-400, .bg-\[\#0a0f1a\] .text-gray-200, .bg-\[\#0a0f1a\] .text-gray-300, .bg-\[\#0a0f1a\] .text-gray-400, .bg-\[\#0a0f1a\] .text-neutral-300, .bg-\[\#0a0f1a\] .text-neutral-400, .bg-\[\#0a0f1a\] .text-zinc-300, .bg-\[\#0a0f1a\] .text-zinc-400, .bg-\[\#0a0a14\] .text-gray-200, .bg-\[\#0a0a14\] .text-gray-300, .bg-\[\#0a0a14\] .text-gray-400, .bg-\[\#0a0a14\] .text-neutral-300, .bg-\[\#0a0a14\] .text-neutral-400, .bg-\[\#0a0a14\] .text-zinc-300, .bg-\[\#0a0a14\] .text-zinc-400 {
+  color: #D8D3C8;
+}
+
+/* --- the size ladder ------------------------------------------------------
+   The guidelines give screen type five steps and only two of them are small:
+   Body 16-18px at 1.5, and Small 13px at 1.35. The site had drifted to ten
+   sizes below 16px - 267 uses of 11px, 190 of 10px, 268 of text-sm, and the
+   service-card copy at 12.8px. Everything below 16 now lands on one of the
+   two steps: label-scale sizes go to 13, body-scale sizes come up to 16.
+
+   Body copy was never meant to go below 16px on screen. That is the rule the
+   card descriptions were breaking.
+   -------------------------------------------------------------------------- */
+.text-\[10px\], .text-\[11px\], .text-\[12px\], .text-\[13px\], .text-xs,
+.text-\[0\.7rem\], .text-\[0\.75rem\] {
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.text-sm, .text-\[15px\], .text-\[0\.8rem\], .text-\[0\.85rem\],
+.text-\[0\.9rem\], .text-\[0\.95rem\] {
+  font-size: 16px;
+  line-height: 1.5;
+}
