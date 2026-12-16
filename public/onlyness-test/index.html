@@ -35,6 +35,7 @@
   .bar nav a[aria-current] span{box-shadow:inset 0 -2px 0 var(--ink);}
   @media(min-width:1024px){.bar nav{display:flex;}}
   .bar .btn{text-decoration:none;}
+  @media(max-width:479px){.bar .btn{padding:10px 14px;}.bar img{height:38px;}}
 
   .hero{background:var(--ink) url("/assets/brand/ink-static.webp");color:var(--paper);
     position:relative;overflow:hidden;margin:0 calc(50% - 50vw) 0;padding:80px max(24px,calc(50vw - 696px));}
@@ -337,7 +338,7 @@
     return s?s.charAt(0).toUpperCase()+s.slice(1):s;}
   function stripLead(s,re){return s.replace(re,"");}
   function splitConn(v,re,def){v=clean(v);var m=v.match(re);
-    if(m) return {conn:m[0].trim().toLowerCase(),body:decap(v.slice(m[0].length).trim())};
+    if(m) return {conn:m[0].trim().toLowerCase(),body:v.slice(m[0].length).trim()};
     return {conn:def,body:decap(v)};}
 
   function parts(){return{
