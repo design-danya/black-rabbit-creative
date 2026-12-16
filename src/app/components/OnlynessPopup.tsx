@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence } from 'motion/react'
 import { X, ArrowUpRight } from 'lucide-react'
 
@@ -14,6 +15,8 @@ const STORAGE_KEY = 'br_onlyness_popup_dismissed'
  * doesn't nag. Non-blocking (no backdrop) so it can never break page layout.
  */
 export function OnlynessPopup() {
+  // Someone on the contact page is already doing the thing we want; stay out of the way.
+  const onContact = usePathname() === '/contact'
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
@@ -52,7 +55,7 @@ export function OnlynessPopup() {
 
   return (
     <AnimatePresence>
-      {open && (
+      {open && !onContact && (
         <motion.div
           role="dialog"
           aria-label="The Onlyness Test"

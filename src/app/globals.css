@@ -502,6 +502,9 @@ iframe[src*="jotform.com"] { filter: grayscale(1); }
 /* Entrance animations start a few pixels to the side. Without this a phone
    can be dragged sideways before they finish. clip keeps sticky working. */
 body { overflow-x: clip; }
+/* Blocks that slide in from the side start a few pixels off the edge. Clipping
+   here keeps a phone from being able to pan sideways to them. */
+#main-content { overflow-x: clip; }
 
 /* Constant Contact's footer form, in the site's own type and colors. Their
    stylesheet loads late and is specific, hence the !important. */

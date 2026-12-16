@@ -60,6 +60,9 @@ function BarMenu({ name, path, items, className, pathname }: { name: string; pat
   const id = `${name.toLowerCase()}-menu`
   const [open, setOpen] = useState(false)
   const toggle = useRef<HTMLButtonElement>(null)
+  /* A mouse has already opened the menu by hovering, so its click must not
+     close it again. Touch and keyboard still toggle. */
+  const byMouse = useRef(false)
   useEffect(() => setOpen(false), [pathname])
   return (
     <li
@@ -83,7 +86,9 @@ function BarMenu({ name, path, items, className, pathname }: { name: string; pat
         aria-label={`Show pages under ${name}`}
         aria-expanded={open}
         aria-controls={id}
-        onClick={() => setOpen((v) => !v)}
+        onPointerDown={(e) => { byMouse.current = e.pointerType === 'mouse' }}
+        onKeyDown={() => { byMouse.current = false }}
+        onClick={() => setOpen((v) => byMouse.current || !v)}
         className="w-11 h-11 -ml-2 -mr-4 flex items-center justify-center text-black"
       >
         <ChevronDown size={16} className={`transition-transform duration-200 motion-reduce:transition-none ${open ? 'rotate-180' : ''}`} />
