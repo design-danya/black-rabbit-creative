@@ -177,6 +177,26 @@ export default function BreweryBranding() {
             Craft Beverage Projects
           </motion.h2>
 
+          {/* An idea that was never made. Always labeled as a mock-up. */}
+          <figure className="mb-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+            <img
+              src="/assets/work/concepts/shark-can-mockup.webp"
+              alt="Mock-up of three sides of a beer can illustrated with a great white shark, a shrimp and a hammerhead over yellow waves"
+              width={1500}
+              height={1261}
+              className="lg:col-span-7 w-full h-auto"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption className="lg:col-span-5 border-t-[3px] border-[#F4F1EA] pt-4">
+              <p className="text-base mb-3">Mock-up, never produced</p>
+              <h3 className="text-[2rem] lg:text-[2.5rem] font-black uppercase leading-none mb-4">Shark can concept</h3>
+              <p className="text-lg leading-[1.5]">
+                An early idea for Elm City Brewing. It wasn&rsquo;t used, and you won&rsquo;t find it on a shelf.
+              </p>
+            </figcaption>
+          </figure>
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               {
@@ -229,26 +249,6 @@ export default function BreweryBranding() {
               </motion.div>
             ))}
           </div>
-
-          {/* An idea that was never made. Always labeled as a mock-up. */}
-          <figure className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
-            <img
-              src="/assets/work/concepts/shark-can-mockup.webp"
-              alt="Mock-up of three sides of a beer can illustrated with a great white shark, a shrimp and a hammerhead over yellow waves"
-              width={1500}
-              height={1261}
-              className="lg:col-span-7 w-full h-auto"
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption className="lg:col-span-5 border-t-[3px] border-[#F4F1EA] pt-4">
-              <p className="text-base mb-3">Mock-up, never produced</p>
-              <h3 className="text-[2rem] lg:text-[2.5rem] font-black uppercase leading-none mb-4">Shark can concept</h3>
-              <p className="text-lg leading-[1.5]">
-                An early idea for Elm City Brewing. It wasn&rsquo;t used, and you won&rsquo;t find it on a shelf.
-              </p>
-            </figcaption>
-          </figure>
         </div>
       </section>
 
