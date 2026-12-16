@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
 import { OtherServices, ServiceHero } from "../../components/ServiceParts";
+import { NameCheck } from "./NameCheck";
 import { LogoTypes } from "./LogoTypes";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { useState, useEffect, useCallback } from "react";
@@ -270,7 +271,7 @@ export default function LogoDesign() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.7 }}
-            className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 mb-14 md:mb-20"
+            className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 mb-12 lg:mb-16"
           >
             <div className="lg:col-span-5">
               <p className="text-lg mb-4">Logo Package</p>
@@ -297,7 +298,7 @@ export default function LogoDesign() {
           </motion.div>
 
           {/* Three stages */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-3 gap-y-10 mb-16 lg:mb-20">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-3 gap-y-10 mb-12 lg:mb-16">
             {[
               {
                 title: "Mood Boards",
@@ -392,6 +393,8 @@ export default function LogoDesign() {
           </div>
         </div>
       </section>
+
+      <NameCheck />
 
       {/* ─── NINE TYPES OF LOGOS (interactive) ─── */}
       <LogoTypes />

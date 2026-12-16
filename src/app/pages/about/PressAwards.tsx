@@ -177,7 +177,7 @@ export default function PressAwards() {
             Major awards
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-3 gap-y-10 mb-12 lg:mb-14">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-3 gap-y-10 mb-12 lg:mb-16">
             {majorAwards.map((a, i) => (
               <motion.div
                 key={a.award}

@@ -14,17 +14,17 @@ const beliefs = [
   {
     statement: "Design should be felt, not just seen.",
     detail:
-      "The strongest brands create an immediate impression. We design identity systems that connect instinctively — work that resonates before a single word is read.",
+      "People decide how they feel about a label before they read it. I work on that first look, then make sure the words back it up.",
   },
   {
     statement: "Simplicity is the hardest thing to get right.",
     detail:
-      "Clarity takes discipline. We remove what doesn't serve the brand and refine what remains until every element feels intentional, balanced, and built to last.",
+      "I test every mark at 16 pixels, at 1 inch, in one color and reversed. If a detail doesn't survive, it goes.",
   },
   {
     statement: "Your brand should hold its ground.",
     detail:
-      "In crowded markets, blending in is the fastest way to be overlooked. We create distinctive brand systems that give businesses the confidence to stand apart and be remembered.",
+      "Blending in costs more than branding does. I find out what your competitors all say, so you can say something else.",
   },
 ];
 
@@ -42,7 +42,7 @@ const stats = [
   {
     value: "GDUSA",
     label: "National Recognition",
-    sub: "2025 GDUSA Award for Packaging Design.",
+    sub: "GDUSA awards in 2025 and 2026.",
   },
   {
     value: "100%",
@@ -105,7 +105,7 @@ export default function About() {
               Boutique by design.
             </h2>
           </div>
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-6 items-center mb-12 lg:mb-14">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-6 items-center mb-12 lg:mb-16">
             <img
               src="/assets/brand/nola-122.webp"
               alt="Nola, the studio's rabbit, lying down in a crown"
@@ -115,13 +115,13 @@ export default function About() {
             />
             <div className="lg:col-span-7 space-y-5 text-lg leading-[1.5] max-w-[38em]">
               <p>
-                Black Rabbit Creative is a boutique branding and packaging studio for businesses that refuse to look like everyone else.
+                Black Rabbit Creative is a one-designer brand identity and packaging studio in Portsmouth, New Hampshire. When you hire the studio, you work with me.
               </p>
               <p>
-                Founded on a simple principle — no generic work — we partner with product-based brands, breweries, and growing businesses ready to claim their space in competitive markets.
+                I work across industries, from breweries and farms to wellness, insurance and retail. What my clients share is that they're ready to invest in standing apart.
               </p>
               <p>
-                Our approach is collaborative, transparent, and deeply detail-driven. We don't just deliver a logo. We build cohesive visual systems designed to perform in the real world — on the shelf, on screen, and everywhere your brand appears.
+                I research first, draw by hand and build it as a system, so your brand holds up on a can, a sign and a phone screen.
               </p>
             </div>
           </div>
@@ -134,7 +134,7 @@ export default function About() {
       <section className="py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
           <p className="text-lg mb-6">Founded by a designer who understands business</p>
-          <div className="mb-10 lg:mb-14">
+          <div className="mb-12 lg:mb-16">
             <h2 className="font-black uppercase" style={{ fontSize: "clamp(2.75rem, 6.5vw, 5.75rem)", lineHeight: 0.92 }}>
               Award-winning design.<br />
               Business-minded thinking.
@@ -187,7 +187,7 @@ export default function About() {
           </div>
 
           {/* Credentials, as the guide's ruled columns */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-12 lg:mt-16 mb-12 lg:mb-14">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-12 lg:mt-16 mb-12 lg:mb-16">
             {[
               "MFA Media Design — 4.0 GPA",
               "Goldman Sachs 10KSB",
@@ -320,15 +320,15 @@ export default function About() {
       {/* ─── LOOKING AHEAD / CTA ─── */}
       <section className="bg-white text-[#0B0B0B] py-20 lg:py-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
-          <div className="mb-10 lg:mb-14">
+          <div className="mb-12 lg:mb-16">
             <h2 className="font-black uppercase max-w-[10em]" style={{ fontSize: "clamp(3rem, 8vw, 7rem)", lineHeight: 0.92 }}>
               Distinct by design.
             </h2>
           </div>
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-6 items-end mb-12 lg:mb-14">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-6 items-end mb-12 lg:mb-16">
             <div className="lg:col-span-7 lg:col-start-6 flex flex-col items-start gap-8 max-w-[38em]">
               <p className="text-lg leading-[1.5]">
-                Black Rabbit Creative exists to help distinctive brands emerge with clarity, confidence, and presence. As the studio continues to grow, the focus remains the same: thoughtful strategy, refined execution, and work built to stand out in the real world.
+                Tell me what you make and why you're doing this now. I'll tell you honestly if I'm the right person for it.
               </p>
               <Link href="/contact" className="brc-btn">
                 Start a project <ArrowRight size={16} />

@@ -4,6 +4,7 @@ import { motion } from "motion/react";
 import Link from 'next/link';
 import { useSEO } from "../../components/useSEO";
 import { OtherServices, ServiceHero } from "../../components/ServiceParts";
+import { NameCheck } from "./NameCheck";
 import { SignsItsTime } from "./SignsItsTime";
 import { BrandProcess } from "./BrandProcess";
 import { TouchpointsWheel } from "./TouchpointsWheel";
@@ -128,7 +129,7 @@ const packages: Package[] = [
       "Logo suite — primary, secondary, mark",
       "3–5 illustrations or one pattern set",
       "Color palette and font pairings",
-      "Brand Guide, 4 to 6 pages",
+      "4-page Brand Guide",
       "Final files in AI, PDF and PNG — EPS and SVG on request",
       "Handover call",
       "6 rounds of revisions, two per stage",
@@ -346,7 +347,7 @@ export default function BrandIdentity() {
 
           {/* Header */}
           <motion.div
-            className="mb-16 md:mb-20"
+            className="mb-12 lg:mb-16"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -504,6 +505,8 @@ export default function BrandIdentity() {
 
         </div>
       </section>
+
+      <NameCheck />
 
       {/* ─── FAQ ─── */}
       <section className="px-6 md:px-12 lg:px-16 py-20 lg:py-28">

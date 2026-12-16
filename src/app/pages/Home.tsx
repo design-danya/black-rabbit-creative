@@ -225,7 +225,7 @@ export default function Home() {
       <section className="bg-white text-[#0B0B0B] pt-20 lg:pt-28">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16">
 
-          <div className="mb-12 lg:mb-20">
+          <div className="mb-12 lg:mb-16">
             <h2
               className="font-black uppercase max-w-[11em]"
               style={{ fontSize: "clamp(3rem, 8vw, 7.5rem)", lineHeight: 0.92 }}
@@ -237,7 +237,7 @@ export default function Home() {
           </div>
 
           {/* ── Nola and the argument ── p36: one Nola per layout, Ink on Paper */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 mb-14 md:mb-20 items-end">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 mb-12 lg:mb-16 items-end">
             <div className="lg:col-span-5 flex items-end gap-8 order-2 lg:order-1">
               <img
                 src="/assets/brand/nola-121.webp"
@@ -267,7 +267,7 @@ export default function Home() {
           </div>
 
           {/* ── Services, as the guide's ruled columns ── */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-12 lg:mb-14">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-12 lg:mb-16">
             {[
               {
                 label: "Brand Identity Design",

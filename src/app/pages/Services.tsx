@@ -106,7 +106,7 @@ export default function Services() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8 }}
-          className="mb-10 md:mb-14"
+          className="mb-12 lg:mb-16"
         >
           <h1 className="brc-display font-black uppercase" style={{ fontSize: "clamp(3.5rem, 12vw, 10rem)", lineHeight: 0.9 }}>
             What we{" "}
@@ -207,7 +207,7 @@ export default function Services() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="mt-6 mb-14 lg:mb-20 pt-5 border-t-[3px] border-[#0B0B0B]"
+          className="mt-6 mb-12 lg:mb-16 pt-5 border-t-[3px] border-[#0B0B0B]"
         >
           <p className="text-base mb-4">
             Have something in mind?

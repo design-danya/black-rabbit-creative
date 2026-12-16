@@ -28,7 +28,7 @@ export const faqData: FAQCategory[] = [
       },
       {
         q: "Who does Black Rabbit Creative work with?",
-        a: "Small and mid-sized businesses that are ready to invest in standing apart. Most of them make a product: breweries, food and drink, wellness and retail brands. Service businesses and mission-driven organizations are welcome too.",
+        a: "Small and mid-sized businesses in all kinds of industries: breweries, farms, food and drink, wellness, retail, insurance, service businesses and mission-driven organizations. What they share is that they're ready to invest in standing apart.",
       },
       {
         q: "Where is Black Rabbit Creative located?",
@@ -135,6 +135,10 @@ export const faqData: FAQCategory[] = [
       {
         q: "What is your design process?",
         a: "Research first, then three directions with the reasons behind each one. You choose one. I draw and test it, present it in use, then hand over the files and a guide with the rules.",
+      },
+      {
+        q: "Can you help me trademark my name?",
+        a: "I'm not a lawyer, so I can't do the legal part. Before design starts, we'll look at your name together. If you want a trademark attorney, I can introduce you to one, or you can choose your own.",
       },
       {
         q: "How long does a branding project take?",

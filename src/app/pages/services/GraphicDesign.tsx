@@ -354,7 +354,7 @@ export default function GraphicDesign() {
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="px-6 md:px-12 lg:px-16 py-24 lg:py-32">
+      <section className="px-6 md:px-12 lg:px-16 py-20 lg:py-28">
         <div className="max-w-[1312px] mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
