@@ -14,6 +14,14 @@ export const metadata: Metadata = {
     title: "Basic Balance — Brand Identity Design",
     description: "Brand identity design for Basic Balance Acupuncture in Keene, NH: a calm, grounded visual system spanning logo, typography, and practice collateral.",
     url: '/work/basic-balance-acupuncture',
+    images: [
+      {
+        url: '/assets/c2966b48a7c59fc377cbe7b0bbefc3111f13f42b.png',
+        width: 2000,
+        height: 2000,
+        alt: 'Basic Balance Acupuncture logo on a T-shirt and a patterned water bottle',
+      },
+    ],
   },
 }
 
