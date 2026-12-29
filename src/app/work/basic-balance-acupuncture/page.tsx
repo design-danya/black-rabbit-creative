@@ -5,9 +5,15 @@ import { caseStudySchema, breadcrumbSchema } from '../../structured-data'
 
 export const metadata: Metadata = {
   title: "Basic Balance — Brand Identity Design",
-  description: "Brand identity design for Basic Balance Acupuncture — a calm, grounded visual system spanning logo, typography, and practice collateral in Portsmouth, NH.",
+  description: "Brand identity design for Basic Balance Acupuncture in Keene, NH: a calm, grounded visual system spanning logo, typography, and practice collateral.",
   alternates: {
     canonical: '/work/basic-balance-acupuncture',
+  },
+  openGraph: {
+    type: 'article',
+    title: "Basic Balance — Brand Identity Design",
+    description: "Brand identity design for Basic Balance Acupuncture in Keene, NH: a calm, grounded visual system spanning logo, typography, and practice collateral.",
+    url: '/work/basic-balance-acupuncture',
   },
 }
 
